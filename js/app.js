@@ -4,6 +4,7 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const store = { get(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } },
                   set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} } };
+  const art = (src, cls = "") => `<img class="art ${cls}" src="${src}" alt="" loading="lazy">`;
   const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
 
   /* ---------- daily story pool ---------- */
@@ -60,9 +61,9 @@
       </div>
       <h2>The three wings</h2>
       <div class="wings">
-        <a class="card link" href="#/texts"><div class="sigil">¶</div><div class="title">Sacred Texts</div><div class="meta">How the Bible, Torah, Quran, Vedas and others are put together</div><div class="clear"></div></a>
-        <a class="card link" href="#/myths"><div class="sigil">⚔︎</div><div class="title">Myths &amp; Folklore</div><div class="meta">Greek, Roman, Norse, Egyptian, Eastern and more, told in panels</div><div class="clear"></div></a>
-        <a class="card link" href="#/heavens"><div class="sigil">✶</div><div class="title">The Heavens</div><div class="meta">The constellations, their myths, and how astronomy parted from astrology</div><div class="clear"></div></a>
+        <a class="card link" href="#/texts">${art("art/wings/texts.png","wing")}<div class="sigil">¶</div><div class="title">Sacred Texts</div><div class="meta">How the Bible, Torah, Quran, Vedas and others are put together</div><div class="clear"></div></a>
+        <a class="card link" href="#/myths">${art("art/wings/myths.png","wing")}<div class="sigil">⚔︎</div><div class="title">Myths &amp; Folklore</div><div class="meta">Greek, Roman, Norse, Egyptian, Eastern and more, told in panels</div><div class="clear"></div></a>
+        <a class="card link" href="#/heavens">${art("art/wings/heavens.png","wing")}<div class="sigil">✶</div><div class="title">The Heavens</div><div class="meta">The constellations, their myths, and how astronomy parted from astrology</div><div class="clear"></div></a>
       </div>`;
     $view.innerHTML = html;
     const show = (off) => {
@@ -157,6 +158,7 @@
     if (!t) return viewTexts();
     $view.innerHTML = `
       <a class="back" href="#/texts">‹ All texts</a>
+      ${art("art/texts/" + t.id + ".png", "hero")}
       <h2>${esc(t.name)}</h2>
       <p class="lede">${esc(t.oneLine)}</p>
       <dl class="facts-dl">
@@ -179,7 +181,7 @@
         <a class="card link" href="#/read/${id}"><div class="sigil">Α</div><div class="title">${esc(c.title)}<span class="tag">Read</span></div>
         <div class="meta">${c.panels.length} panels · Greek</div><div class="clear"></div></a>`).join("")}
       <div class="region-grid">
-        ${REGIONS.map(r => `<a class="region-tile" href="#/myths/${r.id}">
+        ${REGIONS.map(r => `<a class="region-tile" href="#/myths/${r.id}">${art("art/regions/" + r.id + ".png", "tile")}
           <div class="mark">${r.mark}</div><div class="name">${esc(r.name)}</div>
           <div class="count">${r.stories.length} stories</div></a>`).join("")}
       </div>`;
@@ -191,6 +193,7 @@
     if (!r) return viewMyths();
     $view.innerHTML = `
       <a class="back" href="#/myths">‹ All regions</a>
+      ${art("art/regions/" + r.id + ".png", "hero")}
       <h2>${esc(r.name)} myths</h2>
       <p class="lede">${esc(r.blurb)}</p>
       ${r.stories.map(s => `<div class="story-row">
@@ -286,6 +289,7 @@
       <h2>${esc(c.name)}</h2>
       <p class="lede">${esc(c.meaning)}</p>
       ${starSVG(c, { cls: "star-map" })}
+      ${art("art/constellations/" + c.id + ".png", "hero")}
       <h3>The myth</h3><p>${esc(c.myth)}</p>
       <h3>From Sydney</h3><p>${esc(c.season)}</p>
       <h3>Also</h3><p>${esc(c.also)}</p>`;
@@ -320,6 +324,11 @@
     else if (a === "prose") viewProse(b);
     else if (a === "heavens") b ? viewConstellation(b) : viewHeavens();
     else viewToday();
+    $view.querySelectorAll("img.art").forEach(img => {
+      const gone = () => img.remove();
+      img.addEventListener("error", gone);
+      if (img.complete && img.naturalWidth === 0) gone();
+    });
     window.scrollTo(0, 0);
     document.querySelector('meta[name="theme-color"]').content = document.body.classList.contains("night") ? "#0d121d" : "#e6d4ad";
   }

@@ -83,3 +83,78 @@ Saving (do this, don't just paste the text):
 - Before finishing, check every file you saved is there and not empty, and list each file with its word count.
 If you can't write to GitHub, give me all 16 files in one zip named vellum-greek-myths.zip with the same names, or as downloadable files.
 ```
+
+---
+
+## 4. ChatGPT bulk batch 1: constellation figures and myth region covers (25 images)
+
+```
+You are making artwork for my app "Vellum", an old-world almanac of myths and the stars (repo woeman/vellum). Make 25 images in ONE consistent style.
+
+Style: grown-up, like a hand-coloured engraving from an old atlas or a fine illustrated book. Ink linework with cross-hatching, muted washes (ochre, umber, oxblood red, slate blue, gold), parchment-toned paper. No text, letters, captions, signatures or watermarks in any image. Dramatic, never gory. Square 1:1 (1024x1024) for all 25.
+
+Part A: 13 constellation figures, each drawn as its classical figure on a deep navy night sky with the real bright stars marked as small gold points, like an old celestial atlas:
+1. constellations/orion.png: Orion the hunter with club and lion pelt.
+2. constellations/scorpius.png: the great scorpion, tail curled, red star Antares at its heart.
+3. constellations/crux.png: the Southern Cross, four bright stars in a kite-shaped cross, with the dark Coalsack cloud beside it.
+4. constellations/centaurus.png: Chiron the wise centaur, bearded, holding a staff.
+5. constellations/taurus.png: a white bull swimming through the sea, with the Pleiades cluster on its shoulder.
+6. constellations/gemini.png: the twins Castor and Pollux standing side by side, arms linked.
+7. constellations/leo.png: the Nemean lion, mane forming a sickle shape.
+8. constellations/sagittarius.png: a centaur archer drawing a bow.
+9. constellations/lyra.png: the lyre of Orpheus with the bright star Vega.
+10. constellations/aquila.png: a great eagle carrying a thunderbolt, bright star Altair.
+11. constellations/cygnus.png: a swan with wings spread in flight along the Milky Way.
+12. constellations/andromeda.png: Andromeda chained to a sea rock, robed, looking up.
+13. constellations/ursamajor.png: the Great Bear with an unusually long tail.
+
+Part B: 12 cover images, one per mythology, each an atmospheric scene of that world (landscape and symbols, no close-up faces of gods):
+14. regions/greek.png: a marble temple on a cliff above the wine-dark Aegean, Olympus in cloud.
+15. regions/roman.png: the she-wolf beneath a fig tree by the Tiber, Rome's seven hills behind.
+16. regions/norse.png: the world tree Yggdrasil over a fjord, a squirrel on its trunk, northern lights.
+17. regions/egyptian.png: the sun boat sailing the Nile at dusk past pyramids and palms.
+18. regions/mesopotamian.png: a ziggurat over the reed marshes of Sumer, clay tablets in the foreground.
+19. regions/persian.png: the giant Simurgh bird perched on a mountain peak above a Persian garden.
+20. regions/indian.png: the churning of the ocean: a mountain used as a churn in a milky sea, a great serpent coiled around it.
+21. regions/chinese.png: a dragon in mist over terraced mountains, a crescent moon.
+22. regions/japanese.png: a torii gate at the sea's edge at sunrise, waves in woodblock style.
+23. regions/celtic.png: four white swans on a misty Irish lake, standing stones on the shore.
+24. regions/slavic.png: a hut on chicken legs in a birch forest at dusk, a glowing firebird feather on the ground.
+25. regions/folk.png: an open book of tales by candlelight, a lamp, a ship and a fox in the margins.
+
+Saving (do this, don't just show me the images):
+- Repo: woeman/vellum, branch: chatgpt/art-batch-1 (create it from main)
+- Folder: art/ (so files land at art/constellations/orion.png, art/regions/greek.png and so on, using exactly the names above)
+- Then open a pull request into main titled "Art batch 1: constellations and myth regions".
+If you can't write to GitHub, give me two zips with the same folder structure inside: vellum-art-1-constellations.zip (13 files) and vellum-art-1-regions.zip (12 files), as download links.
+If you can't make all 25 in one go, do them in order in groups, and keep going until all 25 exist.
+At the end, list all 25 file names and confirm each is saved and not empty.
+```
+
+---
+
+## 5. Gemini bulk batch 1: sacred text headers and wing banners (14 images)
+
+```
+Make 14 images for my app "Vellum", an old-world almanac. Same style for all: like a page from a fine illuminated manuscript or an old engraved atlas, warm parchment, ink and faint gold leaf, grown-up and calm. Respectful still lifes of books and objects only: no people, no faces, no figures of God, gods, prophets or saints, and no readable words or letters in any script. No logos or watermarks.
+
+Part A, 11 headers for the Sacred Texts pages, landscape 4:3:
+1. "bible": an open illuminated medieval codex on a wooden lectern, candlelight.
+2. "tanakh": a Torah scroll on its two wooden rollers, partly open, with a silver pointer beside it.
+3. "quran": a closed, finely bound manuscript on a carved wooden book stand, its cover decorated with geometric and floral gold patterns.
+4. "vedas": stacks of palm-leaf manuscripts tied with cord beside a small oil lamp and marigolds.
+5. "gita": an ornate chariot wheel beside palm-leaf pages, dawn light over a wide plain.
+6. "tipitaka": three woven baskets holding palm-leaf manuscripts, lotus flowers floating in a bowl nearby.
+7. "taoteching": bound bamboo slips, a brush and ink stone, misty mountains through a window.
+8. "confucian": a scholar's desk with bamboo slips, a brush, an ink stone and a hexagram carved in jade.
+9. "granth": a large book resting on a raised platform under an embroidered canopy, wrapped in richly coloured cloths.
+10. "avesta": a sacred fire burning in a tall brass vessel in a quiet stone temple.
+11. "kojiki": a scroll beside a small Shinto shrine with a straw rope and paper streamers, cedar trees behind.
+
+Part B, 3 wide banners for the app's three sections, 16:7 (very wide):
+12. "wing-texts": a long shelf of ancient books and scrolls from many cultures.
+13. "wing-myths": an old map border crowded with sea monsters, dragons, ships and heroes in silhouette.
+14. "wing-heavens": a deep navy star chart with gold constellation lines and a brass astrolabe.
+
+Saving: you can't save images straight to Drive, so put all 14 into ONE Google Doc named "Vellum art 1", one image per page, each with a small label line above it giving its name in quotes (e.g. "quran"). Save that Doc in my Google Drive in a folder named "Vellum" (create the folder if it doesn't exist). Then tell me the Doc's name and folder so I can find it.
+```
