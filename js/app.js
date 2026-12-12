@@ -152,6 +152,27 @@
     return "";
   }
 
+  // Agora (woeman.github.io/Agora) is the sister game of philosophers. Pages whose world
+  // a champion comes from link to that champion's folio there.
+  const AGORA_URL = "https://woeman.github.io/Agora/";
+  const AGORA = {
+    "texts/bible": [["augustine", "Augustine"], ["aquinas", "Thomas Aquinas"], ["ockham", "William of Ockham"]],
+    "texts/quran": [["avicenna", "Avicenna"], ["averroes", "Averroes"]],
+    "texts/tanakh": [["spinoza", "Baruch Spinoza"]],
+    "texts/confucian": [["confucius", "Confucius"]],
+    "texts/taoteching": [["laozi", "Laozi"], ["zhuangzi", "Zhuangzi"]],
+    "texts/tipitaka": [["buddha", "The Buddha"], ["nagarjuna", "Nāgārjuna"]],
+    "myths/greek": [["socrates", "Socrates"], ["plato", "Plato"], ["aristotle", "Aristotle"], ["heraclitus", "Heraclitus"], ["diogenes", "Diogenes"], ["epicurus", "Epicurus"], ["epictetus", "Epictetus"], ["pyrrho", "Pyrrho"]],
+    "myths/roman": [["marcus", "Marcus Aurelius"], ["seneca", "Seneca"]]
+  };
+  function agoraHTML(key) {
+    const list = AGORA[key];
+    if (!list) return "";
+    return `<h3>In Agora</h3>
+      <p class="agora">Thinkers from this world fight their corner in Agora, the philosophers' game: ${list.map(([id, name]) =>
+        `<a href="${AGORA_URL}#folio=${id}" target="_blank" rel="noopener">${esc(name)}</a>`).join(", ")}.</p>`;
+  }
+
   function viewText(id) {
     document.body.classList.remove("night");
     const t = TEXTS.find(x => x.id === id);
@@ -169,7 +190,8 @@
       <h3>How it is built</h3>
       ${structureHTML(t)}
       <h3>Worth knowing</h3>
-      <ul class="facts">${t.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>`;
+      <ul class="facts">${t.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
+      ${agoraHTML("texts/" + t.id)}`;
   }
 
   function viewMyths() {
@@ -198,7 +220,8 @@
       <p class="lede">${esc(r.blurb)}</p>
       ${r.stories.map(s => `<div class="story-row">
         ${s.ready ? `<a class="t" href="#/read/${s.id}">${esc(s.title)}</a><span class="tag">Read</span>` : `<span class="t">${esc(s.title)}</span><span class="tag soon">Soon</span>`}
-        <p>${esc(s.summary)}</p></div>`).join("")}`;
+        <p>${esc(s.summary)}</p></div>`).join("")}
+      ${agoraHTML("myths/" + r.id)}`;
   }
 
   function panelPlaceholder(i, scene) {
