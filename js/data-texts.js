@@ -232,7 +232,30 @@ const TEXTS = [
     shelves: [
       { name: "Kojiki, three volumes", note: "", groups: [ { name: "", books: ["Age of the gods","Early emperors","Later emperors to Suiko"] } ]}
     ],
-    facts: [ "The stories of Izanagi and Izanami and of Amaterasu in the cave come from here. See the Japanese myths." ]
+    facts: [ "The stories of Izanagi and Izanami and of Amaterasu in the cave come from here. See the Japanese myths." ]  },
+  {
+    id: "vodou",
+    name: "Haitian Vodou",
+    sigil: "✢",
+    readers: "A living faith with no single book, served in Haiti and its diaspora",
+    language: "Haitian Creole, with Fon, Yoruba and Kongo words kept in its songs",
+    when: "Took shape in 18th-century Saint-Domingue, among enslaved West and Central Africans",
+    oneLine: "A religion kept in songs, prayers, drumming and the practice of its temples, not in a scripture. Its spirits, the lwa, are grouped into nations, nanchon.",
+    shape: "groups",
+    groups: [
+      { name: "Rada", note: "Cool and calm, with roots in Dahomey (the Fon)", items: ["Papa Legba", "Damballah", "Erzulie Freda", "Agwe", "Ogou"] },
+      { name: "Petwo", note: "Hot and fast, born in Haiti with Kongo roots", items: ["Erzulie Dantor", "Marinette", "Ti Jean Petwo"] },
+      { name: "Gede", note: "Spirits of death, and of life and laughter", items: ["Baron Samedi", "Maman Brigitte", "Gede Nibo"] }
+    ],
+    facts: [
+      "Bondye, the good god, is the creator, but far away. People serve the lwa, who take a direct part in daily life.",
+      "Ceremonies are led by an oungan (priest) or manbo (priestess) in a temple called an ounfò, around a centre post, the poto mitan.",
+      "Each lwa has a vèvè, a sacred design traced on the ground in cornmeal to call it.",
+      "When a lwa takes part in a ceremony it is said to mount a servitor, like a rider on a horse.",
+      "Many who serve the lwa are also Catholic, and several lwa are pictured as saints.",
+      "Haiti recognised Vodou as an official religion in 2003.",
+      "The pin-stuck \"voodoo doll\" and the walking-dead zombie come mostly from Hollywood and European folk magic, not from Vodou practice. See the Haitian Vodou myths."
+    ]
   }
 ];
 
@@ -248,5 +271,6 @@ const TEXT_TIMELINE = [
   { id: "bible", label: "New Testament", from: 50, to: 120 },
   { id: "quran", label: "Quran", from: 610, to: 650 },
   { id: "kojiki", label: "Kojiki", from: 712, to: 720 },
-  { id: "granth", label: "Adi Granth", from: 1604, to: 1708 }
+  { id: "granth", label: "Adi Granth", from: 1604, to: 1708 },
+  { id: "vodou", label: "Haitian Vodou", from: 1700, to: 1800 }
 ];

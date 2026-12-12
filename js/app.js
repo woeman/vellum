@@ -11,8 +11,8 @@
   function buildPool() {
     const pool = [];
     REGIONS.forEach(r => r.stories.forEach(s => pool.push({
-      kind: r.name + " myth", title: s.title, text: s.summary,
-      link: s.ready ? "#/read/" + s.id : "#/myths/" + r.id, linkLabel: s.ready ? "Read the comic" : "More " + r.name + " myths"
+      kind: r.name, title: s.title, text: s.summary,
+      link: s.ready ? "#/read/" + s.id : s.md ? "#/tale/" + s.id : "#/myths/" + r.id, linkLabel: s.ready ? "Read the comic" : s.md ? "Read the story" : "More from " + r.name
     })));
     CONSTELLATIONS.forEach(c => pool.push({
       kind: "In the sky", title: c.name + ", " + c.meaning, text: c.myth,
@@ -62,7 +62,7 @@
       <h2>The three wings</h2>
       <div class="wings">
         <a class="card link" href="#/texts">${art("art/wings/texts.webp","wing")}<div class="sigil">¶</div><div class="title">Sacred Texts</div><div class="meta">How the Bible, Torah, Quran, Vedas and others are put together</div><div class="clear"></div></a>
-        <a class="card link" href="#/myths">${art("art/wings/myths.webp","wing")}<div class="sigil">⚔︎</div><div class="title">Myths &amp; Folklore</div><div class="meta">Greek, Roman, Norse, Egyptian, Eastern and more, told in panels</div><div class="clear"></div></a>
+        <a class="card link" href="#/myths">${art("art/wings/myths.webp","wing")}<div class="sigil">⚔︎</div><div class="title">Myths &amp; Folklore</div><div class="meta">A world atlas of myth, from the Yoruba orishas and Anansi to Norse, Greek and Japanese</div><div class="clear"></div></a>
         <a class="card link" href="#/heavens">${art("art/wings/heavens.webp","wing")}<div class="sigil">✶</div><div class="title">The Heavens</div><div class="meta">The constellations, their myths, and how astronomy parted from astrology</div><div class="clear"></div></a>
       </div>`;
     $view.innerHTML = html;
@@ -135,6 +135,13 @@
         </div>`;
       }).join("");
     }
+    if (t.shape === "groups") {
+      return t.groups.map(g => `<div class="shelf">
+          <div class="shelf-name">${esc(g.name)}</div>
+          ${g.note ? `<div class="shelf-note">${esc(g.note)}</div>` : ""}
+          <ul class="group-list">${g.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+        </div>`).join("") + `<p class="small">A few of the lwa in each nation. Houses differ in whom they serve and how.</p>`;
+    }
     if (t.shape === "bars") {
       const mx = Math.max(...t.bars);
       return `<div class="bars" role="img" aria-label="${esc(t.barLabel)}">
@@ -198,15 +205,56 @@
     document.body.classList.remove("night");
     $view.innerHTML = `
       <h2>Myths &amp; Folklore</h2>
-      <p class="lede">The old stories, region by region. Ready ones open as an illustrated reader; the rest are waiting for their art.</p>
+      <p class="lede">A world atlas of myth, part of the world by part of the world. Ready stories open as an illustrated reader; the rest are waiting for their art.</p>
+      <div class="chips">${CONTINENTS.map(c => `<button type="button" class="chip" data-c="${c.id}">${esc(c.name)}</button>`).join("")}<button type="button" class="chip" data-c="echoes">Echoes</button></div>
       ${Object.entries(COMICS).map(([id, c]) => `
         <a class="card link" href="#/read/${id}"><div class="sigil">Α</div><div class="title">${esc(c.title)}<span class="tag">Read</span></div>
         <div class="meta">${c.panels.length} panels · Greek</div><div class="clear"></div></a>`).join("")}
-      <div class="region-grid">
-        ${REGIONS.map(r => `<a class="region-tile" href="#/myths/${r.id}">${art("art/regions/" + r.id + ".png", "tile")}
+      ${CONTINENTS.map(c => `<section class="continent" id="c-${c.id}">
+        ${art("art/continents/" + c.id + ".png", "wing")}
+        <h3>${esc(c.name)}</h3><p class="small">${esc(c.blurb)}</p>
+        ${c.regions.length ? `<div class="region-grid">${c.regions.map(id => REGIONS.find(r => r.id === id)).map(r => `<a class="region-tile" href="#/myths/${r.id}">${art("art/regions/" + r.id + ".png", "tile")}
           <div class="mark">${r.mark}</div><div class="name">${esc(r.name)}</div>
-          <div class="count">${r.stories.length} stories</div></a>`).join("")}
-      </div>`;
+          <div class="count">${r.stories.length} stories</div></a>`).join("")}</div>` : ""}
+        ${c.coming.length ? `<p class="coming">Coming: ${c.coming.map(esc).join(", ")}.</p>` : ""}
+      </section>`).join("")}
+      <section class="continent" id="c-echoes">
+        <h3>Echoes: same story, different world</h3>
+        <p class="small">The same shapes turn up all over the map.</p>
+        ${ECHOES.map(e => `<a class="card link" href="#/echoes/${e.id}"><div class="sigil">${e.mark}</div><div class="title">${esc(e.title)}</div>
+          <div class="meta">${e.items.length} worlds</div><div class="clear"></div></a>`).join("")}
+      </section>`;
+    $view.querySelectorAll(".chip").forEach(b => b.onclick = () => {
+      const el = document.getElementById("c-" + b.dataset.c);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
+  // a prose retelling for a story with no comic yet (story.md set in data-myths.js)
+  function viewTale(id) {
+    document.body.classList.remove("night");
+    const r = REGIONS.find(x => x.stories.some(st => st.id === id));
+    const st = r && r.stories.find(x => x.id === id);
+    if (!st || !st.md) return viewMyths();
+    $view.innerHTML = `<a class="back" href="#/myths/${r.id}">‹ ${esc(r.name)}</a>${art("art/stories/" + st.id + ".webp", "hero")}<div class="prose">Unrolling…</div>`;
+    fetch(st.md).then(x => x.ok ? x.text() : Promise.reject()).then(t => {
+      $view.querySelector(".prose").innerHTML = md(t);
+    }).catch(() => { $view.querySelector(".prose").textContent = "This story couldn't be loaded."; });
+  }
+
+  function viewEchoes(id) {
+    document.body.classList.remove("night");
+    const e = ECHOES.find(x => x.id === id);
+    if (!e) return viewMyths();
+    const regionName = rid => { const r = REGIONS.find(x => x.id === rid); return r ? r.name : (CONTINENTS.find(c => c.id === rid) || {}).name || ""; };
+    $view.innerHTML = `
+      <a class="back" href="#/myths">‹ All regions</a>
+      ${art("art/echoes/" + e.id + ".png", "hero")}
+      <h2>${esc(e.title)}</h2>
+      <p class="lede">${esc(e.blurb)}</p>
+      ${e.items.map(i => `<div class="story-row">
+        <span class="t">${esc(i.name)}</span> ${REGIONS.some(r => r.id === i.region) ? `<a class="tag" href="#/myths/${i.region}">${esc(regionName(i.region))}</a>` : `<span class="tag soon">${esc(regionName(i.region))}</span>`}
+        <p>${esc(i.text)}</p></div>`).join("")}`;
   }
 
   function viewRegion(id) {
@@ -214,12 +262,13 @@
     const r = REGIONS.find(x => x.id === id);
     if (!r) return viewMyths();
     $view.innerHTML = `
-      <a class="back" href="#/myths">‹ All regions</a>
+      <a class="back" href="#/myths">‹ ${esc((CONTINENTS.find(c => c.regions.includes(r.id)) || { name: "All regions" }).name)}</a>
       ${art("art/regions/" + r.id + ".png", "hero")}
-      <h2>${esc(r.name)} myths</h2>
+      <h2>${esc(r.name)}</h2>
       <p class="lede">${esc(r.blurb)}</p>
       ${r.stories.map(s => `<div class="story-row">
-        ${s.ready ? `<a class="t" href="#/read/${s.id}">${esc(s.title)}</a><span class="tag">Read</span>` : `<span class="t">${esc(s.title)}</span><span class="tag soon">Soon</span>`}
+        ${art("art/stories/" + s.id + ".webp", "story-art")}
+        ${s.ready ? `<a class="t" href="#/read/${s.id}">${esc(s.title)}</a><span class="tag">Read</span>` : s.md ? `<a class="t" href="#/tale/${s.id}">${esc(s.title)}</a><span class="tag">Read</span>` : `<span class="t">${esc(s.title)}</span><span class="tag soon">Soon</span>`}
         <p>${esc(s.summary)}</p></div>`).join("")}
       ${agoraHTML("myths/" + r.id)}`;
   }
@@ -339,12 +388,14 @@
   function route() {
     const h = location.hash.replace(/^#\/?/, "");
     const [a, b] = h.split("/");
-    const tab = { "": "today", texts: "texts", myths: "myths", read: "myths", prose: "myths", heavens: "heavens" }[a] || "today";
+    const tab = { "": "today", texts: "texts", myths: "myths", read: "myths", prose: "myths", echoes: "myths", tale: "myths", heavens: "heavens" }[a] || "today";
     document.querySelectorAll("nav.tabs a").forEach(el => el.classList.toggle("on", el.dataset.tab === tab));
     if (a === "texts") b ? viewText(b) : viewTexts();
     else if (a === "myths") b ? viewRegion(b) : viewMyths();
     else if (a === "read") viewReader(b);
     else if (a === "prose") viewProse(b);
+    else if (a === "echoes") viewEchoes(b);
+    else if (a === "tale") viewTale(b);
     else if (a === "heavens") b ? viewConstellation(b) : viewHeavens();
     else viewToday();
     $view.querySelectorAll("img.art").forEach(img => {

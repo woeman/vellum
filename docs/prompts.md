@@ -158,3 +158,126 @@ Part B, 3 wide banners for the app's three sections, 16:7 (very wide):
 
 Saving: you can't save images straight to Drive, so put all 14 into ONE Google Doc named "Vellum art 1", one image per page, each with a small label line above it giving its name in quotes (e.g. "quran"). Save that Doc in my Google Drive in a folder named "Vellum" (create the folder if it doesn't exist). Then tell me the Doc's name and folder so I can find it.
 ```
+
+## 6. Grok: world atlas retellings, set of four
+
+Each one saves prose retellings for the atlas stories. Once the files land, the app shows a Read link for each story (set `md` on the story in js/data-myths.js).
+
+### Grok 1: Yoruba, Fon of Dahomey (8 stories)
+
+```
+In my GitHub repo woeman/vellum, create a branch named grok/vellum-africa-1 from main. Add these 8 Markdown files to that branch, one file per commit, with the commit message "Vellum: <file name>". Use these exact paths, because the app reads them from there.
+
+Yoruba:
+- stories/yoruba/obatala-earth.md: Obatala and the Making of the Earth
+- stories/yoruba/eshu-hat.md: Eshu and the Two-Coloured Hat
+- stories/yoruba/oshun-rain.md: Oshun Brings Back the Rain
+- stories/yoruba/shango.md: Shango, King of Oyo
+- stories/yoruba/olokun-flood.md: Olokun's Flood
+Fon of Dahomey:
+- stories/fon/mawu-lisa.md: Mawu-Lisa and the Rainbow Serpent
+- stories/fon/legba-sky.md: Legba and the Distant Sky
+- stories/fon/dan.md: Dan, the Serpent of the Rainbow
+
+Rules:
+- Each file: a first line "# " plus the title, then one italic line naming where the story comes from (the people and the source, e.g. "*Akan, Ghana. Told by many tellers; collected by R. S. Rattray, 1930.*"), then 350 to 600 words in two to four sections, each starting "## ".
+- Retell it the way the people who tell it would recognise: their names, places and details. Where tellings differ, follow the best-known one and mention the main variant in one sentence.
+- Plain, warm storytelling English for an adult reader, Australian spelling. No modern slang, no jokes at the culture's expense, nothing gory.
+- These are sacred stories of living religions (Yoruba religion and Fon Vodun) still practised today. Tell them with respect, as "in Yoruba tradition" or "the Fon tell", never as superstition. Don't invent prayers, rituals or praise names, and don't describe initiation secrets.
+
+After each commit, open that file on GitHub on the branch and check its size. A full retelling is well over 1.5 KB. If a file shows under 1 KB, looks empty, or you aren't sure it saved, paste that file's full contents here in a code block with its path above it, then carry on.
+
+When you're done, list each path with its size.
+```
+
+### Grok 2: Akan (Anansi), Mande (the Sundiata epic), Ethiopian (10 stories)
+
+```
+In my GitHub repo woeman/vellum, create a branch named grok/vellum-africa-2 from main. Add these 10 Markdown files to that branch, one file per commit, with the commit message "Vellum: <file name>". Use these exact paths, because the app reads them from there.
+
+Akan (Anansi):
+- stories/akan/anansi-stories.md: How Anansi Bought the Sky God's Stories
+- stories/akan/anansi-wisdom.md: Anansi and the Pot of Wisdom
+- stories/akan/anansi-turtle.md: Anansi and Turtle's Dinner
+- stories/akan/nyame-sky.md: Why the Sky Is So High
+Mande (the Sundiata epic):
+- stories/mande/sogolon.md: Sogolon, the Buffalo Woman
+- stories/mande/sundiata.md: Sundiata, the Lion of Mali
+- stories/mande/balafon.md: Balla Fasséké and the Sacred Balafon
+Ethiopian:
+- stories/ethiopian/makeda.md: Makeda, Queen of Sheba
+- stories/ethiopian/lalibela.md: Lalibela's Churches
+- stories/ethiopian/kaldi.md: Kaldi and the Dancing Goats
+
+Rules:
+- Each file: a first line "# " plus the title, then one italic line naming where the story comes from (the people and the source, e.g. "*Akan, Ghana. Told by many tellers; collected by R. S. Rattray, 1930.*"), then 350 to 600 words in two to four sections, each starting "## ".
+- Retell it the way the people who tell it would recognise: their names, places and details. Where tellings differ, follow the best-known one and mention the main variant in one sentence.
+- Plain, warm storytelling English for an adult reader, Australian spelling. No modern slang, no jokes at the culture's expense, nothing gory.
+- Some of these come from living traditions. Tell them with respect, never as superstition or horror, and don't invent rituals.
+
+After each commit, open that file on GitHub on the branch and check its size. A full retelling is well over 1.5 KB. If a file shows under 1 KB, looks empty, or you aren't sure it saved, paste that file's full contents here in a code block with its path above it, then carry on.
+
+When you're done, list each path with its size.
+```
+
+### Grok 3: Zulu, San (|xam), Spirits and creatures of Africa (12 stories)
+
+```
+In my GitHub repo woeman/vellum, create a branch named grok/vellum-africa-3 from main. Add these 12 Markdown files to that branch, one file per commit, with the commit message "Vellum: <file name>". Use these exact paths, because the app reads them from there.
+
+Zulu:
+- stories/zulu/unkulunkulu.md: Unkulunkulu and the Reeds
+- stories/zulu/chameleon.md: The Chameleon and the Lizard
+- stories/zulu/inkanyamba.md: Inkanyamba, the Storm Serpent
+San (|xam):
+- stories/san/kaggen-eland.md: |Kaggen Makes the Eland
+- stories/san/milky-way.md: The Girl Who Made the Stars
+- stories/san/kaggen-moon.md: How the Moon Was Made
+Spirits and creatures of Africa:
+- stories/african-creatures/mami-wata.md: Mami Wata
+- stories/african-creatures/impundulu.md: Impundulu, the Lightning Bird
+- stories/african-creatures/grootslang.md: The Grootslang
+- stories/african-creatures/ninki-nanka.md: Ninki Nanka
+- stories/african-creatures/tokoloshe.md: The Tokoloshe
+- stories/african-creatures/adze.md: The Adze
+
+Rules:
+- Each file: a first line "# " plus the title, then one italic line naming where the story comes from (the people and the source, e.g. "*Akan, Ghana. Told by many tellers; collected by R. S. Rattray, 1930.*"), then 350 to 600 words in two to four sections, each starting "## ".
+- Retell it the way the people who tell it would recognise: their names, places and details. Where tellings differ, follow the best-known one and mention the main variant in one sentence.
+- Plain, warm storytelling English for an adult reader, Australian spelling. No modern slang, no jokes at the culture's expense, nothing gory.
+- Some of these come from living traditions. Tell them with respect, never as superstition or horror, and don't invent rituals.
+
+After each commit, open that file on GitHub on the branch and check its size. A full retelling is well over 1.5 KB. If a file shows under 1 KB, looks empty, or you aren't sure it saved, paste that file's full contents here in a code block with its path above it, then carry on.
+
+When you're done, list each path with its size.
+```
+
+### Grok 4: Haitian folk tales, Caribbean folklore, Gullah and the American South (10 stories)
+
+```
+In my GitHub repo woeman/vellum, create a branch named grok/vellum-atlantic from main. Add these 10 Markdown files to that branch, one file per commit, with the commit message "Vellum: <file name>". Use these exact paths, because the app reads them from there.
+
+Haitian folk tales:
+- stories/haitian-tales/bouki-malice.md: Bouki and Ti Malice
+- stories/haitian-tales/orange-tree.md: The Magic Orange Tree
+- stories/haitian-tales/krik-krak.md: Krik? Krak!
+Caribbean folklore:
+- stories/caribbean/anansi-jamaica.md: Bredda Anansi in Jamaica
+- stories/caribbean/la-diablesse.md: La Diablesse
+- stories/caribbean/soucouyant.md: The Soucouyant
+- stories/caribbean/papa-bois.md: Papa Bois
+- stories/caribbean/duppies.md: Duppies
+Gullah and the American South:
+- stories/gullah/brer-rabbit.md: Brer Rabbit and the Tar-Baby
+- stories/gullah/flying-africans.md: The Flying Africans
+
+Rules:
+- Each file: a first line "# " plus the title, then one italic line naming where the story comes from (the people and the source, e.g. "*Akan, Ghana. Told by many tellers; collected by R. S. Rattray, 1930.*"), then 350 to 600 words in two to four sections, each starting "## ".
+- Retell it the way the people who tell it would recognise: their names, places and details. Where tellings differ, follow the best-known one and mention the main variant in one sentence.
+- Plain, warm storytelling English for an adult reader, Australian spelling. No modern slang, no jokes at the culture's expense, nothing gory.
+- Some of these come from living traditions. Tell them with respect, never as superstition or horror, and don't invent rituals.
+
+After each commit, open that file on GitHub on the branch and check its size. A full retelling is well over 1.5 KB. If a file shows under 1 KB, looks empty, or you aren't sure it saved, paste that file's full contents here in a code block with its path above it, then carry on.
+
+When you're done, list each path with its size.
+```
