@@ -45,11 +45,11 @@ Save to `incoming/constellation-art/<name>.png`, 1024×1024. Square. The myth be
 
 `antlia`, `apus`, `aquarius`, `ara`, `aries`, `auriga`, `bootes`, `caelum`, `camelopardalis`, `cancer`, `canesvenatici`, `canismajor`, `canisminor`, `capricornus`, `carina`, `cassiopeia`, `cepheus`, `cetus`, `chamaeleon`, `circinus`, `columba`, `comaberenices`, `coronaaustralis`, `coronaborealis`, `corvus`, `crater`, `delphinus`, `dorado`, `draco`, `equuleus`, `eridanus`, `fornax`, `grus`, `hercules`, `horologium`, `hydra`, `hydrus`, `indus`, `lacerta`, `leominor`, `lepus`, `libra`, `lupus`, `lynx`, `mensa`, `microscopium`, `monoceros`, `musca`, `norma`, `octans`, `ophiuchus`, `pavo`, `pegasus`, `perseus`, `phoenix`, `pictor`, `pisces`, `piscisaustrinus`, `puppis`, `pyxis`, `reticulum`, `sagitta`, `sculptor`, `scutum`, `serpens`, `sextans`, `telescopium`, `triangulum`, `triangulumaustrale`, `tucana`, `ursaminor`, `vela`, `virgo`, `volans`, `vulpecula`
 
-## Star chart drawings (not star signs) (57 of 76 missing)
+## Star chart drawings (not star signs) (38 of 76 missing)
 
 Save to `incoming/constellation-drawing/<name>.png`, 1024×1024. Square PNG with a transparent background. A line-and-wash drawing of the figure, laid over the star chart.
 
-`antlia`, `apus`, `caelum`, `camelopardalis`, `canesvenatici`, `chamaeleon`, `circinus`, `columba`, `comaberenices`, `crux`, `dorado`, `equuleus`, `eridanus`, `fornax`, `grus`, `hercules`, `horologium`, `hydra`, `hydrus`, `indus`, `lacerta`, `leominor`, `lepus`, `lupus`, `lynx`, `lyra`, `mensa`, `microscopium`, `monoceros`, `musca`, `norma`, `octans`, `ophiuchus`, `orion`, `pavo`, `pegasus`, `perseus`, `phoenix`, `pictor`, `piscisaustrinus`, `puppis`, `pyxis`, `reticulum`, `sagitta`, `sculptor`, `scutum`, `serpens`, `sextans`, `telescopium`, `triangulum`, `triangulumaustrale`, `tucana`, `ursamajor`, `ursaminor`, `vela`, `volans`, `vulpecula`
+`antlia`, `apus`, `caelum`, `camelopardalis`, `canesvenatici`, `chamaeleon`, `circinus`, `columba`, `comaberenices`, `crux`, `dorado`, `fornax`, `grus`, `horologium`, `hydrus`, `indus`, `lacerta`, `leominor`, `lynx`, `mensa`, `microscopium`, `monoceros`, `musca`, `norma`, `octans`, `pavo`, `phoenix`, `pictor`, `pyxis`, `reticulum`, `sculptor`, `scutum`, `sextans`, `telescopium`, `triangulumaustrale`, `tucana`, `volans`, `vulpecula`
 
 ## Star sign drawings (0 of 12 missing)
 
