@@ -1,0 +1,13 @@
+# Manohra
+
+*Thai. Thai telling of the kinnari princess Manohra (Manora) and Prince Suthon, drawn from the wider Buddhist tradition of the Sudhana-Manohara tale found in the Divyavadana and later Southeast Asian versions.*
+
+High on the slopes of the sacred mountain the kinnari lived, beings with the faces and arms of women and the wings and tails of birds. Their city was of gold and their songs travelled on the wind. Manohra was the youngest of seven sisters, daughters of the kinnara king. Sometimes the sisters flew down to a quiet lake in the Himaphan forest to bathe and to dance. They left their winged garments on the bank while they swam.
+
+A hunter named Bun had been given a magic noose by a naga. He waited in the reeds. When the sisters rose from the water he cast the noose and caught Manohra. The others took their garments and flew. Bun did not keep her for himself. He brought her to Prince Suthon, heir of the kingdom of Panchala, and the prince, seeing her grace and her sorrow, asked her to stay. In time they were married. Manohra lived in the palace and learned the ways of human speech and human hours, yet she kept a ring and a memory of the path home.
+
+Court envy grew. While Suthon was away at war a minister convinced the old king that the bird-woman brought ill fortune. Manohra was ordered to dance before the court so that she might be killed. She asked first to put on her winged garment. Once it was on her shoulders she rose into the air. Before she left she dropped the ring and told a servant where Suthon should look for her. Then she flew north toward the mountain.
+
+When Suthon returned and found her gone he set out alone. The journey took seven years, seven months and seven days. He crossed forests and deserts and the country of the yakshas. At last he reached the city of the kinnari. The king would not give his daughter to a human without proof. He set three tests. Suthon lifted a stone bench that no ordinary man could move. He shot arrows that struck targets no ordinary eye could see. For the last test Manohra and her six sisters stood before him, dressed alike, their faces the same. He recognised her by the ring she still wore. The king consented. Suthon and Manohra returned together to Panchala, and the story says their reign was long and quiet.
+
+In Thailand the tale is told as one of the Buddha’s earlier lives, with Suthon as the Bodhisatta. It is also told simply as a love story that asks a man to cross the distance between earth and the high mountains, and asks a woman to trust that he will come. The winged garment, once returned, is never taken again without her will.
