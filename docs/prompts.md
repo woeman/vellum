@@ -2,6 +2,8 @@
 
 Repo: `woeman/vellum` (branch `main`). Each prompt says exactly where to save.
 
+**Newer: [AI-GUIDE.md](../AI-GUIDE.md)** has the drop-in folders (pictures in any size and format, converted for you) and standing prompts that read `dropins/WANTED.md`. Use it for new work; the prompts below are the earlier batches.
+
 ---
 
 ## 1. ChatGPT: the Prometheus comic panels

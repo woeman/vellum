@@ -532,4 +532,13 @@
   }
   window.addEventListener("hashchange", route);
   route();
+
+  // Drop-ins (AI-GUIDE.md): a retelling saved as dropins/stories/<story-id>.md makes that "Soon" story readable.
+  if (window.DROPINS) DROPINS.ready.then(() => {
+    let added = 0;
+    DROPINS.list("story-text").forEach(it => REGIONS.forEach(r => r.stories.forEach(s => {
+      if (s.id === it.name && !s.md && !s.ready) { s.md = DROPINS.url(it); added++; }
+    })));
+    if (added && /^#\/?(myths\/|tale\/)/.test(location.hash)) route();
+  });
 })();
