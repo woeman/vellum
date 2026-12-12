@@ -57,11 +57,16 @@
 
   const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   let ready = null, world = null, countries = null, graticule = null, equator = null;
+  let frame = null, seaTex = null;   // ChatGPT's brass stand and painted ocean; the globe draws its own if they don't load
   let rot = [-20, -15, -12];   // remembered between pages, so the globe turns from where it was
   let cur = null;              // the mounted globe
 
   function load(src) {
     return new Promise((ok, bad) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = bad; document.head.appendChild(s); });
+  }
+  // an optional picture: resolves to the image, or to null if it doesn't load
+  function picture(src) {
+    return new Promise(ok => { try { const i = new Image(); i.onload = () => ok(i.naturalWidth ? i : null); i.onerror = () => ok(null); i.src = src; } catch (e) { ok(null); } });
   }
   function boot() {
     if (!ready) ready = load("vendor/d3-array.min.js").then(() => load("vendor/d3-geo.min.js")).then(() => load("vendor/topojson-client.min.js"))
@@ -70,6 +75,9 @@
         countries = topojson.feature(t, t.objects.countries).features.map(f => ({ id: +f.id, f }));
         graticule = d3.geoGraticule().step([15, 15])();
         equator = { type: "LineString", coordinates: [[-180, 0], [-90, 0], [0, 0], [90, 0], [180, 0]] };
+      }).then(() => Promise.all([picture("art/globe/globe-frame.webp"), picture("art/globe/globe-sea.webp")])).then(([f, s]) => {
+        frame = f;
+        try { if (s) { const c = document.createElement("canvas"); c.width = s.naturalWidth; c.height = s.naturalHeight; const x = c.getContext("2d"); x.drawImage(s, 0, 0); seaTex = { w: c.width, h: c.height, d: x.getImageData(0, 0, c.width, c.height).data }; } } catch (e) { seaTex = null; }
       });
     return ready;
   }
@@ -91,16 +99,45 @@
     }).catch(() => { el.classList.add("globe-off"); });
   }
 
+  // where the globe sits inside the brass stand, as fractions of the stand's width
+  const STAND = { cx: .4916, cy: .4991, r: .3546, h: 1.1538 };
+
   function size(g) {
     const css = Math.min(g.el.clientWidth || 240, 260), dpr = Math.min(window.devicePixelRatio || 1, 2);
-    g.css = css; g.dpr = dpr;
-    g.canvas.width = Math.round(css * dpr); g.canvas.height = Math.round(css * dpr);
-    g.canvas.style.width = css + "px"; g.canvas.style.height = css + "px";
+    const h = frame ? Math.round(css * STAND.h) : css;
+    g.css = css; g.h = h; g.dpr = dpr;
+    g.canvas.width = Math.round(css * dpr); g.canvas.height = Math.round(h * dpr);
+    g.canvas.style.width = css + "px"; g.canvas.style.height = h + "px";
     g.ctx = g.canvas.getContext("2d");
-    g.R = css / 2 - 16;
-    g.proj = d3.geoOrthographic().scale(g.R).translate([css / 2, css / 2]).clipAngle(90).precision(0.6);
+    if (frame) { g.cx = css * STAND.cx; g.cy = css * STAND.cy; g.R = css * STAND.r + 1; g.ring = null; }
+    else { g.cx = g.cy = css / 2; g.R = css / 2 - 16; g.ring = ringLayer(css, dpr, g.R); }
+    g.proj = d3.geoOrthographic().scale(g.R).translate([g.cx, g.cy]).clipAngle(90).precision(0.6);
     g.path = d3.geoPath(g.proj, g.ctx);
-    g.ring = ringLayer(css, dpr, g.R);
+    if (seaTex) {
+      // the painted ocean is mapped onto the ball at a modest size, then scaled up
+      const n = Math.min(Math.round(2 * g.R * dpr), 200);
+      g.sea = document.createElement("canvas"); g.sea.width = g.sea.height = n;
+      g.seaX = g.sea.getContext("2d"); g.seaImg = g.seaX.createImageData(n, n);
+    } else g.sea = null;
+  }
+
+  // paint the ocean texture onto the visible half of the ball for the current turn
+  function paintSea(g) {
+    const n = g.sea.width, out = g.seaImg.data, t = seaTex, inv = d3.geoRotation(rot).invert, D = 180 / Math.PI;
+    for (let j = 0; j < n; j++) {
+      const y = (j + .5) / n * 2 - 1;
+      for (let i = 0; i < n; i++) {
+        const x = (i + .5) / n * 2 - 1, q = x * x + y * y, o = (j * n + i) * 4;
+        if (q > 1) { out[o + 3] = 0; continue; }
+        const z = Math.sqrt(1 - q);
+        const ll = inv([Math.atan2(x, z) * D, Math.asin(-y) * D]);
+        let u = Math.floor((ll[0] + 180) / 360 * t.w) % t.w; if (u < 0) u += t.w;
+        const v = Math.min(t.h - 1, Math.max(0, Math.floor((90 - ll[1]) / 180 * t.h)));
+        const k = (v * t.w + u) * 4;
+        out[o] = t.d[k]; out[o + 1] = t.d[k + 1]; out[o + 2] = t.d[k + 2]; out[o + 3] = 255;
+      }
+    }
+    g.seaX.putImageData(g.seaImg, 0, 0);
   }
 
   function setWhere(g, key) {
@@ -200,15 +237,20 @@
   }
 
   function draw(g, glow) {
-    const x = g.ctx, css = g.css, m = css / 2, R = g.R;
+    const x = g.ctx, css = g.css, cx = g.cx, cy = g.cy, R = g.R;
     x.setTransform(g.dpr, 0, 0, g.dpr, 0, 0);
-    x.clearRect(0, 0, css, css);
+    x.clearRect(0, 0, css, g.h);
     g.proj.rotate(rot);
 
-    // sea: aged parchment
-    const sea = x.createRadialGradient(m - R * .35, m - R * .4, R * .1, m, m, R);
-    sea.addColorStop(0, "#f2e4c0"); sea.addColorStop(.7, "#dcc391"); sea.addColorStop(1, "#a9824a");
-    x.beginPath(); g.path({ type: "Sphere" }); x.fillStyle = sea; x.fill();
+    // sea: ChatGPT's painted ocean if it loaded, or aged parchment
+    if (g.sea) {
+      paintSea(g);
+      x.drawImage(g.sea, cx - R, cy - R, 2 * R, 2 * R);
+    } else {
+      const sea = x.createRadialGradient(cx - R * .35, cy - R * .4, R * .1, cx, cy, R);
+      sea.addColorStop(0, "#f2e4c0"); sea.addColorStop(.7, "#dcc391"); sea.addColorStop(1, "#a9824a");
+      x.beginPath(); g.path({ type: "Sphere" }); x.fillStyle = sea; x.fill();
+    }
 
     // engraved lines of latitude and longitude, and the equator
     x.beginPath(); g.path(graticule); x.strokeStyle = "rgba(95,62,28,.22)"; x.lineWidth = .5; x.stroke();
@@ -244,14 +286,14 @@
     }
 
     // light and shade, so it reads as a ball
-    const shade = x.createRadialGradient(m - R * .45, m - R * .5, R * .05, m, m, R * 1.02);
+    const shade = x.createRadialGradient(cx - R * .45, cy - R * .5, R * .05, cx, cy, R * 1.02);
     shade.addColorStop(0, "rgba(255,250,230,.45)"); shade.addColorStop(.35, "rgba(255,250,230,0)");
     shade.addColorStop(.8, "rgba(60,35,10,.12)"); shade.addColorStop(1, "rgba(40,22,5,.5)");
     x.beginPath(); g.path({ type: "Sphere" }); x.fillStyle = shade; x.fill();
     x.lineWidth = 1; x.strokeStyle = "rgba(60,38,12,.7)"; x.stroke();
 
-    x.setTransform(1, 0, 0, 1, 0, 0);
-    x.drawImage(g.ring, 0, 0);
+    if (frame) x.drawImage(frame, 0, 0, css, g.h);
+    else { x.setTransform(1, 0, 0, 1, 0, 0); x.drawImage(g.ring, 0, 0); }
   }
 
   window.Globe = { mount, turn, places: PLACES };
