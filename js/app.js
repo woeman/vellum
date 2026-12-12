@@ -244,8 +244,8 @@
     if (!st || !st.md) return viewMyths();
     $view.innerHTML = `<a class="back" href="#/myths/${r.id}">‹ ${esc(r.name)}</a>${art("art/stories/" + st.id + ".webp", "hero")}<div class="prose">Unrolling…</div>`;
     fetch(st.md).then(x => x.ok ? x.text() : Promise.reject()).then(t => {
-      $view.querySelector(".prose").innerHTML = md(t);
-    }).catch(() => { $view.querySelector(".prose").textContent = "This story couldn't be loaded."; });
+      const el = $view.querySelector(".prose"); if (el) el.innerHTML = md(t);
+    }).catch(() => { const el = $view.querySelector(".prose"); if (el) el.textContent = "This story couldn't be loaded."; });
   }
 
   function viewEchoes(id) {
@@ -260,7 +260,11 @@
       <p class="lede">${esc(e.blurb)}</p>
       ${e.items.map(i => `<div class="story-row">
         <span class="t">${esc(i.name)}</span> ${REGIONS.some(r => r.id === i.region) ? `<a class="tag" href="#/myths/${i.region}">${esc(regionName(i.region))}</a>` : `<span class="tag soon">${esc(regionName(i.region))}</span>`}
-        <p>${esc(i.text)}</p></div>`).join("")}`;
+        <p>${esc(i.text)}</p></div>`).join("")}
+      ${e.md ? `<div class="prose">Unrolling…</div>` : ""}`;
+    if (e.md) fetch(e.md).then(x => x.ok ? x.text() : Promise.reject()).then(t => {
+      const el = $view.querySelector(".prose"); if (el) el.innerHTML = md(t);
+    }).catch(() => { const el = $view.querySelector(".prose"); if (el) el.remove(); });
   }
 
   function viewRegion(id) {
@@ -330,8 +334,8 @@
     if (!c || !c.md) return viewMyths();
     $view.innerHTML = `<a class="back" href="#/read/${id}">‹ Back to the panels</a><div class="prose">Unrolling…</div>`;
     fetch(c.md).then(r => r.ok ? r.text() : Promise.reject()).then(t => {
-      $view.querySelector(".prose").innerHTML = md(t);
-    }).catch(() => { $view.querySelector(".prose").textContent = "This story couldn't be loaded."; });
+      const el = $view.querySelector(".prose"); if (el) el.innerHTML = md(t);
+    }).catch(() => { const el = $view.querySelector(".prose"); if (el) el.textContent = "This story couldn't be loaded."; });
   }
 
   function starSVG(c, opts = {}) {
@@ -411,6 +415,9 @@
       const gone = () => img.remove();
       img.addEventListener("error", gone);
       if (img.complete && img.naturalWidth === 0) gone();
+      // tall pictures and wide banners keep their own shape instead of a 4:3 crop
+      const fit = () => { const r = img.naturalWidth / img.naturalHeight; if (r && (r < 1.15 || r > 1.6)) img.classList.add(r < 1.15 ? "tall" : "wide"); };
+      if (img.complete && img.naturalWidth) fit(); else img.addEventListener("load", fit);
     });
     window.scrollTo(0, 0);
     document.querySelector('meta[name="theme-color"]').content = document.body.classList.contains("night") ? "#0d121d" : "#e6d4ad";

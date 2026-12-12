@@ -132,7 +132,7 @@ const REGIONS = [
 REGIONS.push(
   { id: "yoruba", name: "Yoruba", mark: "Ọ", blurb: "Sacred stories of the orishas from Ile-Ife and Oyo in what is now Nigeria and Benin, told in a religion still practised by millions.",
     stories: [
-      { id: "obatala-earth", title: "Obatala and the Making of the Earth", summary: "Below the sky there was only water. Obatala climbed down a golden chain with a snail shell of earth, a hen and a palm nut; the hen scratched the earth into dry land at Ile-Ife. In some tellings it is Oduduwa who finishes the work." },
+      { id: "obatala-earth", md: "stories/yoruba/obatala-earth.md", title: "Obatala and the Making of the Earth", summary: "Below the sky there was only water. Obatala climbed down a golden chain with a snail shell of earth, a hen and a palm nut; the hen scratched the earth into dry land at Ile-Ife. In some tellings it is Oduduwa who finishes the work." },
       { id: "eshu-hat", title: "Eshu and the Two-Coloured Hat", summary: "Eshu, the messenger at the crossroads, walks between two farmer friends in a hat red on one side and black on the other. They fall out over its colour, and learn that where you stand decides what you see." },
       { id: "oshun-rain", title: "Oshun Brings Back the Rain", summary: "When the orishas defied Olodumare, the rain stopped and the earth dried up. Oshun flew as a peacock to the house of the high god, scorched by the sun on the way, and her plea brought the rain back." },
       { id: "shango", title: "Shango, King of Oyo", summary: "Remembered as a fiery fourth king of Oyo who could call down lightning, Shango became the orisha of thunder, honoured with the double-headed axe." },
@@ -140,8 +140,8 @@ REGIONS.push(
     ]},
   { id: "akan", name: "Akan and Anansi", mark: "※", blurb: "Tales of Kwaku Anansi, the spider who owns all stories, from the Akan peoples of Ghana, carried across the Atlantic to the Caribbean.",
     stories: [
-      { id: "anansi-stories", title: "How Anansi Bought the Sky God's Stories", summary: "Nyame the sky god sells his stories for a python, a leopard, a swarm of hornets and a fairy. Small Anansi catches every one by a trick, and stories have been called Anansesem, spider stories, ever since." },
-      { id: "anansi-wisdom", title: "Anansi and the Pot of Wisdom", summary: "Anansi tries to hide all the world's wisdom in a pot at the top of a tree, but can't climb with it tied to his front. When his small son says to tie it on his back, the pot falls and wisdom scatters everywhere." },
+      { id: "anansi-stories", md: "stories/akan/anansi-stories.md", title: "How Anansi Bought the Sky God's Stories", summary: "Nyame the sky god sells his stories for a python, a leopard, a swarm of hornets and a fairy. Small Anansi catches every one by a trick, and stories have been called Anansesem, spider stories, ever since." },
+      { id: "anansi-wisdom", md: "stories/akan/anansi-wisdom.md", title: "Anansi and the Pot of Wisdom", summary: "Anansi tries to hide all the world's wisdom in a pot at the top of a tree, but can't climb with it tied to his front. When his small son says to tie it on his back, the pot falls and wisdom scatters everywhere." },
       { id: "anansi-turtle", title: "Anansi and Turtle's Dinner", summary: "Anansi keeps sending his guest Turtle back to wash his hands until the food is gone. Turtle invites him to dinner at the bottom of the river, where Anansi can't stay down without stones in his coat." },
       { id: "nyame-sky", title: "Why the Sky Is So High", summary: "The sky once hung just above people's heads. An old woman pounding fufu kept hitting it with her pestle, until Nyame moved the sky far out of reach." }
     ]},
@@ -153,14 +153,15 @@ REGIONS.push(
     ]},
   { id: "zulu", name: "Zulu", mark: "Z", blurb: "Stories of the first people and the lightning skies of KwaZulu-Natal in southern Africa.",
     stories: [
-      { id: "unkulunkulu", title: "Unkulunkulu and the Reeds", summary: "The first ancestor, Unkulunkulu, came out of a bed of reeds, uhlanga, and broke off from it the first people and the first cattle." },
-      { id: "chameleon", title: "The Chameleon and the Lizard", summary: "Unkulunkulu sent the slow chameleon to tell people they would never die, then sent the quick lizard with a message of death. The chameleon stopped to eat on the way, and the lizard arrived first." },
+      { id: "unkulunkulu", md: "stories/zulu/unkulunkulu.md", title: "Unkulunkulu and the Reeds", summary: "The first ancestor, Unkulunkulu, came out of a bed of reeds, uhlanga, and broke off from it the first people and the first cattle." },
+      { id: "chameleon", md: "stories/zulu/chameleon.md", title: "The Chameleon and the Lizard", summary: "Unkulunkulu sent the slow chameleon to tell people they would never die, then sent the quick lizard with a message of death. The chameleon stopped to eat on the way, and the lizard arrived first." },
       { id: "inkanyamba", title: "Inkanyamba, the Storm Serpent", summary: "A great serpent said to live in the pool below Howick Falls; when it flies in search of a mate, summer storms tear across the land." }
     ]},
   { id: "ethiopian", name: "Ethiopian", mark: "ኢ", blurb: "The highlands of Ethiopia: the Queen of Sheba, the Ark of the Covenant, and churches cut from living rock.",
     stories: [
       { id: "makeda", title: "Makeda, Queen of Sheba", summary: "The Kebra Nagast tells how Queen Makeda travelled to King Solomon in Jerusalem. Their son Menelik became Ethiopia's first king and, by this account, brought the Ark of the Covenant to Aksum." },
       { id: "lalibela", title: "Lalibela's Churches", summary: "Legend says King Lalibela was shown a new Jerusalem in a vision, and that angels carved on through the night after his workers slept, cutting eleven churches down into the rock." },
+      { id: "yared", title: "Saint Yared and the Three Birds", summary: "Ethiopian tradition says the young Yared was a struggling student until he watched a caterpillar climb a tree again and again and reach the top. Later, the story goes, three birds carried him to hear the songs of heaven, and he brought back the chant still sung in Ethiopian churches." },
       { id: "kaldi", title: "Kaldi and the Dancing Goats", summary: "A goatherd sees his goats dancing after eating red berries from a strange bush, and so, the legend goes, coffee was found." }
     ]},
   { id: "mande", name: "Mande and Mali", mark: "M", blurb: "The epic of Sundiata, founder of the Mali Empire, still sung by the griots of West Africa.",
@@ -172,6 +173,7 @@ REGIONS.push(
   { id: "san", name: "San", mark: "◌", blurb: "Stories of the San of southern Africa, the |xam among them, whose rock paintings are among the oldest art on earth.",
     stories: [
       { id: "kaggen-eland", title: "|Kaggen Makes the Eland", summary: "The trickster |Kaggen, the mantis, made the first eland and fed it honey in secret. When his family hunted it, he grieved, and the eland became the animal most full of power." },
+      { id: "healing-dance", title: "The Healing Dance", summary: "Around a night fire the women clap and sing while the healers dance until they enter a trance, drawing on the power the eland carries to pull sickness out of the people. Many San rock paintings are thought to show these dances." },
       { id: "milky-way", title: "The Girl Who Made the Stars", summary: "A girl threw wood ashes into the sky so that people could find their way home at night. They became the Milky Way." },
       { id: "kaggen-moon", title: "How the Moon Was Made", summary: "|Kaggen threw his shoe into the sky, and it became the moon." }
     ]},
@@ -184,7 +186,7 @@ REGIONS.push(
     ]},
   { id: "haitian-tales", name: "Haitian folk tales", mark: "K", blurb: "Stories told on Haitian porches after dark. The teller calls \"Krik?\" and the listeners answer \"Krak!\"",
     stories: [
-      { id: "bouki-malice", title: "Bouki and Ti Malice", summary: "Big, greedy Bouki and his clever little friend Ti Malice: whatever Bouki plans, Malice ends up with the food and Bouki with the blame." },
+      { id: "bouki-malice", md: "stories/haitian-tales/bouki-malice.md", title: "Bouki and Ti Malice", summary: "Big, greedy Bouki and his clever little friend Ti Malice: whatever Bouki plans, Malice ends up with the food and Bouki with the blame." },
       { id: "orange-tree", title: "The Magic Orange Tree", summary: "A girl starved by her stepmother plants an orange seed on her mother's grave and sings to it. The tree grows at her song, and when the stepmother climbs it, it grows up and away into the sky." },
       { id: "krik-krak", title: "Krik? Krak!", summary: "How a Haitian story starts: the teller asks if the listeners are ready, and they shout back that they are. If no one answers, there is no story." }
     ]},
@@ -217,6 +219,7 @@ REGIONS.push(
       { id: "impundulu", title: "Impundulu, the Lightning Bird", summary: "In Zulu and Xhosa lore, a black-and-white bird as tall as a person whose wings beat out the thunder and who comes down to earth as lightning." },
       { id: "grootslang", title: "The Grootslang", summary: "The \"great snake\" of South Africa's Richtersveld, part elephant and part serpent, said to guard a cave of diamonds that has no bottom." },
       { id: "ninki-nanka", title: "Ninki Nanka", summary: "A dragon said to live in the swamps of the Gambia and Senegal; tradition warns that anyone who sees it will fall ill." },
+      { id: "mokele-mbembe", title: "Mokele-Mbembe", summary: "Said to live in the rivers and swamps of the Congo Basin, a great long-necked creature whose name is often given as \"one who stops the flow of rivers\". Expeditions have gone looking for it; nobody has found it." },
       { id: "tokoloshe", title: "The Tokoloshe", summary: "A small, mischievous water spirit of Zulu and Xhosa folklore. Some people still raise their beds on bricks to stay out of its reach." },
       { id: "adze", title: "The Adze", summary: "In Ewe folklore of Togo and Ghana, a spirit that flies at night as a firefly and slips into houses to drain the strength of sleepers." }
     ]},
@@ -235,6 +238,39 @@ REGIONS.push(
     ]}
 );
 
+/* ---------- World atlas, batch 2: the Americas and the Pacific ---------- */
+REGIONS.push(
+  { id: "aztec", name: "Aztec (Mexica)", mark: "☼", blurb: "The Mexica of Tenochtitlan, where Mexico City stands now: suns that rise and fall, a feathered serpent, and an eagle on a cactus.",
+    stories: [
+      { id: "five-suns", md: "stories/aztec/five-suns.md", title: "The Five Suns", summary: "Four worlds were made and ended by jaguars, wind, a rain of fire and a flood. In the dark at Teotihuacan, the humble god Nanahuatzin leapt into the fire and became the Fifth Sun, the one we live under." },
+      { id: "quetzalcoatl-mictlan", title: "Quetzalcoatl in Mictlan", summary: "To make new people, Quetzalcoatl went down to Mictlan, the land of the dead, for the bones of the people before. He dropped and broke them as he fled, and the gods gave them life with their own blood, which is why people come in different sizes." },
+      { id: "coyolxauhqui", title: "Coyolxauhqui and the Birth of Huitzilopochtli", summary: "When the earth goddess Coatlicue fell pregnant from a ball of feathers, her daughter Coyolxauhqui led her four hundred brothers to kill her. Huitzilopochtli was born fully armed and cut Coyolxauhqui down; in some tellings her head became the moon." },
+      { id: "tenochtitlan", title: "The Eagle on the Cactus", summary: "Huitzilopochtli told the wandering Mexica to settle where they saw an eagle on a prickly pear cactus. They found it on an island in Lake Texcoco and founded Tenochtitlan there; the scene is on Mexico's flag today." }
+    ]},
+  { id: "maya", name: "Maya", mark: "◈", blurb: "The Popol Vuh of the K'iche' Maya of Guatemala, and the gods painted in the ancient Maya cities.",
+    stories: [
+      { id: "hero-twins", title: "The Hero Twins in Xibalba", summary: "Hunahpu and Xbalanque were summoned to play ball against the lords of Xibalba, the underworld. They outwitted every trial, from the House of Bats to their own burning, and rose into the sky as the sun and the moon." },
+      { id: "maize-people", title: "The People of Maize", summary: "The gods of the Popol Vuh tried to make people from mud and then from wood, and failed. At last they ground white and yellow maize and made the first four men from it, people who could speak, remember and give thanks." },
+      { id: "world-tree", title: "The World Tree", summary: "The ancient Maya pictured a great ceiba tree at the centre of the world, its roots in the underworld and its branches in the heavens, with a tree at each of the four directions." },
+      { id: "rabbit-moon", title: "The Rabbit in the Moon", summary: "The Maya moon goddess is often painted holding a rabbit, and across Mesoamerica people saw a rabbit, not a face, in the full moon." }
+    ]},
+  { id: "maori", name: "Māori", mark: "∿", blurb: "The stories of Aotearoa New Zealand: the sky and the earth pushed apart, and the deeds of Māui.",
+    stories: [
+      { id: "rangi-papa", md: "stories/maori/rangi-papa.md", title: "Rangi and Papa", summary: "The sky father Ranginui and the earth mother Papatūānuku lay so close that their children lived in the dark. Tāne pushed them apart with his feet, and light came into the world." },
+      { id: "maui-fish", md: "stories/maori/maui-fish.md", title: "Māui Fishes Up the North Island", summary: "With a hook made from his grandmother's jawbone, Māui hauled up a giant fish that became the North Island, Te Ika-a-Māui, the fish of Māui." },
+      { id: "maui-sun", title: "Māui Slows the Sun", summary: "The days were too short, so Māui and his brothers snared the sun with ropes and beat it until it agreed to cross the sky more slowly." },
+      { id: "mahuika", title: "Māui and the Fire Goddess", summary: "Māui put out every fire and went to his ancestress Mahuika for more. She gave him her burning fingernails one by one, then flung the last into the trees, which is why fire can still be rubbed from their wood." },
+      { id: "hine-nui", title: "Māui and Hine-nui-te-pō", summary: "Māui tried to win everlasting life by crawling through the body of Hine-nui-te-pō, the great woman of the night. A fantail laughed, she woke, and Māui died; since then, all people die." }
+    ]},
+  { id: "polynesian", name: "Polynesian", mark: "△", blurb: "Voyagers who found the islands of the vast Pacific triangle, from Hawaiʻi to Rapa Nui, and the gods who sailed with them.",
+    stories: [
+      { id: "pele", title: "Pele, Goddess of the Volcano", summary: "Pele came to Hawaiʻi by canoe and dug fire pits down the island chain, chased by her sister the sea, until she made her home in the crater of Kīlauea, where she is still honoured." },
+      { id: "hina-moon", title: "Hina Goes to the Moon", summary: "Tired of endless work, Hina left for the moon. Across Polynesia people say she can still be seen there, beating out tapa cloth." },
+      { id: "tagaloa", title: "Tagaloa Makes the Islands", summary: "In Samoan tradition, Tagaloa looked down from the heavens on endless sea. He sent a bird to look for land and threw down rocks that became the islands." },
+      { id: "wayfinding", title: "Finding the Way by the Stars", summary: "Polynesian navigators crossed thousands of miles of open ocean by reading the stars, the swells and the birds, and many island peoples trace their ancestors to Hawaiki, the homeland across the sea." }
+    ]}
+);
+
 /* The Myths tab groups regions by part of the world. "Coming" lists the next peoples to add. */
 const CONTINENTS = [
   { id: "africa", name: "Africa", blurb: "The world's oldest storytelling: orishas and tricksters, epic kings and the first painters.", regions: ["yoruba", "akan", "fon", "egyptian", "zulu", "ethiopian", "mande", "san", "african-creatures"], coming: ["Kongo", "Maasai", "Malagasy", "Amazigh"] },
@@ -242,13 +278,21 @@ const CONTINENTS = [
   { id: "middle-east", name: "The Middle East", blurb: "Clay tablets, kings of Persia and the oldest written stories.", regions: ["mesopotamian", "persian"], coming: ["Canaanite", "Arabian jinn"] },
   { id: "europe", name: "Europe and the North", blurb: "Olympus, the Eddas, the Otherworld and the birch forests.", regions: ["greek", "roman", "norse", "celtic", "slavic"], coming: ["Finnish Kalevala", "Welsh Mabinogion", "Scottish kelpies and selkies"] },
   { id: "asia", name: "Asia", blurb: "Epics, dragons, moon goddesses and the gods of Japan.", regions: ["indian", "chinese", "japanese"], coming: ["Korean", "Indonesian", "Burmese"] },
-  { id: "americas", name: "The Americas", blurb: "Feathered serpents, hero twins and the raven who stole the sun.", regions: [], coming: ["Aztec", "Maya", "Inca", "Amazonian", "Northwest Coast"] },
-  { id: "oceania", name: "Oceania", blurb: "Island voyagers, Māui's fishhook and the sky over the desert.", regions: [], coming: ["Māori", "Polynesian", "the sky stories of Aboriginal Australia, from sources communities share"] },
+  { id: "americas", name: "The Americas", blurb: "Feathered serpents, hero twins and the raven who stole the sun.", regions: ["aztec", "maya"], coming: ["Inca", "Amazonian", "Northwest Coast"] },
+  { id: "oceania", name: "Oceania", blurb: "Island voyagers, Māui's fishhook and the sky over the desert.", regions: ["maori", "polynesian"], coming: ["the sky stories of Aboriginal Australia, from sources communities share"] },
   { id: "everywhere", name: "Told everywhere", blurb: "Fables and frame tales that travelled across many lands.", regions: ["folk"], coming: [] }
 ];
 
 /* Same story, different world: the same shapes turning up across the map. */
 const ECHOES = [
+  { id: "stolen-fire", title: "The Stolen Fire", mark: "♨", md: "echoes/stolen-fire.md", blurb: "The first fire is rarely given. A trickster or a hero takes it from the ones who kept it, and people can cook and keep warm at last.",
+    items: [
+      { region: "greek", name: "Prometheus", text: "The Titan hides an ember in a fennel stalk and carries it down to mortals, and is chained to a rock for it." },
+      { region: "san", name: "|Kaggen and the ostrich", text: "The mantis tricks the ostrich into lifting the wing it hid the fire under, and runs off with the flame." },
+      { region: "americas", name: "Grandmother Spider", text: "In the Cherokee telling, Possum and Buzzard are burned trying; Grandmother Spider brings a coal home in a little clay pot." },
+      { region: "maori", name: "Māui and Mahuika", text: "Māui begs fire from his ancestress's fingernails until she flings the last flame into the trees." },
+      { region: "indian", name: "Mātariśvan and Agni", text: "In the Rigveda, Mātariśvan fetches the hidden fire, itself the god Agni, and brings it back to the world." }
+    ]},
   { id: "flood", title: "The Great Flood", mark: "≈", blurb: "Across the world, the gods drown an old world so that a new one can begin.",
     items: [
       { region: "mesopotamian", name: "Atrahasis and Utnapishtim", text: "A god warns one wise man to build a boat; birds are sent out to find dry land." },
@@ -256,7 +300,7 @@ const ECHOES = [
       { region: "indian", name: "Manu and the fish", text: "A small fish Manu saves grows huge and tows his boat to a mountaintop." },
       { region: "chinese", name: "Yu the Great", text: "Yu tames the flood over thirteen years by digging channels to the sea instead of building dams." },
       { region: "yoruba", name: "Olokun's flood", text: "The sea orisha floods the newly made land until the waters are turned back." },
-      { region: "americas", name: "The Popol Vuh", text: "The Maya gods wash away the people of wood, who had no hearts and no memory." }
+      { region: "maya", name: "The Popol Vuh", text: "The Maya gods wash away the people of wood, who had no hearts and no memory." }
     ]},
   { id: "trickster", title: "The Trickster", mark: "☋", blurb: "Small, greedy and clever, the trickster breaks the rules and changes the world by accident.",
     items: [
@@ -276,6 +320,6 @@ const ECHOES = [
       { region: "mesopotamian", name: "The huluppu tree", text: "Inanna's tree by the Euphrates, with a serpent in its roots and a bird in its crown." },
       { region: "haitian", name: "The mapou", text: "The great silk-cotton tree, home of the lwa, where offerings are left at its roots." },
       { region: "indian", name: "The upside-down fig", text: "In the Gita, an eternal tree with its roots above and its branches below." },
-      { region: "americas", name: "The ceiba", text: "For the Maya, the green ceiba stands at the centre of the world, joining underworld, earth and sky." }
+      { region: "maya", name: "The ceiba", text: "For the Maya, the green ceiba stands at the centre of the world, joining underworld, earth and sky." }
     ]}
 ];

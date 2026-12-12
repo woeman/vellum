@@ -298,6 +298,9 @@ dl.facts-dl dd { margin: 0; }
 img.art { display: block; width: 100%; object-fit: cover; }
 img.art.wing { aspect-ratio: 16 / 7; margin: -14px -16px 12px; width: calc(100% + 50px); max-width: none; }
 img.art.hero { aspect-ratio: 4 / 3; border: 1px solid rgba(90,70,48,.4); margin: 8px 0 4px; box-shadow: 0 3px 12px rgba(60,40,10,.2); }
+img.art.hero.wide { aspect-ratio: auto; height: auto; }
+img.art.hero.tall { aspect-ratio: auto; height: auto; width: auto; max-width: 100%; max-height: 78vh; margin: 8px auto 4px; }
+img.art.story-art.tall { object-position: 50% 30%; }
 img.art.tile { aspect-ratio: 1; margin: -16px -8px 8px; width: calc(100% + 16px); }
 .region-tile:has(img.art) .mark { display: none; }
 
