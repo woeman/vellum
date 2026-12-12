@@ -386,13 +386,14 @@
     </svg>`;
   }
 
-  const conTile = c => `<a class="con-tile" href="#/heavens/${c.id}">${starSVG(c)}
+  const conTile = c => `<a class="con-tile" data-id="${c.id}" href="#/heavens/${c.id}">${starSVG(c)}
     <div class="name">${c.sign ? `<span class="sym">${c.sign}&#xFE0E;</span> ` : ""}${esc(c.name)}</div><div class="meaning">${esc(c.meaning)}</div></a>`;
 
   function viewHeavens() {
     document.body.classList.add("night");
     $view.innerHTML = `
       <h2>The Heavens</h2>
+      <div class="chips sky-chips sky-all"><button class="chip" data-t="drawing" aria-pressed="false">Show all drawings</button></div>
       <p class="lede">Constellations and the stories hung on them, charted from real star positions, with notes on what you can see from Sydney.</p>
       <a class="card link" href="#/heavens/astro"><div class="title">Astronomy and astrology</div><div class="meta">One study for two thousand years, then two. The zodiac and its myths.</div></a>
       <p class="small">All 88 constellations astronomers use today to map the whole sky. Charts show real star positions with north at the top, as in a star atlas; from Sydney, the northern constellations appear upside down.</p>
@@ -403,6 +404,33 @@
     $view.querySelectorAll("[data-jump]").forEach(a => a.addEventListener("click", e => {
       e.preventDefault(); const s = document.getElementById("sky-" + a.dataset.jump); if (s) s.scrollIntoView({ behavior: "smooth" });
     }));
+    // one button for every drawing at once; it shares the setting with each chart's own Drawing button
+    const btn = $view.querySelector(".sky-all .chip"), root = $view;
+    let loaded = false;
+    const addDrawings = () => {
+      if (loaded) return; loaded = true;
+      root.querySelectorAll(".con-tile[data-id]").forEach(t => {
+        const c = CONSTELLATIONS.find(x => x.id === t.dataset.id); if (!c) return;
+        const src = drawingFor(c), probe = new Image();
+        probe.onload = () => {
+          const svg = t.querySelector("svg.sky"), lines = svg && svg.querySelector(".lines"); if (!lines || svg.querySelector(".drawing")) return;
+          const im = document.createElementNS("http://www.w3.org/2000/svg", "image");
+          im.setAttribute("class", "drawing"); im.setAttribute("href", src);
+          im.setAttribute("x", "0"); im.setAttribute("y", "0"); im.setAttribute("width", "100"); im.setAttribute("height", "100");
+          im.setAttribute("preserveAspectRatio", "xMidYMid meet");
+          svg.insertBefore(im, lines);
+        };
+        probe.src = src;
+      });
+    };
+    const setAll = on => {
+      root.querySelectorAll(".con-grid").forEach(g => g.classList.toggle("no-drawing", !on));
+      btn.setAttribute("aria-pressed", on); btn.classList.toggle("on", on);
+      btn.textContent = on ? "Hide drawings" : "Show all drawings";
+      if (on) addDrawings();
+    };
+    setAll(prefs.get("drawing", false));
+    btn.addEventListener("click", () => { const on = btn.getAttribute("aria-pressed") !== "true"; setAll(on); prefs.set("drawing", on); });
   }
 
   function viewConstellation(id) {

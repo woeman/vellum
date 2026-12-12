@@ -336,7 +336,8 @@ svg.sky .stars .glow { opacity: .16; }
 svg.sky .names text { fill: #cdbf9b; font-family: var(--serif); font-style: italic; font-size: 3.1px; opacity: .9; }
 svg.sky .drawing { opacity: .88; transition: opacity .3s; }
 .chart.no-lines .lines, .chart.no-names .names { display: none; }
-.chart.no-drawing .drawing { opacity: 0; }
+.chart.no-drawing .drawing, .con-grid.no-drawing .drawing { opacity: 0; }
+.sky-all { margin: 4px 0 10px; }
 .sky-chips { justify-content: center; margin: 10px 0 2px; }
 body.night .chip { color: var(--star); border-color: rgba(232,195,122,.35); }
 body.night .chip.on { background: rgba(232,195,122,.14); border-color: #e8c37a; color: #e8c37a; }
