@@ -1,17 +1,19 @@
 ---
-title: Rangi and Papa Separated by Tāne
+title: Rangi and Papa
 culture: Māori
-region: Aotearoa New Zealand
-source: Traditional oral accounts recorded by early ethnographers such as George Grey and Elsdon Best; widely attested in Māori tradition.
-summary: The sky father Ranginui and earth mother Papatūānuku are locked in embrace until their son Tāne separates them, bringing light into the world.
+region: Aotearoa (New Zealand)
+source: Widely told; early written accounts include those collected by Sir George Grey in the 1850s.
+summary: The sky father Ranginui and earth mother Papatūānuku lie in a close embrace until their son Tāne forces them apart, letting light into the world.
 ---
 
-In the beginning, Ranginui, the sky father, and Papatūānuku, the earth mother, lay locked together in a close embrace. Their many children lived in the narrow darkness between them. Among the children were Tāne, god of the forests, Tangaroa of the sea, Rongo of cultivated food, Haumia of wild food, Tū of war, and Tāwhirimātea of the winds.
+# Rangi and Papa
 
-The children grew and spoke of what it would be like to have light and space. Tū suggested killing their parents so that the children could live freely. Tāne disagreed. He said it would be better to push the parents apart, leaving Ranginui as a stranger in the sky and Papatūānuku below to nourish them. The others agreed, except for Tāwhirimātea, who grieved at the idea of separating their parents.
+In the beginning Ranginui, the sky, and Papatūānuku, the earth, lay locked together. Their many children lived in the narrow darkness between them. There was no light and no room to stand. Among the children were Tāne, god of forests and birds; Tangaroa, god of the sea; Rongo, god of cultivated food; Haumia-tiketike, god of wild food; Tūmatauenga, god of war; and Tāwhirimātea, god of winds and storms.
 
-Rongo tried first to push them apart, then Tangaroa, then Haumia. None could force the parents open. Tāne then lay on his back with his shoulders against Papatūānuku and his feet against Ranginui. He pushed with his strong legs, stretching every sinew. With cries of grief the parents were pried apart. Light entered the world for the first time. The children could stand and move.
+The children grew restless. They spoke of what it would be like to live in the light. Tūmatauenga proposed that they kill their parents. Tāne disagreed. He said it would be better to push the parents apart, so that Ranginui could rise and become a stranger in the sky while Papatūānuku remained below to nurture them. The others agreed to try separation rather than death.
 
-Tāwhirimātea was angry. He rose to join his father in the sky and sent storms against his brothers. The others scattered: Tangaroa to the sea, Tāne to the forests, Rongo and Haumia to the earth. Tū alone stood firm and later turned on his brothers. In the end a kind of peace settled. Ranginui and Papatūānuku still long for each other. His tears fall as rain; her sighs rise as mist.
+One by one the brothers tried to force their parents apart. Rongo pushed, then Tangaroa, then Haumia-tiketike. None could move them. At last Tāne lay on his back, set his shoulders against the earth and his feet against the sky, and pushed with all his strength. He stretched until Ranginui and Papatūānuku cried out in grief and were torn apart. Light poured in. For the first time the children saw the world.
 
-This is the best-known telling of the separation. In some versions the children are fewer or the order of attempts differs, but Tāne is the one who succeeds by pushing with his legs rather than his hands. The story is told across Aotearoa and remains a foundation of Māori cosmology.
+Tāwhirimātea was angry that his parents had been separated. He rose against his brothers, driving Tangaroa into the sea and battering the forests of Tāne. Only Tūmatauenga stood firm. After the separation Tāne clothed the naked earth with trees and birds. The tears of Ranginui fell as rain, and the mist that rises from Papatūānuku is her sigh for the sky that is no longer near.
+
+Some regional tellings give the work of separation to another son, but the best-known account is the one in which Tāne, lying on his back and thrusting with his legs, creates the space in which people now live. The story is still told as the beginning of light, of weather, and of the relationship between sky and land. After the separation the children took up their own domains: Tāne clothed the earth with forest, Tangaroa filled the sea with fish, Rongo and Haumia provided food plants, and Tūmatauenga became the ancestor of human conflict and courage. Tāwhirimātea’s anger still moves in every storm that sweeps across the land, reminding people that the original embrace of sky and earth was broken and that the two remain linked by rain and mist. In this way the first separation continues to shape the world the Māori know.
