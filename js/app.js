@@ -2,6 +2,8 @@
 (function () {
   const $view = document.getElementById("view");
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const store = { get(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } },
+                  set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} } };
   const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
 
   /* ---------- daily story pool ---------- */
@@ -42,8 +44,8 @@
   /* ---------- views ---------- */
   function viewToday() {
     document.body.classList.remove("night");
-    const offset = Number(sessionStorage.getItem("vellum-offset") || 0);
-    const opened = sessionStorage.getItem("vellum-opened") === String(todayKey());
+    const offset = Number(store.get("vellum-offset") || 0);
+    const opened = store.get("vellum-opened") === String(todayKey());
     const d = new Date();
     const sunIn = lookupRange(SUN_CONSTELLATION, d);
     const sign = lookupRange(TROPICAL_SIGN, d);
@@ -76,13 +78,13 @@
           </div>
         </div>`;
       document.getElementById("another").onclick = () => {
-        const n = Number(sessionStorage.getItem("vellum-offset") || 0) + 1;
-        sessionStorage.setItem("vellum-offset", n); show(n);
+        const n = Number(store.get("vellum-offset") || 0) + 1;
+        store.set("vellum-offset", n); show(n);
       };
     };
     document.getElementById("seal").onclick = () => {
-      sessionStorage.setItem("vellum-opened", String(todayKey()));
-      show(Number(sessionStorage.getItem("vellum-offset") || 0));
+      store.set("vellum-opened", String(todayKey()));
+      show(Number(store.get("vellum-offset") || 0));
       document.getElementById("story").scrollIntoView({ behavior: "smooth", block: "start" });
     };
     if (opened) show(offset);
