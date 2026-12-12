@@ -35,4 +35,4 @@ Open `index.html` through any static server (e.g. `npx http-server .`), or turn 
 
 To make a new comic readable, add an entry to `COMICS` in `js/data-myths.js` and set `ready: true` on its story.
 
-Prompts for ChatGPT, Gemini and Grok are in `docs/prompts.md`.
+Prompts for ChatGPT, Gemini and Grok are in `docs/prompts.md`. New pictures and retellings go in the drop-in folders described in [AI-GUIDE.md](AI-GUIDE.md); GitHub checks, converts and publishes them, and `dropins/WANTED.md` lists what is still missing.

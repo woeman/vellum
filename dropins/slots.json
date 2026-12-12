@@ -1,0 +1,206 @@
+{
+  "app": "Vellum",
+  "repo": "woeman/vellum",
+  "aiBranches": [
+    "chatgpt/",
+    "grok/",
+    "gemini/"
+  ],
+  "slots": [
+    {
+      "id": "story-art",
+      "title": "Story pictures",
+      "kind": "image",
+      "from": "incoming/story-art",
+      "to": "art/stories",
+      "format": "webp",
+      "size": [
+        1200,
+        675
+      ],
+      "fit": "cover",
+      "ids": {
+        "script": {
+          "file": "js/data-myths.js",
+          "expr": "REGIONS.flatMap(r => r.stories.map(s => s.id))"
+        }
+      },
+      "what": "Landscape 16:9. One scene from the story, painted, no words in the picture."
+    },
+    {
+      "id": "story-text",
+      "title": "Story retellings",
+      "kind": "markdown",
+      "dir": "dropins/stories",
+      "ext": [
+        "md"
+      ],
+      "maxKB": 60,
+      "list": true,
+      "ids": {
+        "script": {
+          "file": "js/data-myths.js",
+          "expr": "REGIONS.flatMap(r => r.stories.map(s => s.id))"
+        }
+      },
+      "done": {
+        "script": {
+          "file": "js/data-myths.js",
+          "expr": "REGIONS.flatMap(r => r.stories.filter(s => s.md || s.ready).map(s => s.id))"
+        }
+      },
+      "rules": {
+        "title": true,
+        "sourceLine": true,
+        "minWords": 350,
+        "maxWords": 3000,
+        "only": true
+      },
+      "what": "A prose retelling in Markdown: # title, blank line, *source line in italics*, then paragraphs. Grok writes these."
+    },
+    {
+      "id": "region-art",
+      "title": "Region tiles",
+      "kind": "image",
+      "from": "incoming/region-art",
+      "to": "art/regions",
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "fit": "cover",
+      "ids": {
+        "script": {
+          "file": "js/data-myths.js",
+          "expr": "REGIONS.map(r => r.id)"
+        }
+      },
+      "what": "Square. A painted emblem scene for the whole region (its gods, land and art style)."
+    },
+    {
+      "id": "echo-art",
+      "title": "Echoes pictures",
+      "kind": "image",
+      "from": "incoming/echo-art",
+      "to": "art/echoes",
+      "format": "webp",
+      "size": [
+        1200,
+        675
+      ],
+      "fit": "cover",
+      "ids": {
+        "script": {
+          "file": "js/data-myths.js",
+          "expr": "ECHOES.map(e => e.id)"
+        }
+      },
+      "what": "Landscape 16:9. The shared story shape (a flood, a descent) told across many cultures in one picture."
+    },
+    {
+      "id": "continent-art",
+      "title": "Continent tiles",
+      "kind": "image",
+      "from": "incoming/continent-art",
+      "to": "art/continents",
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "fit": "cover",
+      "ids": {
+        "script": {
+          "file": "js/data-myths.js",
+          "expr": "CONTINENTS.map(c => c.id)"
+        }
+      },
+      "what": "Square. A painted map-like scene for the part of the world."
+    },
+    {
+      "id": "text-art",
+      "title": "Sacred text headers",
+      "kind": "image",
+      "from": "incoming/text-art",
+      "to": "art/texts",
+      "format": "webp",
+      "size": [
+        1200,
+        900
+      ],
+      "fit": "cover",
+      "ids": {
+        "script": {
+          "file": "js/data-texts.js",
+          "expr": "TEXTS.map(t => t.id)"
+        }
+      },
+      "what": "4:3. A respectful still life or manuscript scene for the text. No holy figures' faces."
+    },
+    {
+      "id": "constellation-art",
+      "title": "Constellation pictures",
+      "kind": "image",
+      "from": "incoming/constellation-art",
+      "to": "art/constellations",
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "fit": "cover",
+      "ids": {
+        "script": {
+          "file": "js/data-heavens.js",
+          "expr": "CONSTELLATIONS.map(c => c.id)"
+        }
+      },
+      "what": "Square. The myth behind the constellation, painted as a night-sky scene."
+    },
+    {
+      "id": "constellation-drawing",
+      "title": "Star chart drawings (not star signs)",
+      "kind": "image",
+      "from": "incoming/constellation-drawing",
+      "to": "art/vellum/constellations",
+      "keep": "art/vellum/constellations",
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "fit": "contain",
+      "alpha": true,
+      "ids": {
+        "script": {
+          "file": "js/data-heavens.js",
+          "expr": "CONSTELLATIONS.filter(c => !STAR_SIGNS.includes(c.id)).map(c => c.id)"
+        }
+      },
+      "what": "Square PNG with a transparent background. A line-and-wash drawing of the figure, laid over the star chart."
+    },
+    {
+      "id": "zodiac-drawing",
+      "title": "Star sign drawings",
+      "kind": "image",
+      "from": "incoming/zodiac-drawing",
+      "to": "art/vellum/zodiac",
+      "keep": "art/vellum/zodiac",
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "fit": "contain",
+      "alpha": true,
+      "ids": {
+        "script": {
+          "file": "js/data-heavens.js",
+          "expr": "STAR_SIGNS"
+        }
+      },
+      "what": "Square PNG with a transparent background, same style as the other star sign drawings."
+    }
+  ]
+}
