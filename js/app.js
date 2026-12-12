@@ -206,6 +206,7 @@
     $view.innerHTML = `
       <h2>Myths &amp; Folklore</h2>
       <p class="lede">A world atlas of myth, part of the world by part of the world. Ready stories open as an illustrated reader; the rest are waiting for their art.</p>
+      <div class="globe" id="globe"></div>
       <div class="chips">${CONTINENTS.map(c => `<button type="button" class="chip" data-c="${c.id}">${esc(c.name)}</button>`).join("")}<button type="button" class="chip" data-c="echoes">Echoes</button></div>
       ${Object.entries(COMICS).map(([id, c]) => `
         <a class="card link" href="#/read/${id}"><div class="sigil">Α</div><div class="title">${esc(c.title)}<span class="tag">Read</span></div>
@@ -224,9 +225,14 @@
         ${ECHOES.map(e => `<a class="card link" href="#/echoes/${e.id}"><div class="sigil">${e.mark}</div><div class="title">${esc(e.title)}</div>
           <div class="meta">${e.items.length} worlds</div><div class="clear"></div></a>`).join("")}
       </section>`;
+    if (window.Globe) Globe.mount(document.getElementById("globe"), null);
+    // a chip turns the globe to that part of the world, then opens its section
     $view.querySelectorAll(".chip").forEach(b => b.onclick = () => {
       const el = document.getElementById("c-" + b.dataset.c);
-      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      const turns = window.Globe && Globe.places[b.dataset.c];
+      $view.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x === b));
+      if (turns) Globe.turn(b.dataset.c);
+      if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), turns ? 1300 : 0);
     });
   }
 
@@ -263,6 +269,7 @@
     if (!r) return viewMyths();
     $view.innerHTML = `
       <a class="back" href="#/myths">‹ ${esc((CONTINENTS.find(c => c.regions.includes(r.id)) || { name: "All regions" }).name)}</a>
+      <div class="globe" id="globe"></div>
       ${art("art/regions/" + r.id + ".webp", "hero")}
       <h2>${esc(r.name)}</h2>
       <p class="lede">${esc(r.blurb)}</p>
@@ -271,6 +278,7 @@
         ${s.ready ? `<a class="t" href="#/read/${s.id}">${esc(s.title)}</a><span class="tag">Read</span>` : s.md ? `<a class="t" href="#/tale/${s.id}">${esc(s.title)}</a><span class="tag">Read</span>` : `<span class="t">${esc(s.title)}</span><span class="tag soon">Soon</span>`}
         <p>${esc(s.summary)}</p></div>`).join("")}
       ${agoraHTML("myths/" + r.id)}`;
+    if (window.Globe) Globe.mount(document.getElementById("globe"), r.id);
   }
 
   function panelPlaceholder(i, scene) {
@@ -390,6 +398,7 @@
     const [a, b] = h.split("/");
     const tab = { "": "today", texts: "texts", myths: "myths", read: "myths", prose: "myths", echoes: "myths", tale: "myths", heavens: "heavens" }[a] || "today";
     document.querySelectorAll("nav.tabs a").forEach(el => el.classList.toggle("on", el.dataset.tab === tab));
+    if (window.Globe) Globe.mount(null);
     if (a === "texts") b ? viewText(b) : viewTexts();
     else if (a === "myths") b ? viewRegion(b) : viewMyths();
     else if (a === "read") viewReader(b);
