@@ -211,9 +211,9 @@
         <a class="card link" href="#/read/${id}"><div class="sigil">Α</div><div class="title">${esc(c.title)}<span class="tag">Read</span></div>
         <div class="meta">${c.panels.length} panels · Greek</div><div class="clear"></div></a>`).join("")}
       ${CONTINENTS.map(c => `<section class="continent" id="c-${c.id}">
-        ${art("art/continents/" + c.id + ".png", "wing")}
+        ${art("art/continents/" + c.id + ".webp", "wing")}
         <h3>${esc(c.name)}</h3><p class="small">${esc(c.blurb)}</p>
-        ${c.regions.length ? `<div class="region-grid">${c.regions.map(id => REGIONS.find(r => r.id === id)).map(r => `<a class="region-tile" href="#/myths/${r.id}">${art("art/regions/" + r.id + ".png", "tile")}
+        ${c.regions.length ? `<div class="region-grid">${c.regions.map(id => REGIONS.find(r => r.id === id)).map(r => `<a class="region-tile" href="#/myths/${r.id}">${art("art/regions/" + r.id + ".webp", "tile")}
           <div class="mark">${r.mark}</div><div class="name">${esc(r.name)}</div>
           <div class="count">${r.stories.length} stories</div></a>`).join("")}</div>` : ""}
         ${c.coming.length ? `<p class="coming">Coming: ${c.coming.map(esc).join(", ")}.</p>` : ""}
@@ -263,7 +263,7 @@
     if (!r) return viewMyths();
     $view.innerHTML = `
       <a class="back" href="#/myths">‹ ${esc((CONTINENTS.find(c => c.regions.includes(r.id)) || { name: "All regions" }).name)}</a>
-      ${art("art/regions/" + r.id + ".png", "hero")}
+      ${art("art/regions/" + r.id + ".webp", "hero")}
       <h2>${esc(r.name)}</h2>
       <p class="lede">${esc(r.blurb)}</p>
       ${r.stories.map(s => `<div class="story-row">
@@ -361,7 +361,7 @@
       <h2>${esc(c.name)}</h2>
       <p class="lede">${esc(c.meaning)}</p>
       ${starSVG(c, { cls: "star-map" })}
-      ${art("art/constellations/" + c.id + ".png", "hero")}
+      ${art("art/constellations/" + c.id + ".webp", "hero")}
       <h3>The myth</h3><p>${esc(c.myth)}</p>
       <h3>From Sydney</h3><p>${esc(c.season)}</p>
       <h3>Also</h3><p>${esc(c.also)}</p>`;
