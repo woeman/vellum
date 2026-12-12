@@ -268,6 +268,7 @@ REGIONS.push(
   { id: "polynesian", name: "Polynesian", mark: "△", blurb: "Voyagers who found the islands of the vast Pacific triangle, from Hawaiʻi to Rapa Nui, and the gods who sailed with them.",
     stories: [
       { id: "pele", title: "Pele, Goddess of the Volcano", summary: "Pele came to Hawaiʻi by canoe and dug fire pits down the island chain, chased by her sister the sea, until she made her home in the crater of Kīlauea, where she is still honoured." },
+      { id: "hiiaka", title: "Hiʻiaka's Journey", summary: "Pele sent her youngest sister Hiʻiaka across the islands to bring back Lohiʻau, the chief she had met in a dream. Hiʻiaka fought monsters and healed the sick on the way, but Pele grew jealous at the delay and burned her sister's beloved lehua forest. Hula dancers still honour Hiʻiaka." },
       { id: "hina-moon", title: "Hina Goes to the Moon", summary: "Tired of endless work, Hina left for the moon. Across Polynesia people say she can still be seen there, beating out tapa cloth." },
       { id: "tagaloa", title: "Tagaloa Makes the Islands", summary: "In Samoan tradition, Tagaloa looked down from the heavens on endless sea. He sent a bird to look for land and threw down rocks that became the islands." },
       { id: "wayfinding", title: "Finding the Way by the Stars", summary: "Polynesian navigators crossed thousands of miles of open ocean by reading the stars, the swells and the birds, and many island peoples trace their ancestors to Hawaiki, the homeland across the sea." }
