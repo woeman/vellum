@@ -266,6 +266,7 @@ function check(args) {
       continue;
     }
     if (isReadme(file)) { if (aiBranch) problems.push({file, errs: ['please leave the folder READMEs as they are']}); continue; }
+    if ((s.ignore || []).includes(path.basename(file))) { if (aiBranch) problems.push({file, errs: ['please leave this file as it is; it belongs to the app']}); continue; }
     n++;
     const {errs, warns} = checkFile(conf, s, file);
     if (errs.length) problems.push({file, slot: s.id, errs});
@@ -349,8 +350,8 @@ async function build() {
     });
     if (s.listInto) {   // keep an older per-folder list in step (e.g. art/models/models.json)
       const li = s.listInto, cur = exists(li.file) ? JSON.parse(read(li.file)) : {};
-      cur[li.key] = files.map(f => li.full ? f : path.basename(f, li.keepExt ? '' : path.extname(f)));
-      fs.writeFileSync(path.join(ROOT, li.file), JSON.stringify(cur, null, 1) + '\n');
+      const want = files.map(f => li.full ? f : path.basename(f, li.keepExt ? '' : path.extname(f)));
+      if (JSON.stringify(cur[li.key]) !== JSON.stringify(want)) { cur[li.key] = want; fs.writeFileSync(path.join(ROOT, li.file), JSON.stringify(cur, null, 1) + '\n'); }
     }
   }
   const prev = exists('dropins/manifest.json') ? read('dropins/manifest.json').toString() : '';
