@@ -4,7 +4,7 @@
 
 - **Sacred Texts**: how the Bible, Tanakh, Quran, Vedas, Gita, Pali Canon, Tao Te Ching, Confucian Classics, Guru Granth Sahib, Avesta and Kojiki are built, with structure maps and a timeline. Descriptive and neutral.
 - **Myths & Folklore**: a graphic-novel reader (starting with *Prometheus and the Stolen Fire*) and an index of 57 myths across 12 regions.
-- **The Heavens**: 20 constellations, including all twelve star signs, charted from real star positions on a night sky, with their myths and notes for the Sydney sky, plus how astronomy and astrology parted ways.
+- **The Heavens**: all 88 constellations, grouped as the twelve star signs, Ptolemy's constellations and the modern ones, charted from real star positions on a night sky, with their myths and notes for the Sydney sky, plus how astronomy and astrology parted ways.
 
 The **Tonight** tab has one wax-seal button: one short story for tonight, the same all day, with "Another" if you want more.
 
@@ -29,7 +29,8 @@ Open `index.html` through any static server (e.g. `npx http-server .`), or turn 
 | Panel scripts | `stories/<region>/<story-id>.panels.md` |
 | Backdrops | `art/backdrops/` |
 | Star sign drawings (shown over the star chart with the Drawing button) | `art/vellum/zodiac/<id>.png`, square transparent PNG, e.g. `aries.png`, `capricornus.png` |
-| Star chart data (real positions) | `js/data-sky.js` |
+| Other constellation drawings | `art/vellum/constellations/<id>.png`, same format; ids are in `js/data-heavens.js`, e.g. `canismajor.png`, `ursaminor.png` |
+| Star chart data (real positions) | `js/data-sky.js`, with fainter stars per chart in `sky/<id>.json` |
 | Texts / myths / stars data | `js/data-texts.js`, `js/data-myths.js`, `js/data-heavens.js` |
 
 To make a new comic readable, add an entry to `COMICS` in `js/data-myths.js` and set `ready: true` on its story.
