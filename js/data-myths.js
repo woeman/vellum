@@ -229,7 +229,10 @@ REGIONS.push(
       { id: "la-diablesse", title: "La Diablesse", summary: "In Trinidad and the eastern Caribbean, a beautiful woman in a long dress who leads men off into the forest at night. Under her skirts, one foot is a cow's hoof." },
       { id: "soucouyant", title: "The Soucouyant", summary: "An old woman by day who sheds her skin at night and flies as a ball of fire. Scatter rice at the door and she must stop to count every grain until dawn." },
       { id: "papa-bois", title: "Papa Bois", summary: "The old man of the forest in Trinidad, with horns and a hoof, who protects the animals and leads careless hunters astray." },
-      { id: "duppies", title: "Duppies", summary: "In Jamaican belief, the spirits of the dead who wander at night, among them the Rolling Calf with eyes of fire and a chain dragging behind it." }
+      { id: "duppies", title: "Duppies", summary: "In Jamaican belief, the spirits of the dead who wander at night, among them the Rolling Calf with eyes of fire and a chain dragging behind it." },
+      { id: "mama-dlo", title: "Mama Dlo", summary: "In Trinidad and Tobago, the mother of the water: a woman above and an anaconda below, who guards the rivers and punishes people who foul them or harm their creatures." },
+      { id: "douen", title: "The Douens", summary: "In Trinidad, the spirits of children who died before they were baptised. They wear wide straw hats, their feet point backwards, and they call living children away into the forest." },
+      { id: "silk-cotton", title: "The Silk Cotton Tree", summary: "Across the Caribbean the great silk cotton tree, the ceiba, is said to be a gathering place for spirits and jumbies. People would not cut one down, or pass one alone at night." }
     ]},
   { id: "gullah", name: "Gullah and the American South", mark: "G", blurb: "African American tales from the Sea Islands and the plantations of the South, with roots in West African stories.",
     stories: [
