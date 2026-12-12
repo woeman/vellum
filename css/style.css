@@ -328,11 +328,24 @@ dl.facts-dl dd { margin: 0; }
 .prose p:first-of-type::first-letter { }
 
 /* ---------- heavens ---------- */
-.star-map { width: 100%; max-width: 360px; display: block; margin: 6px auto; aspect-ratio: 1; }
-.star-map .bg { fill: #121826; }
-.star-map line { stroke: #b99a5a; stroke-width: .5; opacity: .75; }
-.star-map circle.s { fill: #fff6d8; }
-.star-map circle.f { fill: #fff; opacity: .35; }
+.chart { position: relative; max-width: 460px; margin: 8px auto 4px; border: 1px solid rgba(232,195,122,.3); box-shadow: 0 0 0 4px rgba(232,195,122,.06), 0 10px 30px rgba(0,0,0,.45); }
+.star-map { width: 100%; display: block; aspect-ratio: 1; }
+svg.sky .field circle { fill: #e9eefc; }
+svg.sky .lines line { stroke: #c9a965; stroke-width: .45; opacity: .7; stroke-linecap: round; }
+svg.sky .stars .glow { opacity: .16; }
+svg.sky .names text { fill: #cdbf9b; font-family: var(--serif); font-style: italic; font-size: 3.1px; opacity: .9; }
+svg.sky .drawing { opacity: .88; transition: opacity .3s; }
+.chart.no-lines .lines, .chart.no-names .names { display: none; }
+.chart.no-drawing .drawing { opacity: 0; }
+.sky-chips { justify-content: center; margin: 10px 0 2px; }
+body.night .chip { color: var(--star); border-color: rgba(232,195,122,.35); }
+body.night .chip.on { background: rgba(232,195,122,.14); border-color: #e8c37a; color: #e8c37a; }
+.chip:disabled { opacity: .4; cursor: default; }
+.sky-soon, .sky-size { text-align: center; margin: 4px 0; }
+h2 .sym, .con-tile .sym { color: #e8c37a; }
+.sign-nav { display: flex; justify-content: space-between; margin: 22px 0 6px; padding-top: 12px; border-top: 1px solid rgba(232,195,122,.2); font-style: italic; }
+.sign-nav a { text-decoration: none; }
+a.zrow { color: inherit; text-decoration: none; }
 .con-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
 .con-tile { text-decoration: none; color: inherit; display: block; border: 1px solid rgba(232,195,122,.25); background: rgba(30,38,58,.6); padding: 6px 6px 10px; text-align: center; }
 .con-tile svg { width: 100%; aspect-ratio: 1; display: block; }
