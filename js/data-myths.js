@@ -100,7 +100,7 @@ const REGIONS = [
   { id: "japanese", name: "Japanese", mark: "神", blurb: "From the Kojiki: the making of the islands and the sun goddess in her cave.",
     stories: [
       { id: "izanagi", title: "Izanagi and Izanami", summary: "Two gods stir the sea with a jewelled spear and make Japan; later he follows her into the land of the dead.", md: "stories/japanese/izanagi.md" },
-      { id: "amaterasu", title: "Amaterasu in the Cave", summary: "The sun goddess hides in a cave and the world goes dark, until a dance and a mirror draw her out." },
+      { id: "amaterasu", title: "Amaterasu in the Cave", summary: "The sun goddess hides in a cave and the world goes dark, until a dance and a mirror draw her out.", md: "stories/japanese/amaterasu.md" },
       { id: "orochi", title: "Susanoo and the Eight-Headed Serpent", summary: "The storm god gets a monster drunk on eight vats of sake and finds a sword in its tail." },
       { id: "urashima", title: "Urashima Tarō", summary: "A fisherman visits the palace under the sea for three days and comes home three hundred years later." }
     ]},
@@ -344,7 +344,7 @@ const ECHOES = [
       { region: "maori", name: "Māui and Mahuika", text: "Māui begs fire from his ancestress's fingernails until she flings the last flame into the trees." },
       { region: "indian", name: "Mātariśvan and Agni", text: "In the Rigveda, Mātariśvan fetches the hidden fire, itself the god Agni, and brings it back to the world." }
     ]},
-  { id: "flood", title: "The Great Flood", mark: "≈", blurb: "Across the world, the gods drown an old world so that a new one can begin.",
+  { id: "flood", md: "echoes/flood.md", title: "The Great Flood", mark: "≈", blurb: "Across the world, the gods drown an old world so that a new one can begin.",
     items: [
       { region: "mesopotamian", name: "Atrahasis and Utnapishtim", text: "A god warns one wise man to build a boat; birds are sent out to find dry land." },
       { region: "greek", name: "Deucalion and Pyrrha", text: "They ride out Zeus's flood in a chest, then make new people by throwing stones over their shoulders." },
@@ -353,7 +353,7 @@ const ECHOES = [
       { region: "yoruba", name: "Olokun's flood", text: "The sea orisha floods the newly made land until the waters are turned back." },
       { region: "maya", name: "The Popol Vuh", text: "The Maya gods wash away the people of wood, who had no hearts and no memory." }
     ]},
-  { id: "trickster", title: "The Trickster", mark: "☋", blurb: "Small, greedy and clever, the trickster breaks the rules and changes the world by accident.",
+  { id: "trickster", md: "echoes/trickster.md", title: "The Trickster", mark: "☋", blurb: "Small, greedy and clever, the trickster breaks the rules and changes the world by accident.",
     items: [
       { region: "akan", name: "Anansi", text: "The spider who tricked the sky god out of every story." },
       { region: "yoruba", name: "Eshu", text: "The messenger whose two-coloured hat sets friends quarrelling." },
@@ -364,7 +364,7 @@ const ECHOES = [
       { region: "san", name: "|Kaggen", text: "The mantis who made the eland and threw his shoe up to be the moon." },
       { region: "americas", name: "Raven and Coyote", text: "Raven steals the sun from a box; Coyote scatters the stars." }
     ]},
-  { id: "worldtree", title: "The World Tree", mark: "⚘", blurb: "A great tree at the centre of everything, its roots below the world and its branches in heaven.",
+  { id: "worldtree", md: "echoes/worldtree.md", title: "The World Tree", mark: "⚘", blurb: "A great tree at the centre of everything, its roots below the world and its branches in heaven.",
     items: [
       { region: "norse", name: "Yggdrasil", text: "The ash that holds the nine worlds, with a dragon at its roots and an eagle at its top." },
       { region: "slavic", name: "Perun's oak", text: "The thunder god sits in the branches; the serpent Veles waits in the roots." },
@@ -372,5 +372,28 @@ const ECHOES = [
       { region: "haitian", name: "The mapou", text: "The great silk-cotton tree, home of the lwa, where offerings are left at its roots." },
       { region: "indian", name: "The upside-down fig", text: "In the Gita, an eternal tree with its roots above and its branches below." },
       { region: "maya", name: "The ceiba", text: "For the Maya, the green ceiba stands at the centre of the world, joining underworld, earth and sky." }
+    ]},
+  { id: "first-humans", md: "echoes/first-humans.md", title: "The First People", mark: "♁", blurb: "Clay, mud, dust or a god's own breath: almost every people has a story of how the first humans were made.",
+    items: [
+      { region: "middle-east", name: "Adam from the dust", text: "In Genesis, God shapes the first man from the ground and breathes life into him." },
+      { region: "greek", name: "Prometheus's clay", text: "In later Greek tellings Prometheus models people from clay and Athena gives them life." },
+      { region: "chinese", name: "Nüwa's yellow earth", text: "The goddess shapes the first people by hand, then flicks mud from a rope to make the rest." },
+      { region: "yoruba", name: "Obatala's clay", text: "Obatala moulds human bodies for Olodumare; the ones he made after too much palm wine are still his to protect." },
+      { region: "maori", name: "Children of Rangi and Papa", text: "People descend from the gods born between Sky Father and Earth Mother once they are pushed apart." }
+    ]},
+  { id: "monster-slayer", md: "echoes/monster-slayer.md", title: "The Hero and the Monster", mark: "⚔", blurb: "Something huge and hungry threatens the world, and one hero goes out to meet it.",
+    items: [
+      { region: "mesopotamian", name: "Gilgamesh and Humbaba", text: "Gilgamesh and Enkidu kill the guardian of the cedar forest, and Enkidu later pays for it." },
+      { region: "greek", name: "Perseus and Heracles", text: "Medusa's head, the Nemean lion and the many-headed Hydra." },
+      { region: "indian", name: "Rama and Ravana", text: "The Ramayana's long war ends when Rama kills the ten-headed demon king." },
+      { region: "japanese", name: "Susanoo and Orochi", text: "The storm god gets the eight-headed serpent drunk and finds a sword in its tail." },
+      { region: "europe", name: "Beowulf", text: "Grendel, Grendel's mother, and at last a dragon that costs the old king his life." }
+    ]},
+  { id: "end-of-world", md: "echoes/end-of-world.md", title: "The End of the World", mark: "☄", blurb: "Some peoples see the world ending once, some see it ending again and again, and most see something new after.",
+    items: [
+      { region: "norse", name: "Ragnarök", text: "Wolves swallow the sun and moon, the gods fall, and a green world rises from the sea." },
+      { region: "indian", name: "The end of a kalpa", text: "The universe dissolves at the close of each great cycle, and a new one begins." },
+      { region: "middle-east", name: "Revelation", text: "A last judgement, and a new heaven and a new earth." },
+      { region: "aztec", name: "The Fifth Sun", text: "Four earlier suns ended by jaguars, wind, fire and flood; this one is due to end in earthquakes." }
     ]}
 ];
