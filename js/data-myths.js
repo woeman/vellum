@@ -75,9 +75,11 @@ const REGIONS = [
     ]},
   { id: "persian", name: "Persian", mark: "ف", blurb: "Kings and heroes of the Shahnameh, Ferdowsi's Book of Kings.",
     stories: [
-      { id: "simurgh", title: "Zal and the Simurgh", summary: "A white-haired baby left on a mountain is raised by the great bird Simurgh, who gives him a feather to call her." },
-      { id: "rostam", title: "Rostam and Sohrab", summary: "The greatest hero fights a young champion in single combat, and learns too late it was his son." },
-      { id: "jamshid", title: "Jamshid's Golden Age", summary: "A king of marvels rules for centuries, grows proud, and loses the divine glory." }
+      { id: "simurgh", md: "stories/persian/simurgh.md", title: "Zal and the Simurgh", summary: "A white-haired baby left on a mountain is raised by the great bird Simurgh, who gives him a feather to call her." },
+      { id: "rostam", md: "stories/persian/rostam.md", title: "Rostam and Sohrab", summary: "The greatest hero fights a young champion in single combat, and learns too late it was his son." },
+      { id: "jamshid", title: "Jamshid's Golden Age", summary: "A king of marvels rules for centuries, grows proud, and loses the divine glory." },
+      { id: "rostam-rakhsh", md: "stories/persian/rostam-rakhsh.md", title: "Rostam and Rakhsh", summary: "The hero Rostam chooses the great horse Rakhsh and they become inseparable companions." },
+      { id: "kaveh", md: "stories/persian/kaveh.md", title: "Kaveh the Blacksmith", summary: "The blacksmith Kaveh raises his leather apron as a banner and leads the people against the tyrant Zahhak." }
     ]},
   { id: "indian", name: "Indian", mark: "ॐ", blurb: "Gods, avatars and epic heroes from the Puranas, Ramayana and Mahabharata.",
     stories: [
@@ -286,13 +288,39 @@ REGIONS.push(
     ]}
 );
 
+/* ---------- World atlas, batch 3: Korea and Arabia ---------- */
+REGIONS.push(
+  { id: "korean", name: "Korean", mark: "한", blurb: "A bear who became a woman, a seventh daughter who walked into the underworld, and a tiger scared off by a persimmon.",
+    stories: [
+      { id: "dangun", md: "stories/korean/dangun.md", title: "Dangun and the Founding of Gojoseon", summary: "The heavenly prince Hwanung and the bear-woman Ungnyeo give birth to Dangun, founder of Gojoseon." },
+      { id: "sun-moon", md: "stories/korean/sun-moon.md", title: "The Brother and Sister Who Became the Sun and Moon", summary: "A brother and sister escape a tiger that ate their mother and rise to become the sun and moon." },
+      { id: "heungbu-nolbu", md: "stories/korean/heungbu-nolbu.md", title: "Heungbu and Nolbu", summary: "The kind younger brother is rewarded with gourds of treasure while the greedy older brother receives punishment." },
+      { id: "kongjwi-patjwi", md: "stories/korean/kongjwi-patjwi.md", title: "Kongjwi and Patjwi", summary: "The kind Kongjwi is aided by supernatural helpers, marries after a lost shoe, and is later restored after being killed by her stepsister." },
+      { id: "woodcutter-fairy", md: "stories/korean/woodcutter-fairy.md", title: "The Woodcutter and the Fairy", summary: "A woodcutter hides a fairy’s winged robe and marries her; she eventually returns to heaven with their children." },
+      { id: "princess-bari", md: "stories/korean/princess-bari.md", title: "Princess Bari", summary: "The abandoned seventh daughter journeys to the underworld for the water of life and becomes the guide of souls." },
+      { id: "jumong", md: "stories/korean/jumong.md", title: "Jumong, Founder of Goguryeo", summary: "Born from an egg to a heavenly father and a river-god’s daughter, the archer Jumong flees Buyeo and founds Goguryeo." },
+      { id: "cheoyong", md: "stories/korean/cheoyong.md", title: "Cheoyong", summary: "The son of the dragon king of the East Sea becomes a courtier of Silla and drives away a plague spirit through dance." },
+      { id: "tiger-persimmon", md: "stories/korean/tiger-persimmon.md", title: "The Tiger and the Persimmon", summary: "A tiger is frightened by a crying baby who stops when offered a persimmon, then by a thief and a cow, and flees in confusion." },
+      { id: "green-frog", md: "stories/korean/green-frog.md", title: "The Green Frog", summary: "A frog always does the opposite of what his mother asks; after her death he weeps on the hillside, explaining why frogs croak there." }
+    ]},
+  { id: "arabian", name: "Arabian Nights", mark: "ع", blurb: "Scheherazade's thousand and one nights: Sinbad's voyages, Ali Baba's cave, the City of Brass, and the most generous chief of the desert.",
+    stories: [
+      { id: "nights-frame", md: "stories/arabian/nights-frame.md", title: "Scheherazade's Frame Tale", summary: "Scheherazade tells stories each night to delay her execution and ultimately wins the king’s trust." },
+      { id: "sinbad-whale", md: "stories/arabian/sinbad-whale.md", title: "Sinbad's Whale Island", summary: "Sinbad and his companions land on what they believe is an island, only to discover it is a sleeping whale." },
+      { id: "sinbad-roc", md: "stories/arabian/sinbad-roc.md", title: "Sinbad and the Roc", summary: "Sinbad is carried aloft by the giant bird Roc and later escapes with diamonds from its valley." },
+      { id: "ali-baba", md: "stories/arabian/ali-baba.md", title: "Ali Baba and the Forty Thieves", summary: "Ali Baba discovers the secret of the thieves’ cave and, with the help of the clever Morgiana, defeats them." },
+      { id: "city-of-brass", md: "stories/arabian/city-of-brass.md", title: "The City of Brass", summary: "A prince and his companions journey to the legendary City of Brass and find it a warning against pride." },
+      { id: "hatim-tai", md: "stories/arabian/hatim-tai.md", title: "Hatim Tai and His Generosity", summary: "The legendary Arab chieftain Hatim Tai is remembered for his boundless generosity." }
+    ]}
+);
+
 /* The Myths tab groups regions by part of the world. "Coming" lists the next peoples to add. */
 const CONTINENTS = [
   { id: "africa", name: "Africa", blurb: "The world's oldest storytelling: orishas and tricksters, epic kings and the first painters.", regions: ["yoruba", "akan", "fon", "egyptian", "zulu", "ethiopian", "mande", "san", "african-creatures"], coming: ["Kongo", "Maasai", "Malagasy", "Amazigh"] },
   { id: "atlantic", name: "Across the Atlantic", blurb: "West and Central African faiths carried to the Caribbean and the Americas, and kept alive there.", regions: ["haitian", "haitian-tales", "santeria", "candomble", "louisiana", "caribbean", "gullah"], coming: ["Puerto Rican and Cuban folk tales"] },
-  { id: "middle-east", name: "The Middle East", blurb: "Clay tablets, kings of Persia and the oldest written stories.", regions: ["mesopotamian", "persian"], coming: ["Canaanite", "Arabian jinn"] },
+  { id: "middle-east", name: "The Middle East", blurb: "Clay tablets, kings of Persia and the oldest written stories.", regions: ["mesopotamian", "persian", "arabian"], coming: ["Canaanite"] },
   { id: "europe", name: "Europe and the North", blurb: "Olympus, the Eddas, the Otherworld and the birch forests.", regions: ["greek", "roman", "norse", "celtic", "slavic"], coming: ["Finnish Kalevala", "Welsh Mabinogion", "Scottish kelpies and selkies"] },
-  { id: "asia", name: "Asia", blurb: "Epics, dragons, moon goddesses and the gods of Japan.", regions: ["indian", "chinese", "japanese"], coming: ["Korean", "Indonesian", "Burmese"] },
+  { id: "asia", name: "Asia", blurb: "Epics, dragons, moon goddesses and the gods of Japan.", regions: ["indian", "chinese", "japanese", "korean"], coming: ["Indonesian", "Burmese"] },
   { id: "americas", name: "The Americas", blurb: "Feathered serpents, hero twins and the raven who stole the sun.", regions: ["aztec", "maya"], coming: ["Inca", "Amazonian", "Northwest Coast"] },
   { id: "oceania", name: "Oceania", blurb: "Island voyagers, Māui's fishhook and the sky over the desert.", regions: ["maori", "polynesian"], coming: ["the sky stories of Aboriginal Australia, from sources communities share"] },
   { id: "everywhere", name: "Told everywhere", blurb: "Fables and frame tales that travelled across many lands.", regions: ["folk"], coming: [] }

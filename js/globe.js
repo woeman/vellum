@@ -32,6 +32,8 @@
     indian: { c: [79, 21], iso: [356], where: "India" },
     chinese: { c: [104, 34], iso: [156], where: "China" },
     japanese: { c: [138, 37], iso: [392], where: "Japan" },
+    korean: { c: [127.5, 37.5], iso: [410, 408], where: "Korea" },
+    arabian: { c: [44, 26], iso: [682, 368], where: "Arabia and Baghdad" },
     folk: { c: [30, 38], iso: [276, 250, 300, 356, 368], where: "Many lands, from Grimm's Germany to Baghdad and India" },
     aztec: { c: [-99.1, 19.4], iso: [484], dots: [[-99.13, 19.43, 1.8]], where: "Central Mexico, around Mexico City" },
     maya: { c: [-89.5, 17.5], iso: [320, 84], dots: [[-89.6, 20.6, 2.4]], where: "Guatemala, Belize and the Yucatán" },
