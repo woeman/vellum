@@ -146,6 +146,7 @@ function shapeErrors(v, s, at = 'the file', out = []) {
   if (t === 'object') {
     for (const k of s.required || []) if (!(k in v)) out.push(`${at} is missing "${k}"`);
     for (const [k, x] of Object.entries(v)) {
+      if (s.keys && !new RegExp(s.keys).test(k)) { out.push(`${at} has a key "${k}" that the app doesn't know (keys must match ${s.keys})`); continue; }
       if (s.props && s.props[k]) shapeErrors(x, s.props[k], `${at}.${k}`, out);
       else if (s.props && s.extra === false) out.push(`${at} has a key "${k}" that isn't used (allowed: ${Object.keys(s.props).join(', ')})`);
       else if (s.values) shapeErrors(x, s.values, `${at}.${k}`, out);
@@ -271,6 +272,19 @@ function check(args) {
     const {errs, warns} = checkFile(conf, s, file);
     if (errs.length) problems.push({file, slot: s.id, errs});
     if (warns.length) notes.push({file, warns});
+  }
+  // a slot can name a command that must still run with the new files in place (e.g. the app's own text build)
+  for (const s of conf.slots.filter(s => s.verify)) {
+    const mine = files.filter(({status, file}) => status !== 'D' && exists(file) && !isReadme(file) && slotFor(conf, file) === s).map(x => x.file);
+    if (!mine.length || problems.some(p => mine.includes(p.file))) continue;
+    const before = new Set((git(['diff', '--name-only']) || '').split('\n').filter(Boolean));
+    try { execFileSync(s.verify[0], s.verify.slice(1), {cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe']}); }
+    catch (e) {
+      const msg = String(e.stderr || e.stdout || e.message).split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('at ')).find(l => /^\w*Error:/.test(l)) || String(e.message).split('\n')[0];
+      problems.push({file: mine.join(', '), errs: [`the app couldn't read these files: ${msg.replace(/^\w*Error:\s*/, '')}`]});
+    }
+    for (const f of (git(['diff', '--name-only']) || '').split('\n').filter(Boolean))
+      if (!before.has(f)) git(['checkout', '--', f]);   // put back what the command rebuilt
   }
   // two files that would end up with the same name
   const seen = new Map();
