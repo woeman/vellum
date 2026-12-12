@@ -1,0 +1,9 @@
+{
+  "name": "Vellum — an almanac of the old world",
+  "short_name": "Vellum",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#efe2c4",
+  "theme_color": "#e6d4ad",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e6d4ad">
+<title>Vellum — an almanac of the old world</title>
+<meta name="description" content="Sacred texts, myths and folklore, and the stars, told simply.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="masthead">
+  <h1>Vellum</h1>
+  <div class="sub">an almanac of the old world</div>
+  <div class="rule"></div>
+</header>
+<main id="view"></main>
+<nav class="tabs">
+  <a href="#/" data-tab="today"><span class="i">☾</span>Tonight</a>
+  <a href="#/texts" data-tab="texts"><span class="i">¶</span>Texts</a>
+  <a href="#/myths" data-tab="myths"><span class="i">⚔︎</span>Myths</a>
+  <a href="#/heavens" data-tab="heavens"><span class="i">✶</span>Heavens</a>
+</nav>
+<script src="js/data-texts.js"></script>
+<script src="js/data-myths.js"></script>
+<script src="js/data-heavens.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

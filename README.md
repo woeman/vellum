@@ -1,0 +1,35 @@
+# Vellum
+
+*An almanac of the old world.* A phone-first web app with three wings:
+
+- **Sacred Texts**: how the Bible, Tanakh, Quran, Vedas, Gita, Pali Canon, Tao Te Ching, Confucian Classics, Guru Granth Sahib, Avesta and Kojiki are built, with structure maps and a timeline. Descriptive and neutral.
+- **Myths & Folklore**: a graphic-novel reader (starting with *Prometheus and the Stolen Fire*) and an index of 57 myths across 12 regions.
+- **The Heavens**: 13 constellations with their myths and notes for the Sydney sky, plus how astronomy and astrology parted ways.
+
+The **Tonight** tab has one wax-seal button: one short story for tonight, the same all day, with "Another" if you want more.
+
+Plain HTML, CSS and JavaScript. No build step.
+
+## Run it
+
+Open `index.html` through any static server (e.g. `npx http-server .`), or turn on GitHub Pages.
+
+## Turn on GitHub Pages
+
+1. The repo starts private. To use free GitHub Pages, go to **Settings → General → Danger Zone → Change visibility → Public**.
+2. **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main, / (root) → Save.**
+3. After a minute it is live at `https://woeman.github.io/vellum/`.
+
+## Where things go
+
+| What | Where |
+|---|---|
+| Comic panel art | `art/myths/<story-id>/panel-01.png` … (missing art shows a placeholder frame) |
+| Prose retellings | `stories/<region>/<story-id>.md` |
+| Panel scripts | `stories/<region>/<story-id>.panels.md` |
+| Backdrops | `art/backdrops/` |
+| Texts / myths / stars data | `js/data-texts.js`, `js/data-myths.js`, `js/data-heavens.js` |
+
+To make a new comic readable, add an entry to `COMICS` in `js/data-myths.js` and set `ready: true` on its story.
+
+Prompts for ChatGPT, Gemini and Grok are in `docs/prompts.md`.
