@@ -1,0 +1,15 @@
+# Kintaro
+
+*Japanese. Traditional Japanese legend of Kintarō (later Sakata no Kintoki), as retold by Yei Theodora Ozaki and in earlier oral and literary traditions linked to Minamoto no Yorimitsu.*
+
+Long ago in the capital of Kyoto there lived a brave soldier named Kintoki. He married a beautiful woman and for a time they were happy. Through the malice of rivals at court he fell into disgrace and was dismissed. The shame weighed on him until he died, leaving his young wife alone. Fearing that his enemies might turn against her, she fled into the wild forests of Mount Ashigara. There, far from any village, a son was born to her. She named him Kintaro, the Golden Boy.
+
+The child was strong beyond any ordinary measure. By the age of eight he could fell a tree as quickly as the woodcutters who sometimes passed through the mountains. His mother gave him a large axe, and he carried it on his shoulder wherever he went. With no other children for company he made friends with the animals of the forest. A bear, a deer, a monkey, and a hare became his closest companions. He wrestled with them, rode the bear through the trees, and spoke to them in a way they understood. When a stream blocked their path he would pull a great tree by its roots until it fell and formed a bridge.
+
+One afternoon a stranger came to the clearing where Kintaro played. The man watched the boy lift a stone that three men could not move and set it aside as if it were nothing. He spoke with the mother and learned the story of her flight from the capital. Then he revealed his true name: he was Sadamitsu, one of the retainers of the lord Minamoto no Raikō. Raikō had sent him through the countryside seeking boys of unusual strength who might be trained as warriors. The mother, seeing a chance for her son to leave the lonely mountains, agreed to let him go.
+
+Kintaro said farewell to his animal friends. The bear, the deer, the monkey, and the hare followed him to the foot of the mountain and stood watching until the path carried him out of sight. In the capital he was brought before Raikō. The lord tested his strength and his character and took him into service. He was given the adult name Sakata no Kintoki and trained as a samurai.
+
+Years later a monster began to attack travelers on the roads near the capital. Raikō sent Kintoki to deal with it. The young warrior found the creature in its den, fought it without hesitation, and cut off its head. He carried the head back to his lord. His reputation grew. He became one of Raikō’s four chief retainers, the men known as the Four Braves.
+
+When he had wealth enough he built a house in the city and brought his mother to live there. She spent her remaining years in comfort, no longer the “old nurse of the mountains.” Kintoki continued to serve his lord. On clear evenings he would sometimes walk to the edge of the city and look toward the distant peaks of Ashigara, remembering the axe on his shoulder, the weight of the bear beneath him, and the quiet strength he had first learned among the trees.

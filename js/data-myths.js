@@ -102,15 +102,27 @@ const REGIONS = [
       { id: "izanagi", title: "Izanagi and Izanami", summary: "Two gods stir the sea with a jewelled spear and make Japan; later he follows her into the land of the dead.", md: "stories/japanese/izanagi.md" },
       { id: "amaterasu", title: "Amaterasu in the Cave", summary: "The sun goddess hides in a cave and the world goes dark, until a dance and a mirror draw her out.", md: "stories/japanese/amaterasu.md" },
       { id: "orochi", title: "Susanoo and the Eight-Headed Serpent", summary: "The storm god gets a monster drunk on eight vats of sake and finds a sword in its tail." },
-      { id: "urashima", title: "Urashima Tarō", summary: "A fisherman visits the palace under the sea for three days and comes home three hundred years later." }
+      { id: "urashima", md: "stories/japanese/urashima.md", title: "Urashima Tarō", summary: "A fisherman visits the palace under the sea for three days and comes home three hundred years later." },
+      { id: "momotaro", md: "stories/japanese/momotaro.md", title: "Momotarō, the Peach Boy", summary: "A boy found inside a giant peach sets out with a dog, a monkey and a pheasant to defeat the ogres of Onigashima." },
+      { id: "kaguya-hime", md: "stories/japanese/kaguya-hime.md", title: "Kaguya-hime, the Bamboo Princess", summary: "A bamboo cutter finds a tiny girl glowing in a stalk; she grows into a princess who sets her suitors impossible tasks and returns to the moon." },
+      { id: "crane-wife", md: "stories/japanese/crane-wife.md", title: "The Crane Wife", summary: "A poor man saves a wounded crane; a stranger who becomes his wife weaves wondrous cloth, on one condition: he must never watch her work." },
+      { id: "issun-boshi", md: "stories/japanese/issun-boshi.md", title: "Issun-bōshi, the One-Inch Boy", summary: "A boy no bigger than a thumb sails to the capital in a rice bowl with a needle for a sword, and beats an ogre from the inside." },
+      { id: "yuki-onna", md: "stories/japanese/yuki-onna.md", title: "Yuki-onna, the Snow Woman", summary: "Spared by a pale spirit in a blizzard, a young woodcutter promises never to speak of her, and years later breaks his word." },
+      { id: "tanuki-teakettle", md: "stories/japanese/tanuki-teakettle.md", title: "Bunbuku Chagama, the Lucky Teakettle", summary: "A temple kettle sprouts a tanuki's head and tail when set on the fire, and makes its kind owner's fortune as a tightrope walker." },
+      { id: "kintaro", md: "stories/japanese/kintaro.md", title: "Kintarō, the Golden Boy", summary: "A strong boy raised in the mountains wrestles his animal friends and rides a bear, until a great warrior takes him into his service." }
     ]},
   { id: "celtic", name: "Celtic", mark: "☘", blurb: "Irish and Welsh tales of heroes, shape-changers and the Otherworld.",
     stories: [
       { id: "lir", title: "The Children of Lir", summary: "A jealous stepmother turns four children into swans for nine hundred years.", md: "stories/celtic/lir.md" },
-      { id: "fionn", title: "Fionn and the Salmon of Knowledge", summary: "A boy burns his thumb on a magic salmon, sucks it, and knows all things." },
+      { id: "fionn", md: "stories/celtic/fionn.md", title: "Fionn and the Salmon of Knowledge", summary: "A boy burns his thumb on a magic salmon, sucks it, and knows all things." },
       { id: "cuchulainn", md: "stories/celtic/cuchulainn.md", title: "Cú Chulainn and the Táin", summary: "A teenage hero holds off an entire army at a river ford while Ulster lies under a curse." },
-      { id: "oisin", title: "Oisín in Tír na nÓg", summary: "A hero rides to the land of youth; when he returns and touches the ground, three hundred years fall on him at once." },
-      { id: "mabinogi", title: "Branwen, from the Mabinogion", summary: "A Welsh princess married to the king of Ireland, a slight avenged, and a giant who lays himself down as a bridge." }
+      { id: "oisin", md: "stories/celtic/oisin.md", title: "Oisín in Tír na nÓg", summary: "A hero rides to the land of youth; when he returns and touches the ground, three hundred years fall on him at once." },
+      { id: "mabinogi", title: "Branwen, from the Mabinogion", summary: "A Welsh princess married to the king of Ireland, a slight avenged, and a giant who lays himself down as a bridge." },
+      { id: "cuchulainn-name", md: "stories/celtic/cuchulainn-name.md", title: "How Cú Chulainn Got His Name", summary: "The boy Sétanta kills the smith Culann's fearsome hound and offers to guard his house in its place, becoming the Hound of Culann." },
+      { id: "pwyll-rhiannon", md: "stories/celtic/pwyll-rhiannon.md", title: "Pwyll and Rhiannon", summary: "A Welsh prince chases a lady on a white horse whom no rider can catch, until he simply asks her to stop." },
+      { id: "taliesin", md: "stories/celtic/taliesin.md", title: "Taliesin", summary: "Three drops from the witch Ceridwen's cauldron give a servant boy all knowledge; reborn after a shape-changing chase, he becomes the greatest of bards." },
+      { id: "deirdre", md: "stories/celtic/deirdre.md", title: "Deirdre of the Sorrows", summary: "Promised from birth to the old king of Ulster, Deirdre flees with the young warrior Naoise, and is lured home by a false promise of peace." },
+      { id: "selkie", md: "stories/celtic/selkie.md", title: "The Selkie Bride", summary: "A fisherman hides a seal-woman's skin so she must stay as his wife, until the day she finds it again." }
     ]},
   { id: "slavic", name: "Slavic", mark: "Ж", blurb: "Forest witches, deathless sorcerers and the thunder god.",
     stories: [
