@@ -4,7 +4,7 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const store = { get(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } },
                   set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} } };
-  const art = (src, cls = "") => `<img class="art ${cls}" src="${src}" alt="" loading="lazy">`;
+  const art = (src, cls = "") => `<img class="art ${cls}" src="${src}" alt="" loading="lazy" onerror="this.style.display='none'">`;
   const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
 
   /* ---------- daily story pool ---------- */
@@ -222,8 +222,8 @@
       <div class="globe" id="globe"></div>
       <div class="chips">${CONTINENTS.map(c => `<button type="button" class="chip" data-c="${c.id}">${esc(c.name)}</button>`).join("")}<button type="button" class="chip" data-c="echoes">Echoes</button></div>
       ${Object.entries(COMICS).map(([id, c]) => `
-        <a class="card link" href="#/read/${id}"><div class="sigil">Α</div><div class="title">${esc(c.title)}<span class="tag">Read</span></div>
-        <div class="meta">${c.panels.length} panels · Greek</div><div class="clear"></div></a>`).join("")}
+        <a class="card link" href="${c.art === false ? "#/tale/" : "#/read/"}${id}"><div class="sigil">Α</div><div class="title">${esc(c.title)}<span class="tag">Read</span></div>
+        <div class="meta">${c.art === false ? "The story now, the comic soon" : c.panels.length + " panels"} · Greek</div><div class="clear"></div></a>`).join("")}
       ${CONTINENTS.map(c => `<section class="continent" id="c-${c.id}">
         ${art("art/continents/" + c.id + ".webp", "wing")}
         <h3>${esc(c.name)}</h3><p class="small">${esc(c.blurb)}</p>

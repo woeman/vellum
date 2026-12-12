@@ -8,6 +8,8 @@ const COMICS = {
     region: "greek",
     sources: "Hesiod, Theogony and Works and Days; Aeschylus, Prometheus Bound",
     md: "stories/greek/prometheus.md",
+    // art: false until the panels are in art/myths/prometheus/. Then delete this line and put ready: true back on the story in REGIONS.
+    art: false,
     panels: [
       { art: "art/myths/prometheus/panel-01.png", scene: "The potter Titan",
         caption: "Before there was fire on earth, the Titan Prometheus, whose name means Forethought, shaped the first people out of clay and river water." },
@@ -32,7 +34,7 @@ const COMICS = {
 const REGIONS = [
   { id: "greek", name: "Greek", mark: "Α", blurb: "Gods of Olympus, Titans, heroes and monsters, from Homer, Hesiod and the tragedians.",
     stories: [
-      { id: "prometheus", title: "Prometheus and the Stolen Fire", summary: "A Titan tricks Zeus, steals fire in a fennel stalk, and is chained to a mountain for it.", ready: true },
+      { id: "prometheus", title: "Prometheus and the Stolen Fire", summary: "A Titan tricks Zeus, steals fire in a fennel stalk, and is chained to a mountain for it.", md: "stories/greek/prometheus.md" },
       { id: "persephone", title: "Persephone and Demeter", summary: "Hades carries Persephone to the underworld; her mother's grief makes the earth barren until a bargain gives us the seasons." },
       { id: "perseus", title: "Perseus and Medusa", summary: "With a mirrored shield and winged sandals, Perseus beheads the Gorgon and rescues Andromeda from a sea monster." },
       { id: "heracles", title: "The Twelve Labours of Heracles", summary: "To atone for a madness sent by Hera, Heracles kills the Nemean lion, the Hydra and more, and drags Cerberus up from below." },
