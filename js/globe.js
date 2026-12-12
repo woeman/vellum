@@ -33,14 +33,18 @@
     chinese: { c: [104, 34], iso: [156], where: "China" },
     japanese: { c: [138, 37], iso: [392], where: "Japan" },
     folk: { c: [30, 38], iso: [276, 250, 300, 356, 368], where: "Many lands, from Grimm's Germany to Baghdad and India" },
+    aztec: { c: [-99.1, 19.4], iso: [484], dots: [[-99.13, 19.43, 1.8]], where: "Central Mexico, around Mexico City" },
+    maya: { c: [-89.5, 17.5], iso: [320, 84], dots: [[-89.6, 20.6, 2.4]], where: "Guatemala, Belize and the Yucatán" },
+    maori: { c: [173, -41], iso: [554], where: "Aotearoa New Zealand" },
+    polynesian: { c: [-150, -14], dots: [[-155.5, 19.6, 2.6], [-149.4, -17.6, 2], [-172.1, -13.8, 1.8], [-175.2, -21.2, 1.8], [-109.4, -27.1, 1.6]], where: "Hawaiʻi, Tahiti, Samoa, Tonga and Rapa Nui" },
     // continents, for the chips on the atlas page
     africa: { c: [18, 4], where: "Africa" },
     atlantic: { c: [-50, 12], where: "Africa, the Caribbean and the Americas" },
     "middle-east": { c: [48, 32], where: "The Middle East" },
     europe: { c: [15, 50], where: "Europe and the North" },
     asia: { c: [100, 30], where: "Asia" },
-    americas: { c: [-80, 8], iso: [484, 320, 604, 124], where: "The Americas, coming soon" },
-    oceania: { c: [155, -22], iso: [554, 36], where: "Oceania, coming soon" },
+    americas: { c: [-92, 18], where: "Mexico and Central America" },
+    oceania: { c: [-175, -15], where: "Aotearoa and the islands of the Pacific" },
     everywhere: { c: [30, 38], where: "Told everywhere" }
   };
   // a continent lights up every country of its regions
