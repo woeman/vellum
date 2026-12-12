@@ -124,3 +124,158 @@ const REGIONS = [
       { id: "sinbad", title: "The Voyages of Sinbad", summary: "A merchant of Baghdad sails seven times, meets the giant roc bird, and always comes home richer." }
     ]}
 ];
+
+/* ---------- World atlas, batch 1: Africa and across the Atlantic ----------
+   Several of these traditions are living religions (Yoruba religion, Fon Vodun,
+   Haitian Vodou, Santería, Candomblé, Louisiana Voodoo). Their stories are told
+   here as the faithful tell them, described rather than judged. */
+REGIONS.push(
+  { id: "yoruba", name: "Yoruba", mark: "Ọ", blurb: "Sacred stories of the orishas from Ile-Ife and Oyo in what is now Nigeria and Benin, told in a religion still practised by millions.",
+    stories: [
+      { id: "obatala-earth", title: "Obatala and the Making of the Earth", summary: "Below the sky there was only water. Obatala climbed down a golden chain with a snail shell of earth, a hen and a palm nut; the hen scratched the earth into dry land at Ile-Ife. In some tellings it is Oduduwa who finishes the work." },
+      { id: "eshu-hat", title: "Eshu and the Two-Coloured Hat", summary: "Eshu, the messenger at the crossroads, walks between two farmer friends in a hat red on one side and black on the other. They fall out over its colour, and learn that where you stand decides what you see." },
+      { id: "oshun-rain", title: "Oshun Brings Back the Rain", summary: "When the orishas defied Olodumare, the rain stopped and the earth dried up. Oshun flew as a peacock to the house of the high god, scorched by the sun on the way, and her plea brought the rain back." },
+      { id: "shango", title: "Shango, King of Oyo", summary: "Remembered as a fiery fourth king of Oyo who could call down lightning, Shango became the orisha of thunder, honoured with the double-headed axe." },
+      { id: "olokun-flood", title: "Olokun's Flood", summary: "Angered that land had been made over her waters, Olokun, orisha of the deep sea, flooded the earth, until the waters were turned back and the land restored." }
+    ]},
+  { id: "akan", name: "Akan and Anansi", mark: "※", blurb: "Tales of Kwaku Anansi, the spider who owns all stories, from the Akan peoples of Ghana, carried across the Atlantic to the Caribbean.",
+    stories: [
+      { id: "anansi-stories", title: "How Anansi Bought the Sky God's Stories", summary: "Nyame the sky god sells his stories for a python, a leopard, a swarm of hornets and a fairy. Small Anansi catches every one by a trick, and stories have been called Anansesem, spider stories, ever since." },
+      { id: "anansi-wisdom", title: "Anansi and the Pot of Wisdom", summary: "Anansi tries to hide all the world's wisdom in a pot at the top of a tree, but can't climb with it tied to his front. When his small son says to tie it on his back, the pot falls and wisdom scatters everywhere." },
+      { id: "anansi-turtle", title: "Anansi and Turtle's Dinner", summary: "Anansi keeps sending his guest Turtle back to wash his hands until the food is gone. Turtle invites him to dinner at the bottom of the river, where Anansi can't stay down without stones in his coat." },
+      { id: "nyame-sky", title: "Why the Sky Is So High", summary: "The sky once hung just above people's heads. An old woman pounding fufu kept hitting it with her pestle, until Nyame moved the sky far out of reach." }
+    ]},
+  { id: "fon", name: "Fon of Dahomey", mark: "◎", blurb: "The Vodun of the kingdom of Dahomey, now Benin, whose spirits crossed the ocean to become the lwa of Haitian Vodou.",
+    stories: [
+      { id: "mawu-lisa", title: "Mawu-Lisa and the Rainbow Serpent", summary: "The creator Mawu-Lisa, moon and sun, female and male, rode through the world in the mouth of the serpent Aido-Hwedo. Where they stopped, mountains rose. Now the serpent lies coiled beneath the earth, holding it up." },
+      { id: "legba-sky", title: "Legba and the Distant Sky", summary: "Legba, youngest child of Mawu and speaker of every language, was tired of being scolded. He had an old woman throw her washing water at the sky, and Mawu moved away, leaving Legba to carry messages between earth and heaven." },
+      { id: "dan", title: "Dan, the Serpent of the Rainbow", summary: "Dan coils around the world and arches across the sky as the rainbow, a sign of life's endless circle and of wealth that keeps moving." }
+    ]},
+  { id: "zulu", name: "Zulu", mark: "Z", blurb: "Stories of the first people and the lightning skies of KwaZulu-Natal in southern Africa.",
+    stories: [
+      { id: "unkulunkulu", title: "Unkulunkulu and the Reeds", summary: "The first ancestor, Unkulunkulu, came out of a bed of reeds, uhlanga, and broke off from it the first people and the first cattle." },
+      { id: "chameleon", title: "The Chameleon and the Lizard", summary: "Unkulunkulu sent the slow chameleon to tell people they would never die, then sent the quick lizard with a message of death. The chameleon stopped to eat on the way, and the lizard arrived first." },
+      { id: "inkanyamba", title: "Inkanyamba, the Storm Serpent", summary: "A great serpent said to live in the pool below Howick Falls; when it flies in search of a mate, summer storms tear across the land." }
+    ]},
+  { id: "ethiopian", name: "Ethiopian", mark: "ኢ", blurb: "The highlands of Ethiopia: the Queen of Sheba, the Ark of the Covenant, and churches cut from living rock.",
+    stories: [
+      { id: "makeda", title: "Makeda, Queen of Sheba", summary: "The Kebra Nagast tells how Queen Makeda travelled to King Solomon in Jerusalem. Their son Menelik became Ethiopia's first king and, by this account, brought the Ark of the Covenant to Aksum." },
+      { id: "lalibela", title: "Lalibela's Churches", summary: "Legend says King Lalibela was shown a new Jerusalem in a vision, and that angels carved on through the night after his workers slept, cutting eleven churches down into the rock." },
+      { id: "kaldi", title: "Kaldi and the Dancing Goats", summary: "A goatherd sees his goats dancing after eating red berries from a strange bush, and so, the legend goes, coffee was found." }
+    ]},
+  { id: "mande", name: "Mande and Mali", mark: "M", blurb: "The epic of Sundiata, founder of the Mali Empire, still sung by the griots of West Africa.",
+    stories: [
+      { id: "sogolon", title: "Sogolon, the Buffalo Woman", summary: "Two hunters kill the buffalo that is ravaging the land of Do and win as their reward Sogolon, a plain, hunched woman. A soothsayer foretells that her son will be a great king." },
+      { id: "sundiata", title: "Sundiata, the Lion of Mali", summary: "Mocked as a boy who could not walk, Sundiata rises on an iron rod, goes into exile, and comes back to defeat the sorcerer king Sumanguru and found the Mali Empire." },
+      { id: "balafon", title: "Balla Fasséké and the Sacred Balafon", summary: "Sundiata's griot, held captive by Sumanguru, plays the sorcerer's own sacred balafon so beautifully that he is spared, and the griot's art passes down his line." }
+    ]},
+  { id: "san", name: "San", mark: "◌", blurb: "Stories of the San of southern Africa, the |xam among them, whose rock paintings are among the oldest art on earth.",
+    stories: [
+      { id: "kaggen-eland", title: "|Kaggen Makes the Eland", summary: "The trickster |Kaggen, the mantis, made the first eland and fed it honey in secret. When his family hunted it, he grieved, and the eland became the animal most full of power." },
+      { id: "milky-way", title: "The Girl Who Made the Stars", summary: "A girl threw wood ashes into the sky so that people could find their way home at night. They became the Milky Way." },
+      { id: "kaggen-moon", title: "How the Moon Was Made", summary: "|Kaggen threw his shoe into the sky, and it became the moon." }
+    ]},
+  { id: "haitian", name: "Haitian Vodou", mark: "✢", blurb: "A living religion born in colonial Saint-Domingue from Fon, Yoruba and Kongo faiths, Catholic saints and the fight for freedom. The lwa are served today in Haiti and beyond.",
+    stories: [
+      { id: "legba-gate", title: "Papa Legba Opens the Gate", summary: "Every Vodou ceremony begins by saluting Papa Legba, the old man at the crossroads, because no other lwa can come through until he opens the way." },
+      { id: "erzulie", title: "Erzulie Freda and Erzulie Dantor", summary: "Two faces of love: Freda, who delights in perfume, pink and gold, and Dantor, the fierce mother who protects her children, pictured as the dark-skinned Madonna with a scarred cheek." },
+      { id: "gede", title: "Baron Samedi and the Gede", summary: "Baron Samedi, in his top hat, keeps the cemetery with Maman Brigitte. The Gede spirits of death are also spirits of life and laughter, honoured at Fèt Gede in early November." },
+      { id: "bois-caiman", title: "The Ceremony at Bois Caïman", summary: "In August 1791, tradition says, the oungan Dutty Boukman and the manbo Cécile Fatiman led a ceremony in the woods that lit the slave revolt which became the Haitian Revolution." }
+    ]},
+  { id: "haitian-tales", name: "Haitian folk tales", mark: "K", blurb: "Stories told on Haitian porches after dark. The teller calls \"Krik?\" and the listeners answer \"Krak!\"",
+    stories: [
+      { id: "bouki-malice", title: "Bouki and Ti Malice", summary: "Big, greedy Bouki and his clever little friend Ti Malice: whatever Bouki plans, Malice ends up with the food and Bouki with the blame." },
+      { id: "orange-tree", title: "The Magic Orange Tree", summary: "A girl starved by her stepmother plants an orange seed on her mother's grave and sings to it. The tree grows at her song, and when the stepmother climbs it, it grows up and away into the sky." },
+      { id: "krik-krak", title: "Krik? Krak!", summary: "How a Haitian story starts: the teller asks if the listeners are ready, and they shout back that they are. If no one answers, there is no story." }
+    ]},
+  { id: "santeria", name: "Santería (Lucumí)", mark: "S", blurb: "The Yoruba orishas as they are served in Cuba, where enslaved Yoruba kept their faith under the names of Catholic saints.",
+    stories: [
+      { id: "ellegua", title: "Elegguá Opens the Way", summary: "The Cuban form of Eshu, a child-like trickster who guards every road and door, honoured first so that the way is open." },
+      { id: "yemaya", title: "Yemayá, Mother of the Sea", summary: "The orisha of the sea and of motherhood, dressed in blue and white, whose skirts are the waves." },
+      { id: "chango-oya", title: "Changó and Oyá", summary: "The thunder king and the queen of the storm wind, who fights at his side and keeps the gates of the cemetery." },
+      { id: "saints", title: "The Orishas and the Saints", summary: "Changó was hidden behind Saint Barbara, Babalú Ayé behind Saint Lazarus, and Oshún behind Our Lady of Charity, Cuba's patron saint." }
+    ]},
+  { id: "candomble", name: "Candomblé", mark: "C", blurb: "Brazil's Afro-Brazilian religion, strongest in Bahia, where the orishas are called orixás.",
+    stories: [
+      { id: "iemanja", title: "Iemanjá on the Second of February", summary: "Each year in Salvador, crowds in white carry flowers, perfume and mirrors out to sea in boats as gifts for Iemanjá, queen of the waters." },
+      { id: "oxossi", title: "Oxóssi, the Hunter with One Arrow", summary: "The orixá of the forest and the hunt, who brings down his prey with a single arrow, is the patron of many of Bahia's oldest Candomblé houses." },
+      { id: "bonfim", title: "The Washing of Bonfim", summary: "Women in white skirts wash the steps of Salvador's Bonfim church with scented water in honour of Oxalá, the father of the orixás." }
+    ]},
+  { id: "louisiana", name: "Louisiana Voodoo", mark: "L", blurb: "New Orleans Voodoo, shaped by Haitian refugees, the Kongo and Fon roots of the enslaved, and the city's Catholic saints.",
+    stories: [
+      { id: "laveau", title: "Marie Laveau, Voodoo Queen", summary: "A free woman of colour, hairdresser and priestess in 19th-century New Orleans, whose tomb in St. Louis Cemetery No. 1 still draws visitors leaving gifts." },
+      { id: "congo-square", title: "Sundays in Congo Square", summary: "On Sundays, enslaved and free people gathered in Congo Square to drum, sing and dance in African styles, a gathering often named among the roots of jazz." },
+      { id: "st-john", title: "St John's Eve on the Bayou", summary: "Laveau's famous midsummer gatherings by Lake Pontchartrain, a tradition still kept on 23 June with a head-washing ceremony." },
+      { id: "grand-zombi", title: "Li Grand Zombi, the Serpent", summary: "In New Orleans Voodoo, Li Grand Zombi was a great serpent spirit, kept and honoured in ceremony. Hollywood later took the word \"zombie\" for its walking dead." }
+    ]}
+);
+
+REGIONS.push(
+  { id: "african-creatures", name: "Spirits and creatures of Africa", mark: "☾", blurb: "Water spirits, lightning birds and swamp dragons from across the continent.",
+    stories: [
+      { id: "mami-wata", title: "Mami Wata", summary: "A water spirit honoured across West and Central Africa and its diaspora, often shown as a woman with a snake across her shoulders. She brings beauty, wealth and healing, and trouble for those who break her rules." },
+      { id: "impundulu", title: "Impundulu, the Lightning Bird", summary: "In Zulu and Xhosa lore, a black-and-white bird as tall as a person whose wings beat out the thunder and who comes down to earth as lightning." },
+      { id: "grootslang", title: "The Grootslang", summary: "The \"great snake\" of South Africa's Richtersveld, part elephant and part serpent, said to guard a cave of diamonds that has no bottom." },
+      { id: "ninki-nanka", title: "Ninki Nanka", summary: "A dragon said to live in the swamps of the Gambia and Senegal; tradition warns that anyone who sees it will fall ill." },
+      { id: "tokoloshe", title: "The Tokoloshe", summary: "A small, mischievous water spirit of Zulu and Xhosa folklore. Some people still raise their beds on bricks to stay out of its reach." },
+      { id: "adze", title: "The Adze", summary: "In Ewe folklore of Togo and Ghana, a spirit that flies at night as a firefly and slips into houses to drain the strength of sleepers." }
+    ]},
+  { id: "caribbean", name: "Caribbean folklore", mark: "J", blurb: "Stories from Jamaica, Trinidad and the islands, where African, European and Indigenous tales met.",
+    stories: [
+      { id: "anansi-jamaica", title: "Bredda Anansi in Jamaica", summary: "The spider crossed the ocean with enslaved Akan people. In Jamaica he became the small one who outwits the strong, and \"Anansi stories\" became the word for any tall tale." },
+      { id: "la-diablesse", title: "La Diablesse", summary: "In Trinidad and the eastern Caribbean, a beautiful woman in a long dress who leads men off into the forest at night. Under her skirts, one foot is a cow's hoof." },
+      { id: "soucouyant", title: "The Soucouyant", summary: "An old woman by day who sheds her skin at night and flies as a ball of fire. Scatter rice at the door and she must stop to count every grain until dawn." },
+      { id: "papa-bois", title: "Papa Bois", summary: "The old man of the forest in Trinidad, with horns and a hoof, who protects the animals and leads careless hunters astray." },
+      { id: "duppies", title: "Duppies", summary: "In Jamaican belief, the spirits of the dead who wander at night, among them the Rolling Calf with eyes of fire and a chain dragging behind it." }
+    ]},
+  { id: "gullah", name: "Gullah and the American South", mark: "G", blurb: "African American tales from the Sea Islands and the plantations of the South, with roots in West African stories.",
+    stories: [
+      { id: "brer-rabbit", title: "Brer Rabbit and the Tar-Baby", summary: "Brer Fox traps Brer Rabbit with a doll made of tar. \"Do what you like, but please don't throw me in the briar patch,\" begs the rabbit, who was born and raised there." },
+      { id: "flying-africans", title: "The Flying Africans", summary: "On the Georgia coast they tell how captive Igbo people at Igbo Landing in 1803 walked into the water rather than be enslaved, and how, in other tellings, enslaved Africans rose into the air and flew home." }
+    ]}
+);
+
+/* The Myths tab groups regions by part of the world. "Coming" lists the next peoples to add. */
+const CONTINENTS = [
+  { id: "africa", name: "Africa", blurb: "The world's oldest storytelling: orishas and tricksters, epic kings and the first painters.", regions: ["yoruba", "akan", "fon", "egyptian", "zulu", "ethiopian", "mande", "san", "african-creatures"], coming: ["Kongo", "Maasai", "Malagasy", "Amazigh"] },
+  { id: "atlantic", name: "Across the Atlantic", blurb: "West and Central African faiths carried to the Caribbean and the Americas, and kept alive there.", regions: ["haitian", "haitian-tales", "santeria", "candomble", "louisiana", "caribbean", "gullah"], coming: ["Puerto Rican and Cuban folk tales"] },
+  { id: "middle-east", name: "The Middle East", blurb: "Clay tablets, kings of Persia and the oldest written stories.", regions: ["mesopotamian", "persian"], coming: ["Canaanite", "Arabian jinn"] },
+  { id: "europe", name: "Europe and the North", blurb: "Olympus, the Eddas, the Otherworld and the birch forests.", regions: ["greek", "roman", "norse", "celtic", "slavic"], coming: ["Finnish Kalevala", "Welsh Mabinogion", "Scottish kelpies and selkies"] },
+  { id: "asia", name: "Asia", blurb: "Epics, dragons, moon goddesses and the gods of Japan.", regions: ["indian", "chinese", "japanese"], coming: ["Korean", "Indonesian", "Burmese"] },
+  { id: "americas", name: "The Americas", blurb: "Feathered serpents, hero twins and the raven who stole the sun.", regions: [], coming: ["Aztec", "Maya", "Inca", "Amazonian", "Northwest Coast"] },
+  { id: "oceania", name: "Oceania", blurb: "Island voyagers, Māui's fishhook and the sky over the desert.", regions: [], coming: ["Māori", "Polynesian", "the sky stories of Aboriginal Australia, from sources communities share"] },
+  { id: "everywhere", name: "Told everywhere", blurb: "Fables and frame tales that travelled across many lands.", regions: ["folk"], coming: [] }
+];
+
+/* Same story, different world: the same shapes turning up across the map. */
+const ECHOES = [
+  { id: "flood", title: "The Great Flood", mark: "≈", blurb: "Across the world, the gods drown an old world so that a new one can begin.",
+    items: [
+      { region: "mesopotamian", name: "Atrahasis and Utnapishtim", text: "A god warns one wise man to build a boat; birds are sent out to find dry land." },
+      { region: "greek", name: "Deucalion and Pyrrha", text: "They ride out Zeus's flood in a chest, then make new people by throwing stones over their shoulders." },
+      { region: "indian", name: "Manu and the fish", text: "A small fish Manu saves grows huge and tows his boat to a mountaintop." },
+      { region: "chinese", name: "Yu the Great", text: "Yu tames the flood over thirteen years by digging channels to the sea instead of building dams." },
+      { region: "yoruba", name: "Olokun's flood", text: "The sea orisha floods the newly made land until the waters are turned back." },
+      { region: "americas", name: "The Popol Vuh", text: "The Maya gods wash away the people of wood, who had no hearts and no memory." }
+    ]},
+  { id: "trickster", title: "The Trickster", mark: "☋", blurb: "Small, greedy and clever, the trickster breaks the rules and changes the world by accident.",
+    items: [
+      { region: "akan", name: "Anansi", text: "The spider who tricked the sky god out of every story." },
+      { region: "yoruba", name: "Eshu", text: "The messenger whose two-coloured hat sets friends quarrelling." },
+      { region: "haitian-tales", name: "Ti Malice", text: "Always one meal ahead of his friend Bouki." },
+      { region: "norse", name: "Loki", text: "Shape-changer, gift-maker and, at the end, the gods' enemy." },
+      { region: "greek", name: "Hermes", text: "On the day he was born he stole Apollo's cattle and walked them backwards." },
+      { region: "chinese", name: "Sun Wukong", text: "The Monkey King who ate the peaches of immortality." },
+      { region: "san", name: "|Kaggen", text: "The mantis who made the eland and threw his shoe up to be the moon." },
+      { region: "americas", name: "Raven and Coyote", text: "Raven steals the sun from a box; Coyote scatters the stars." }
+    ]},
+  { id: "worldtree", title: "The World Tree", mark: "⚘", blurb: "A great tree at the centre of everything, its roots below the world and its branches in heaven.",
+    items: [
+      { region: "norse", name: "Yggdrasil", text: "The ash that holds the nine worlds, with a dragon at its roots and an eagle at its top." },
+      { region: "slavic", name: "Perun's oak", text: "The thunder god sits in the branches; the serpent Veles waits in the roots." },
+      { region: "mesopotamian", name: "The huluppu tree", text: "Inanna's tree by the Euphrates, with a serpent in its roots and a bird in its crown." },
+      { region: "haitian", name: "The mapou", text: "The great silk-cotton tree, home of the lwa, where offerings are left at its roots." },
+      { region: "indian", name: "The upside-down fig", text: "In the Gita, an eternal tree with its roots above and its branches below." },
+      { region: "americas", name: "The ceiba", text: "For the Maya, the green ceiba stands at the centre of the world, joining underworld, earth and sky." }
+    ]}
+];
