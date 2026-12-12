@@ -106,16 +106,23 @@ const REGIONS = [
     stories: [
       { id: "lir", title: "The Children of Lir", summary: "A jealous stepmother turns four children into swans for nine hundred years.", md: "stories/celtic/lir.md" },
       { id: "fionn", title: "Fionn and the Salmon of Knowledge", summary: "A boy burns his thumb on a magic salmon, sucks it, and knows all things." },
-      { id: "cuchulainn", title: "Cú Chulainn and the Táin", summary: "A teenage hero holds off an entire army at a river ford while Ulster lies under a curse." },
+      { id: "cuchulainn", md: "stories/celtic/cuchulainn.md", title: "Cú Chulainn and the Táin", summary: "A teenage hero holds off an entire army at a river ford while Ulster lies under a curse." },
       { id: "oisin", title: "Oisín in Tír na nÓg", summary: "A hero rides to the land of youth; when he returns and touches the ground, three hundred years fall on him at once." },
       { id: "mabinogi", title: "Branwen, from the Mabinogion", summary: "A Welsh princess married to the king of Ireland, a slight avenged, and a giant who lays himself down as a bridge." }
     ]},
   { id: "slavic", name: "Slavic", mark: "Ж", blurb: "Forest witches, deathless sorcerers and the thunder god.",
     stories: [
       { id: "babayaga", title: "Vasilisa and Baba Yaga", summary: "Sent to the witch's hut on chicken legs for fire, a girl survives with help from a doll her mother left her.", md: "stories/slavic/babayaga.md" },
-      { id: "koschei", title: "Koschei the Deathless", summary: "His death is in a needle, in an egg, in a duck, in a hare, in a chest, under an oak." },
-      { id: "firebird", title: "The Firebird", summary: "A prince chases a glowing feather and is helped by a grey wolf." },
-      { id: "perun", title: "Perun and Veles", summary: "The thunder god in the treetop strikes the serpent god in the roots, and the rain comes." }
+      { id: "koschei", md: "stories/slavic/koschei.md", title: "Koschei the Deathless", summary: "His death is in a needle, in an egg, in a duck, in a hare, in a chest, under an oak." },
+      { id: "firebird", md: "stories/slavic/firebird.md", title: "The Firebird", summary: "A prince chases a glowing feather and is helped by a grey wolf." },
+      { id: "perun", title: "Perun and Veles", summary: "The thunder god in the treetop strikes the serpent god in the roots, and the rain comes." },
+      { id: "frog-princess", md: "stories/slavic/frog-princess.md", title: "The Frog Princess", summary: "Prince Ivan marries a frog who is an enchanted princess and must complete tasks set by the tsar before her true form is restored." },
+      { id: "dobrynya", md: "stories/slavic/dobrynya.md", title: "Dobrynya and the Dragon", summary: "The bogatyr Dobrynya Nikitich fights the dragon Zmey Gorynych to free captives and protect the land." },
+      { id: "dragon-prince", md: "stories/slavic/dragon-prince.md", title: "The Dragon and the Prince", summary: "A prince defeats a dragon that has been demanding tribute, with the help of a grateful animal." },
+      { id: "leshy", md: "stories/slavic/leshy.md", title: "The Leshy", summary: "A hunter who shows respect to the forest spirit is guided safely home, while those who mock him are led astray." },
+      { id: "domovoi", md: "stories/slavic/domovoi.md", title: "The Domovoi", summary: "A family that leaves milk for the house spirit prospers, while one that neglects him suffers small misfortunes until the offering is restored." },
+      { id: "rusalka", md: "stories/slavic/rusalka.md", title: "The Rusalka", summary: "A young woman who drowned becomes a rusalka and is later released by a ritual act of remembrance." },
+      { id: "twelve-months", md: "stories/slavic/twelve-months.md", title: "The Twelve Months", summary: "A kind girl is helped by the twelve months of the year to gather impossible flowers, while her cruel stepsister is refused." },
     ]},
   { id: "folk", name: "Folk tales", mark: "❦", blurb: "Stories told across many lands: fables, frame tales and fairy tales.",
     stories: [
@@ -246,16 +253,20 @@ REGIONS.push(
   { id: "aztec", name: "Aztec (Mexica)", mark: "☼", blurb: "The Mexica of Tenochtitlan, where Mexico City stands now: suns that rise and fall, a feathered serpent, and an eagle on a cactus.",
     stories: [
       { id: "five-suns", md: "stories/aztec/five-suns.md", title: "The Five Suns", summary: "Four worlds were made and ended by jaguars, wind, a rain of fire and a flood. In the dark at Teotihuacan, the humble god Nanahuatzin leapt into the fire and became the Fifth Sun, the one we live under." },
-      { id: "quetzalcoatl-mictlan", title: "Quetzalcoatl in Mictlan", summary: "To make new people, Quetzalcoatl went down to Mictlan, the land of the dead, for the bones of the people before. He dropped and broke them as he fled, and the gods gave them life with their own blood, which is why people come in different sizes." },
-      { id: "coyolxauhqui", title: "Coyolxauhqui and the Birth of Huitzilopochtli", summary: "When the earth goddess Coatlicue fell pregnant from a ball of feathers, her daughter Coyolxauhqui led her four hundred brothers to kill her. Huitzilopochtli was born fully armed and cut Coyolxauhqui down; in some tellings her head became the moon." },
-      { id: "tenochtitlan", title: "The Eagle on the Cactus", summary: "Huitzilopochtli told the wandering Mexica to settle where they saw an eagle on a prickly pear cactus. They found it on an island in Lake Texcoco and founded Tenochtitlan there; the scene is on Mexico's flag today." }
+      { id: "quetzalcoatl-mictlan", md: "stories/aztec/quetzalcoatl-mictlan.md", title: "Quetzalcoatl in Mictlan", summary: "To make new people, Quetzalcoatl went down to Mictlan, the land of the dead, for the bones of the people before. He dropped and broke them as he fled, and the gods gave them life with their own blood, which is why people come in different sizes." },
+      { id: "coyolxauhqui", md: "stories/aztec/coyolxauhqui.md", title: "Coyolxauhqui and the Birth of Huitzilopochtli", summary: "When the earth goddess Coatlicue fell pregnant from a ball of feathers, her daughter Coyolxauhqui led her four hundred brothers to kill her. Huitzilopochtli was born fully armed and cut Coyolxauhqui down; in some tellings her head became the moon." },
+      { id: "tenochtitlan", md: "stories/aztec/tenochtitlan.md", title: "The Eagle on the Cactus", summary: "Huitzilopochtli told the wandering Mexica to settle where they saw an eagle on a prickly pear cactus. They found it on an island in Lake Texcoco and founded Tenochtitlan there; the scene is on Mexico's flag today." },
+      { id: "tollan", md: "stories/aztec/tollan.md", title: "Tezcatlipoca and the Fall of Tollan", summary: "Tezcatlipoca brings about the ruin of the great city of Tollan and the departure of Quetzalcoatl." },
+      { id: "calendar", md: "stories/aztec/calendar.md", title: "The Origin of the Calendar", summary: "The gods establish the sacred and solar calendars that order time, ritual and agriculture." },
     ]},
   { id: "maya", name: "Maya", mark: "◈", blurb: "The Popol Vuh of the K'iche' Maya of Guatemala, and the gods painted in the ancient Maya cities.",
     stories: [
-      { id: "hero-twins", title: "The Hero Twins in Xibalba", summary: "Hunahpu and Xbalanque were summoned to play ball against the lords of Xibalba, the underworld. They outwitted every trial, from the House of Bats to their own burning, and rose into the sky as the sun and the moon." },
-      { id: "maize-people", title: "The People of Maize", summary: "The gods of the Popol Vuh tried to make people from mud and then from wood, and failed. At last they ground white and yellow maize and made the first four men from it, people who could speak, remember and give thanks." },
+      { id: "hero-twins", md: "stories/maya/hero-twins.md", title: "The Hero Twins in Xibalba", summary: "Hunahpu and Xbalanque were summoned to play ball against the lords of Xibalba, the underworld. They outwitted every trial, from the House of Bats to their own burning, and rose into the sky as the sun and the moon." },
+      { id: "maize-people", md: "stories/maya/maize-people.md", title: "The People of Maize", summary: "The gods of the Popol Vuh tried to make people from mud and then from wood, and failed. At last they ground white and yellow maize and made the first four men from it, people who could speak, remember and give thanks." },
       { id: "world-tree", title: "The World Tree", summary: "The ancient Maya pictured a great ceiba tree at the centre of the world, its roots in the underworld and its branches in the heavens, with a tree at each of the four directions." },
-      { id: "rabbit-moon", title: "The Rabbit in the Moon", summary: "The Maya moon goddess is often painted holding a rabbit, and across Mesoamerica people saw a rabbit, not a face, in the full moon." }
+      { id: "rabbit-moon", title: "The Rabbit in the Moon", summary: "The Maya moon goddess is often painted holding a rabbit, and across Mesoamerica people saw a rabbit, not a face, in the full moon." },
+      { id: "popol-creation", md: "stories/maya/popol-creation.md", title: "The Creation of the World", summary: "The gods create the earth, plants and animals, then attempt to make people who will praise them." },
+      { id: "ixchel", md: "stories/maya/ixchel.md", title: "Ix Chel, Goddess of the Moon and Medicine", summary: "Ix Chel, associated with the moon, childbirth and healing, is a powerful and complex goddess in Maya belief." },
     ]},
   { id: "maori", name: "Māori", mark: "∿", blurb: "The stories of Aotearoa New Zealand: the sky and the earth pushed apart, and the deeds of Māui.",
     stories: [

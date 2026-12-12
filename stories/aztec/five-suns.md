@@ -1,6 +1,6 @@
 # The Five Suns
 
-*Mexica (Aztec), central Mexico. From the Legend of the Suns, a Nahuatl text of the mid-sixteenth century.*
+*Mexica (Aztec). Legend of the Suns (Leyenda de los Soles).*
 
 The Mexica tell of five ages, each lit by its own sun and each ending when that sun failed. The first sun, called 4-Jaguar, was the time of Tezcatlipoca. Its people were giants. When the age ended, jaguars came down and ate them. The second sun, 4-Wind, belonged to Quetzalcoatl. Hurricane winds swept the world and the survivors were changed into monkeys. The third sun, 4-Rain, was under Tlaloc. A rain of fire fell and the people became birds. The fourth sun, 4-Water, was the age of Chalchiuhtlicue. The sky fell and the world drowned; those who lived became fish. A pair sheltered in a hollow tree and survived to tell what had happened.
 
