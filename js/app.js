@@ -61,9 +61,9 @@
       </div>
       <h2>The three wings</h2>
       <div class="wings">
-        <a class="card link" href="#/texts">${art("art/wings/texts.png","wing")}<div class="sigil">¶</div><div class="title">Sacred Texts</div><div class="meta">How the Bible, Torah, Quran, Vedas and others are put together</div><div class="clear"></div></a>
-        <a class="card link" href="#/myths">${art("art/wings/myths.png","wing")}<div class="sigil">⚔︎</div><div class="title">Myths &amp; Folklore</div><div class="meta">Greek, Roman, Norse, Egyptian, Eastern and more, told in panels</div><div class="clear"></div></a>
-        <a class="card link" href="#/heavens">${art("art/wings/heavens.png","wing")}<div class="sigil">✶</div><div class="title">The Heavens</div><div class="meta">The constellations, their myths, and how astronomy parted from astrology</div><div class="clear"></div></a>
+        <a class="card link" href="#/texts">${art("art/wings/texts.webp","wing")}<div class="sigil">¶</div><div class="title">Sacred Texts</div><div class="meta">How the Bible, Torah, Quran, Vedas and others are put together</div><div class="clear"></div></a>
+        <a class="card link" href="#/myths">${art("art/wings/myths.webp","wing")}<div class="sigil">⚔︎</div><div class="title">Myths &amp; Folklore</div><div class="meta">Greek, Roman, Norse, Egyptian, Eastern and more, told in panels</div><div class="clear"></div></a>
+        <a class="card link" href="#/heavens">${art("art/wings/heavens.webp","wing")}<div class="sigil">✶</div><div class="title">The Heavens</div><div class="meta">The constellations, their myths, and how astronomy parted from astrology</div><div class="clear"></div></a>
       </div>`;
     $view.innerHTML = html;
     const show = (off) => {
@@ -179,7 +179,7 @@
     if (!t) return viewTexts();
     $view.innerHTML = `
       <a class="back" href="#/texts">‹ All texts</a>
-      ${art("art/texts/" + t.id + ".png", "hero")}
+      ${art("art/texts/" + t.id + ".webp", "hero")}
       <h2>${esc(t.name)}</h2>
       <p class="lede">${esc(t.oneLine)}</p>
       <dl class="facts-dl">
