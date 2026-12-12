@@ -288,6 +288,14 @@ const CONTINENTS = [
 
 /* Same story, different world: the same shapes turning up across the map. */
 const ECHOES = [
+  { id: "underworld", title: "The Journey to the Underworld", mark: "⇣", md: "echoes/underworld.md", blurb: "A living hero or god crosses into the land of the dead, and comes back changed, or comes back alone.",
+    items: [
+      { region: "mesopotamian", name: "Inanna's descent", text: "The queen of heaven gives up a garment or a jewel at each of seven gates, and comes before her sister Ereshkigal with nothing." },
+      { region: "greek", name: "Orpheus", text: "His song wins Eurydice back from Hades, on one condition: he must not look back. He looks." },
+      { region: "egyptian", name: "Ra in the Duat", text: "Each night the sun sails through the underworld, past its gates and monsters, to rise again at dawn." },
+      { region: "maya", name: "The Hero Twins", text: "Hunahpu and Xbalanque survive the houses of Xibalba and rise as the sun and the moon." },
+      { region: "japanese", name: "Izanagi in Yomi", text: "He follows his dead wife Izanami, sees what she has become, and seals the way behind him with a boulder." }
+    ]},
   { id: "stolen-fire", title: "The Stolen Fire", mark: "♨", md: "echoes/stolen-fire.md", blurb: "The first fire is rarely given. A trickster or a hero takes it from the ones who kept it, and people can cook and keep warm at last.",
     items: [
       { region: "greek", name: "Prometheus", text: "The Titan hides an ember in a fennel stalk and carries it down to mortals, and is chained to a rock for it." },
