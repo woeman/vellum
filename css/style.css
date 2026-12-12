@@ -428,4 +428,3 @@ a.tag { text-decoration: none; }
 .sky-group h3 { margin-top: 24px; }
 .sky-group h3 .count { font-family: var(--serif); font-size: 14px; color: #a99c7c; font-style: italic; margin-left: 4px; }
 .sky-group > .small { margin: 0 0 10px; }
-.con-tile { content-visibility: auto; contain-intrinsic-size: auto 220px; }
