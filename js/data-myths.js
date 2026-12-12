@@ -40,7 +40,8 @@ const REGIONS = [
       { id: "argonauts", title: "Jason and the Argonauts", summary: "A ship of heroes sails for the Golden Fleece, and Medea's magic gets it home." },
       { id: "orpheus", title: "Orpheus and Eurydice", summary: "A musician sings his way into the underworld for his wife, and loses her by looking back." },
       { id: "troy", title: "The Fall of Troy", summary: "A golden apple, a stolen queen, ten years of war, and a wooden horse." },
-      { id: "icarus", title: "Daedalus and Icarus", summary: "Father and son escape Crete on wings of wax; the son flies too close to the sun." }
+      { id: "icarus", title: "Daedalus and Icarus", summary: "Father and son escape Crete on wings of wax; the son flies too close to the sun." },
+      { id: "ladon", md: "stories/greek/ladon.md", title: "Ladon and the Golden Apples", summary: "A sleepless hundred-headed dragon guards the golden apples of the Hesperides at the edge of the world, until Heracles comes for them; Hera sets him in the sky as Draco." }
     ]},
   { id: "roman", name: "Roman", mark: "R", blurb: "Rome's founding legends, and Greek myths retold in Latin by Virgil and Ovid.",
     stories: [
@@ -57,7 +58,8 @@ const REGIONS = [
       { id: "odin-runes", title: "Odin Wins the Runes", summary: "Odin hangs nine nights on the world tree, wounded by his own spear, to learn the runes." },
       { id: "utgard", title: "Thor in Utgard", summary: "Thor loses a drinking contest, a race and a wrestling match, then learns he was fighting the sea, thought and old age." },
       { id: "baldr", title: "The Death of Baldr", summary: "Every thing swears not to harm the shining god, except the mistletoe, which Loki puts in a blind god's hand." },
-      { id: "ragnarok", title: "Ragnarök", summary: "The wolf breaks free, the gods fall, the world burns and sinks, and a green earth rises again." }
+      { id: "ragnarok", title: "Ragnarök", summary: "The wolf breaks free, the gods fall, the world burns and sinks, and a green earth rises again." },
+      { id: "fafnir", md: "stories/norse/fafnir.md", title: "Fafnir and Sigurd", summary: "Cursed gold turns Fafnir into a dragon. Sigurd kills him from a pit with the sword Gram, tastes his blood, and understands the birds." }
     ]},
   { id: "egyptian", name: "Egyptian", mark: "𓂀", blurb: "The sun's daily voyage, the murdered king Osiris, and the weighing of the heart.",
     stories: [
@@ -69,7 +71,7 @@ const REGIONS = [
   { id: "mesopotamian", name: "Mesopotamian", mark: "𒀭", blurb: "The oldest written stories on earth, pressed into clay in Sumer and Babylon.",
     stories: [
       { id: "gilgamesh", title: "The Epic of Gilgamesh", summary: "A tyrant king finds a friend in the wild man Enkidu, loses him, and searches the ends of the earth for a way not to die." },
-      { id: "enuma", title: "Enuma Elish", summary: "Marduk defeats the sea-dragon Tiamat and splits her body to make heaven and earth." },
+      { id: "enuma", md: "stories/mesopotamian/enuma.md", title: "Enuma Elish", summary: "Marduk defeats the sea-dragon Tiamat and splits her body to make heaven and earth." },
       { id: "inanna", title: "Inanna's Descent", summary: "The queen of heaven passes seven gates into the underworld, giving up a garment at each." },
       { id: "atrahasis", title: "Atrahasis and the Flood", summary: "The gods, annoyed by human noise, send a flood; one wise man is warned to build a boat." }
     ]},
@@ -83,6 +85,7 @@ const REGIONS = [
     ]},
   { id: "indian", name: "Indian", mark: "ॐ", blurb: "Gods, avatars and epic heroes from the Puranas, Ramayana and Mahabharata.",
     stories: [
+      { id: "vritra", md: "stories/indian/vritra.md", title: "Indra and Vritra", summary: "In the Rigveda, the serpent Vritra coils round the mountains and holds back the waters, until Indra, full of soma, splits him with the thunderbolt and the rivers run free." },
       { id: "churning", title: "The Churning of the Ocean", summary: "Gods and demons use a mountain as a churn and a serpent as rope to win the nectar of immortality." },
       { id: "rama", title: "The Ramayana", summary: "Prince Rama, exiled to the forest, crosses to Lanka with an army of monkeys to rescue Sita." },
       { id: "ganga", title: "The Descent of the Ganga", summary: "The heavenly river falls to earth, and Shiva catches it in his hair so its force won't shatter the world." },
@@ -101,7 +104,7 @@ const REGIONS = [
     stories: [
       { id: "izanagi", title: "Izanagi and Izanami", summary: "Two gods stir the sea with a jewelled spear and make Japan; later he follows her into the land of the dead.", md: "stories/japanese/izanagi.md" },
       { id: "amaterasu", title: "Amaterasu in the Cave", summary: "The sun goddess hides in a cave and the world goes dark, until a dance and a mirror draw her out.", md: "stories/japanese/amaterasu.md" },
-      { id: "orochi", title: "Susanoo and the Eight-Headed Serpent", summary: "The storm god gets a monster drunk on eight vats of sake and finds a sword in its tail." },
+      { id: "orochi", md: "stories/japanese/orochi.md", title: "Susanoo and the Eight-Headed Serpent", summary: "The storm god gets a monster drunk on eight vats of sake and finds a sword in its tail." },
       { id: "urashima", md: "stories/japanese/urashima.md", title: "Urashima Tarō", summary: "A fisherman visits the palace under the sea for three days and comes home three hundred years later." },
       { id: "momotaro", md: "stories/japanese/momotaro.md", title: "Momotarō, the Peach Boy", summary: "A boy found inside a giant peach sets out with a dog, a monkey and a pheasant to defeat the ogres of Onigashima." },
       { id: "kaguya-hime", md: "stories/japanese/kaguya-hime.md", title: "Kaguya-hime, the Bamboo Princess", summary: "A bamboo cutter finds a tiny girl glowing in a stalk; she grows into a princess who sets her suitors impossible tasks and returns to the moon." },
@@ -168,7 +171,7 @@ REGIONS.push(
     ]},
   { id: "fon", name: "Fon of Dahomey", mark: "◎", blurb: "The Vodun of the kingdom of Dahomey, now Benin, whose spirits crossed the ocean to become the lwa of Haitian Vodou.",
     stories: [
-      { id: "mawu-lisa", title: "Mawu-Lisa and the Rainbow Serpent", summary: "The creator Mawu-Lisa, moon and sun, female and male, rode through the world in the mouth of the serpent Aido-Hwedo. Where they stopped, mountains rose. Now the serpent lies coiled beneath the earth, holding it up." },
+      { id: "mawu-lisa", md: "stories/fon/mawu-lisa.md", title: "Mawu-Lisa and the Rainbow Serpent", summary: "The creator Mawu-Lisa, moon and sun, female and male, rode through the world in the mouth of the serpent Aido-Hwedo. Where they stopped, mountains rose. Now the serpent lies coiled beneath the earth, holding it up." },
       { id: "legba-sky", title: "Legba and the Distant Sky", summary: "Legba, youngest child of Mawu and speaker of every language, was tired of being scolded. He had an old woman throw her washing water at the sky, and Mawu moved away, leaving Legba to carry messages between earth and heaven." },
       { id: "dan", title: "Dan, the Serpent of the Rainbow", summary: "Dan coils around the world and arches across the sky as the rainbow, a sign of life's endless circle and of wealth that keeps moving." }
     ]},
@@ -421,6 +424,17 @@ const ECHOES = [
       { region: "indian", name: "Rama and Ravana", text: "The Ramayana's long war ends when Rama kills the ten-headed demon king." },
       { region: "japanese", name: "Susanoo and Orochi", text: "The storm god gets the eight-headed serpent drunk and finds a sword in its tail." },
       { region: "europe", name: "Beowulf", text: "Grendel, Grendel's mother, and at last a dragon that costs the old king his life." }
+    ]},
+  { id: "dragons", title: "Dragons and Serpents", mark: "∾", blurb: "A great serpent coils round the waters, the gold or the world itself. Sometimes a hero kills it; sometimes it holds everything up.",
+    items: [
+      { region: "norse", name: "Fafnir", text: "A man turned dragon by cursed gold, killed by Sigurd from a pit with the sword Gram." },
+      { region: "mesopotamian", name: "Tiamat", text: "The sea-dragon of the Enuma Elish; Marduk splits her body to make heaven and earth." },
+      { region: "indian", name: "Vritra", text: "The serpent who holds back the waters, until Indra's thunderbolt sets the rivers free." },
+      { region: "japanese", name: "Yamata no Orochi", text: "Eight heads, eight vats of sake, and a sword in one of its tails." },
+      { region: "greek", name: "Ladon", text: "The sleepless dragon of the golden apples, now the constellation Draco." },
+      { region: "fon", name: "Aido-Hwedo", text: "The rainbow serpent who carried the creator, and now lies coiled beneath the earth to hold it up." },
+      { region: "egyptian", name: "Apep", text: "The serpent Ra fights every night on his voyage through the underworld." },
+      { region: "slavic", name: "Zmey Gorynych", text: "The many-headed dragon the bogatyr Dobrynya fights to free its captives." }
     ]},
   { id: "end-of-world", md: "echoes/end-of-world.md", title: "The End of the World", mark: "☄", blurb: "Some peoples see the world ending once, some see it ending again and again, and most see something new after.",
     items: [
