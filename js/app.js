@@ -354,7 +354,7 @@
   /* ---------- the heavens: real star charts on a night sky ---------- */
   const STAR_COL = ["#ffc58f", "#ffe6bd", "#fff6e4", "#dde7ff"];
   const starR = m => Math.max(.3, 2.55 - .4 * m);
-  const drawingFor = c => (c.sign ? "art/vellum/zodiac/" : "art/vellum/constellations/") + c.id + ".png";
+  const drawingFor = c => (c.sign ? "art/vellum/zodiac/" : "art/vellum/constellations/") + c.id + ".webp";
   const byName = (a, b) => a.name.localeCompare(b.name);
   const SKY_GROUPS = [
     { id: "signs", title: "The twelve star signs", note: "The constellations the Sun passes through, in their order through the year.", list: () => STAR_SIGNS.map(id => CONSTELLATIONS.find(c => c.id === id)) },

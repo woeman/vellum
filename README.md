@@ -28,8 +28,8 @@ Open `index.html` through any static server (e.g. `npx http-server .`), or turn 
 | Prose retellings | `stories/<region>/<story-id>.md` |
 | Panel scripts | `stories/<region>/<story-id>.panels.md` |
 | Backdrops | `art/backdrops/` |
-| Star sign drawings (shown over the star chart with the Drawing button) | `art/vellum/zodiac/<id>.png`, square transparent PNG, e.g. `aries.png`, `capricornus.png` |
-| Other constellation drawings | `art/vellum/constellations/<id>.png`, same format; ids are in `js/data-heavens.js`, e.g. `canismajor.png`, `ursaminor.png` |
+| Star sign drawings (shown over the star chart with the Drawing button) | `art/vellum/zodiac/<id>.webp`, square with a transparent background, e.g. `aries.webp`; the app reads the WebP, so convert a new PNG drop (keep the PNG beside it as the original) |
+| Other constellation drawings | `art/vellum/constellations/<id>.webp`, same format; ids are in `js/data-heavens.js`, e.g. `canismajor.webp`, `ursaminor.webp` |
 | Star chart data (real positions) | `js/data-sky.js`, with fainter stars per chart in `sky/<id>.json` |
 | Texts / myths / stars data | `js/data-texts.js`, `js/data-myths.js`, `js/data-heavens.js` |
 
