@@ -255,7 +255,7 @@
     const regionName = rid => { const r = REGIONS.find(x => x.id === rid); return r ? r.name : (CONTINENTS.find(c => c.id === rid) || {}).name || ""; };
     $view.innerHTML = `
       <a class="back" href="#/myths">‹ All regions</a>
-      ${art("art/echoes/" + e.id + ".png", "hero")}
+      ${art("art/echoes/" + e.id + ".webp", "hero")}
       <h2>${esc(e.title)}</h2>
       <p class="lede">${esc(e.blurb)}</p>
       ${e.items.map(i => `<div class="story-row">
