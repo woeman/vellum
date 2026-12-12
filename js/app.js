@@ -351,29 +351,51 @@
     }).catch(() => { const el = $view.querySelector(".prose"); if (el) el.textContent = "This story couldn't be loaded."; });
   }
 
+  /* ---------- the heavens: real star charts on a night sky ---------- */
+  const STAR_COL = ["#ffc58f", "#ffe6bd", "#fff6e4", "#dde7ff"];
+  const starR = m => Math.max(.3, 2.55 - .4 * m);
+  const zodiacArt = c => c.sign ? "art/vellum/zodiac/" + c.id + ".png" : null;
+  const prefs = { get(k, d) { try { const v = localStorage.getItem("vellum-sky-" + k); return v === null ? d : v === "1"; } catch (e) { return d; } },
+                  set(k, v) { try { localStorage.setItem("vellum-sky-" + k, v ? "1" : "0"); } catch (e) {} } };
+
   function starSVG(c, opts = {}) {
-    const field = [];
-    let s = c.id.split("").reduce((a, ch) => a + ch.charCodeAt(0), 0);
-    for (let i = 0; i < 28; i++) { s = (s * 9301 + 49297) % 233280; const x = s / 233280 * 100; s = (s * 9301 + 49297) % 233280; const y = s / 233280 * 100; field.push(`<circle class="f" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r=".35"/>`); }
-    return `<svg viewBox="0 0 100 100" class="${opts.cls || ""}" role="img" aria-label="Star pattern of ${esc(c.name)}">
-      <rect class="bg" width="100" height="100" fill="#121826"/>
-      ${field.join("")}
-      ${c.lines.map(([a, b]) => `<line x1="${c.stars[a][0]}" y1="${c.stars[a][1]}" x2="${c.stars[b][0]}" y2="${c.stars[b][1]}" stroke="#b99a5a" stroke-width=".5" opacity=".75"/>`).join("")}
-      ${c.stars.map(([x, y, m]) => `<circle class="s" cx="${x}" cy="${y}" r="${(0.8 + m * 0.7).toFixed(2)}" fill="#fff6d8"/>`).join("")}
+    const k = SKY[c.id], gid = "sky-" + c.id + (opts.big ? "-big" : "");
+    const f1 = n => n.toFixed(1), f2 = n => n.toFixed(2);
+    const field = k.f.filter(s => opts.big || s[2] <= 5).map(([x, y, m]) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="${f2(starR(m) * .85)}" opacity="${f2(Math.max(.28, Math.min(.8, 1.05 - m * .13)))}"/>`).join("");
+    const lines = k.l.map(([a, b]) => `<line x1="${k.s[a][0]}" y1="${k.s[a][1]}" x2="${k.s[b][0]}" y2="${k.s[b][1]}"/>`).join("");
+    const stars = k.s.map(([x, y, m, col]) => (m < 1.6 ? `<circle class="glow" cx="${x}" cy="${y}" r="${f2(starR(m) * 2.6)}" fill="${STAR_COL[col]}"/>` : "") +
+      `<circle cx="${x}" cy="${y}" r="${f2(starR(m))}" fill="${STAR_COL[col]}"/>`).join("");
+    const names = opts.big ? k.n.map(([i, name, side, dy]) => {
+      const [x, y] = k.s[i];
+      return `<text x="${f1(x + side * 2.6)}" y="${f1(y + 1.1 + dy)}" text-anchor="${side < 0 ? "end" : "start"}">${esc(name)}</text>`;
+    }).join("") : "";
+    const drawing = opts.drawing ? `<image class="drawing" href="${opts.drawing}" x="0" y="0" width="100" height="100" preserveAspectRatio="xMidYMid meet"/>` : "";
+    return `<svg viewBox="0 0 100 100" class="sky ${opts.cls || ""}" role="img" aria-label="Star chart of ${esc(c.name)}">
+      <defs><radialGradient id="${gid}" cx="50%" cy="42%" r="78%"><stop offset="0" stop-color="#1f2a46"/><stop offset=".55" stop-color="#131b2e"/><stop offset="1" stop-color="#090d17"/></radialGradient></defs>
+      <rect width="100" height="100" fill="url(#${gid})"/>
+      <g class="field">${field}</g>${drawing}
+      <g class="lines">${lines}</g>
+      <g class="stars">${stars}</g>
+      <g class="names">${names}</g>
     </svg>`;
   }
 
+  const conTile = c => `<a class="con-tile" href="#/heavens/${c.id}">${starSVG(c)}
+    <div class="name">${c.sign ? `<span class="sym">${c.sign}&#xFE0E;</span> ` : ""}${esc(c.name)}</div><div class="meaning">${esc(c.meaning)}</div></a>`;
+
   function viewHeavens() {
     document.body.classList.add("night");
+    const signs = STAR_SIGNS.map(id => CONSTELLATIONS.find(c => c.id === id));
+    const others = CONSTELLATIONS.filter(c => !c.sign);
     $view.innerHTML = `
       <h2>The Heavens</h2>
-      <p class="lede">Constellations and the stories hung on them, with notes on what you can see from Sydney.</p>
+      <p class="lede">Constellations and the stories hung on them, charted from real star positions, with notes on what you can see from Sydney.</p>
       <a class="card link" href="#/heavens/astro"><div class="title">Astronomy and astrology</div><div class="meta">One study for two thousand years, then two. The zodiac and its myths.</div></a>
-      <div class="con-grid">
-        ${CONSTELLATIONS.map(c => `<a class="con-tile" href="#/heavens/${c.id}">${starSVG(c)}
-          <div class="name">${esc(c.name)}</div><div class="meaning">${esc(c.meaning)}</div></a>`).join("")}
-      </div>
-      <p class="small" style="margin-top:12px">Star patterns are stylised, north up, not to scale.</p>`;
+      <h3>The twelve star signs</h3>
+      <div class="con-grid">${signs.map(conTile).join("")}</div>
+      <h3>More constellations</h3>
+      <div class="con-grid">${others.map(conTile).join("")}</div>
+      <p class="small" style="margin-top:12px">Charts show real star positions with north at the top, as in a star atlas. From Sydney, the constellations of the northern sky appear upside down.</p>`;
   }
 
   function viewConstellation(id) {
@@ -381,15 +403,46 @@
     document.body.classList.add("night");
     const c = CONSTELLATIONS.find(x => x.id === id);
     if (!c) return viewHeavens();
+    const draw = zodiacArt(c), si = STAR_SIGNS.indexOf(c.id);
+    const sib = n => CONSTELLATIONS.find(x => x.id === STAR_SIGNS[(si + n + 12) % 12]);
+    const lines = prefs.get("lines", true), names = prefs.get("names", true), wantDraw = prefs.get("drawing", false);
     $view.innerHTML = `
       <a class="back" href="#/heavens">‹ All constellations</a>
-      <h2>${esc(c.name)}</h2>
+      <h2>${c.sign ? `<span class="sym">${c.sign}&#xFE0E;</span> ` : ""}${esc(c.name)}</h2>
       <p class="lede">${esc(c.meaning)}</p>
-      ${starSVG(c, { cls: "star-map" })}
+      <div class="chart${lines ? "" : " no-lines"}${names ? "" : " no-names"} no-drawing">${starSVG(c, { cls: "star-map", big: true, drawing: draw })}</div>
+      <div class="chips sky-chips">
+        <button class="chip" data-t="lines" aria-pressed="${lines}">Lines</button>
+        <button class="chip" data-t="names" aria-pressed="${names}">Star names</button>
+        ${draw ? `<button class="chip" data-t="drawing" aria-pressed="false" disabled>Drawing</button>` : ""}
+      </div>
+      ${draw ? `<p class="small sky-soon">The drawing for ${esc(c.name)} is on its way.</p>` : ""}
+      <p class="small sky-size">About ${SKY[c.id].deg}° across the sky. Your fist held at arm's length covers about 10°.</p>
       ${art("art/constellations/" + c.id + ".webp", "hero")}
       <h3>The myth</h3><p>${esc(c.myth)}</p>
       <h3>From Sydney</h3><p>${esc(c.season)}</p>
-      <h3>Also</h3><p>${esc(c.also)}</p>`;
+      <h3>Also</h3><p>${esc(c.also)}</p>
+      ${si >= 0 ? `<div class="sign-nav"><a href="#/heavens/${sib(-1).id}">‹ ${esc(sib(-1).name)}</a><a href="#/heavens/${sib(1).id}">${esc(sib(1).name)} ›</a></div>` : ""}`;
+    const chart = $view.querySelector(".chart");
+    const set = (t, on) => {
+      chart.classList.toggle("no-" + t, !on);
+      const b = $view.querySelector(`.sky-chips [data-t="${t}"]`); if (b) { b.setAttribute("aria-pressed", on); b.classList.toggle("on", on); }
+    };
+    set("lines", lines); set("names", names);
+    $view.querySelectorAll(".sky-chips .chip").forEach(b => b.addEventListener("click", () => {
+      const on = b.getAttribute("aria-pressed") !== "true"; set(b.dataset.t, on); prefs.set(b.dataset.t, on);
+    }));
+    if (draw) {
+      // the drawing button wakes up only once the picture is really there
+      const probe = new Image();
+      probe.onload = () => {
+        if (!chart.isConnected) return;
+        const b = $view.querySelector('.sky-chips [data-t="drawing"]'); b.disabled = false;
+        const soon = $view.querySelector(".sky-soon"); if (soon) soon.remove();
+        set("drawing", wantDraw);
+      };
+      probe.src = draw;
+    }
   }
 
   function viewAstro() {
@@ -406,7 +459,7 @@
       <p>The zodiac signs were fixed to the stars about two thousand years ago. Since then Earth's slow wobble, precession, has slid them nearly a whole sign along. The Sun also crosses a thirteenth constellation, Ophiuchus, the Serpent-Bearer, from about 29 November to 17 December.</p>
       <p class="card">Today the Sun stands in front of <b>${esc(lookupRange(SUN_CONSTELLATION, d))}</b>; the astrological sign is <b>${esc(lookupRange(TROPICAL_SIGN, d))}</b>.</p>
       <h3>The twelve signs and their myths</h3>
-      <div class="zodiac">${ZODIAC.map(z => `<div class="zrow"><div class="sym">${z.sym}&#xFE0E;</div><div><b>${esc(z.sign)}</b> ${esc(z.myth)}</div></div>`).join("")}</div>`;
+      <div class="zodiac">${ZODIAC.map((z, i) => `<a class="zrow" href="#/heavens/${STAR_SIGNS[i]}"><div class="sym">${z.sym}&#xFE0E;</div><div><b>${esc(z.sign)}</b> ${esc(z.myth)}</div></a>`).join("")}</div>`;
   }
 
   /* ---------- router ---------- */
