@@ -97,14 +97,14 @@ const REGIONS = [
     ]},
   { id: "japanese", name: "Japanese", mark: "神", blurb: "From the Kojiki: the making of the islands and the sun goddess in her cave.",
     stories: [
-      { id: "izanagi", title: "Izanagi and Izanami", summary: "Two gods stir the sea with a jewelled spear and make Japan; later he follows her into the land of the dead." },
+      { id: "izanagi", title: "Izanagi and Izanami", summary: "Two gods stir the sea with a jewelled spear and make Japan; later he follows her into the land of the dead.", md: "stories/japanese/izanagi.md" },
       { id: "amaterasu", title: "Amaterasu in the Cave", summary: "The sun goddess hides in a cave and the world goes dark, until a dance and a mirror draw her out." },
       { id: "orochi", title: "Susanoo and the Eight-Headed Serpent", summary: "The storm god gets a monster drunk on eight vats of sake and finds a sword in its tail." },
       { id: "urashima", title: "Urashima Tarō", summary: "A fisherman visits the palace under the sea for three days and comes home three hundred years later." }
     ]},
   { id: "celtic", name: "Celtic", mark: "☘", blurb: "Irish and Welsh tales of heroes, shape-changers and the Otherworld.",
     stories: [
-      { id: "lir", title: "The Children of Lir", summary: "A jealous stepmother turns four children into swans for nine hundred years." },
+      { id: "lir", title: "The Children of Lir", summary: "A jealous stepmother turns four children into swans for nine hundred years.", md: "stories/celtic/lir.md" },
       { id: "fionn", title: "Fionn and the Salmon of Knowledge", summary: "A boy burns his thumb on a magic salmon, sucks it, and knows all things." },
       { id: "cuchulainn", title: "Cú Chulainn and the Táin", summary: "A teenage hero holds off an entire army at a river ford while Ulster lies under a curse." },
       { id: "oisin", title: "Oisín in Tír na nÓg", summary: "A hero rides to the land of youth; when he returns and touches the ground, three hundred years fall on him at once." },
@@ -112,7 +112,7 @@ const REGIONS = [
     ]},
   { id: "slavic", name: "Slavic", mark: "Ж", blurb: "Forest witches, deathless sorcerers and the thunder god.",
     stories: [
-      { id: "babayaga", title: "Vasilisa and Baba Yaga", summary: "Sent to the witch's hut on chicken legs for fire, a girl survives with help from a doll her mother left her." },
+      { id: "babayaga", title: "Vasilisa and Baba Yaga", summary: "Sent to the witch's hut on chicken legs for fire, a girl survives with help from a doll her mother left her.", md: "stories/slavic/babayaga.md" },
       { id: "koschei", title: "Koschei the Deathless", summary: "His death is in a needle, in an egg, in a duck, in a hare, in a chest, under an oak." },
       { id: "firebird", title: "The Firebird", summary: "A prince chases a glowing feather and is helped by a grey wolf." },
       { id: "perun", title: "Perun and Veles", summary: "The thunder god in the treetop strikes the serpent god in the roots, and the rain comes." }
