@@ -315,6 +315,21 @@ REGIONS.push(
       { id: "tiger-persimmon", md: "stories/korean/tiger-persimmon.md", title: "The Tiger and the Persimmon", summary: "A tiger is frightened by a crying baby who stops when offered a persimmon, then by a thief and a cow, and flees in confusion." },
       { id: "green-frog", md: "stories/korean/green-frog.md", title: "The Green Frog", summary: "A frog always does the opposite of what his mother asks; after her death he weeps on the hillside, explaining why frogs croak there." }
     ]},
+  { id: "southeast-asia", name: "Southeast Asia", mark: "❀", blurb: "Islands raised by a quarrelling sky and sea, a hundred children hatched from eggs, a sword returned to a turtle, and a giant still holding the mountains apart.",
+    stories: [
+      { id: "malakas-maganda", md: "stories/southeast-asia/malakas-maganda.md", title: "Malakas and Maganda", summary: "In this Tagalog creation story, a tired bird pecks open a bamboo stalk and out step the first man and woman, the Strong and the Beautiful." },
+      { id: "mariang-makiling", md: "stories/southeast-asia/mariang-makiling.md", title: "Maria Makiling", summary: "The spirit of a mountain in Laguna gives ginger that turns to gold, lends plates for weddings, and withdraws when people grow greedy." },
+      { id: "bernardo-carpio", md: "stories/southeast-asia/bernardo-carpio.md", title: "Bernardo Carpio", summary: "A Filipino strongman trapped between two boulders in the Montalban gorge holds them apart, and every earthquake is him pushing to get free." },
+      { id: "timun-mas", md: "stories/southeast-asia/timun-mas.md", title: "Timun Mas", summary: "A Javanese girl born from a golden cucumber flees the green giant who wants her back, throwing seeds, needles, salt and shrimp paste behind her." },
+      { id: "malin-kundang", md: "stories/southeast-asia/malin-kundang.md", title: "Malin Kundang", summary: "A poor boy from West Sumatra comes home rich and denies his old mother on the beach, and her curse turns him to stone." },
+      { id: "puteri-gunung-ledang", md: "stories/southeast-asia/puteri-gunung-ledang.md", title: "Puteri Gunung Ledang", summary: "The Sultan of Melaka courts the princess of the mountain, and she answers with seven impossible gifts, the last a cup of his own son's blood." },
+      { id: "lac-long-quan-au-co", md: "stories/southeast-asia/lac-long-quan-au-co.md", title: "Lạc Long Quân and Âu Cơ", summary: "A dragon lord and a mountain fairy have a hundred sons from a hundred eggs, then part, half to the sea and half to the mountains: the ancestors of the Vietnamese." },
+      { id: "returned-sword", md: "stories/southeast-asia/returned-sword.md", title: "The Returned Sword", summary: "Lê Lợi wins Vietnam's freedom with a magic sword, then gives it back to a golden turtle in the lake now called Hoàn Kiếm." },
+      { id: "son-tinh-thuy-tinh", md: "stories/southeast-asia/son-tinh-thuy-tinh.md", title: "Sơn Tinh and Thủy Tinh", summary: "The mountain god and the water god race to win a Hùng king's daughter; the loser still sends the floods every year." },
+      { id: "preah-thong-neang-neak", md: "stories/southeast-asia/preah-thong-neang-neak.md", title: "Preah Thong and Neang Neak", summary: "A prince from across the sea marries the daughter of the Naga king, whose father draws back the water to give them a kingdom: the founding of Cambodia." },
+      { id: "manohra", md: "stories/southeast-asia/manohra.md", title: "Manohra", summary: "A Thai prince marries a captured bird-maiden; when she flies home to escape danger, he follows her alone to the mountain of the kinnari." },
+      { id: "mahagiri-nats", md: "stories/southeast-asia/mahagiri-nats.md", title: "The Mahagiri Nats of Mount Popa", summary: "A Burmese blacksmith too strong for his king's comfort is burned beneath a tree, his sister follows him into the fire, and both become spirits of Mount Popa." }
+    ]},
   { id: "arabian", name: "Arabian Nights", mark: "ع", blurb: "Scheherazade's thousand and one nights: Sinbad's voyages, Ali Baba's cave, the City of Brass, and the most generous chief of the desert.",
     stories: [
       { id: "nights-frame", md: "stories/arabian/nights-frame.md", title: "Scheherazade's Frame Tale", summary: "Scheherazade tells stories each night to delay her execution and ultimately wins the king’s trust." },
@@ -332,7 +347,7 @@ const CONTINENTS = [
   { id: "atlantic", name: "Across the Atlantic", blurb: "West and Central African faiths carried to the Caribbean and the Americas, and kept alive there.", regions: ["haitian", "haitian-tales", "santeria", "candomble", "louisiana", "caribbean", "gullah"], coming: ["Puerto Rican and Cuban folk tales"] },
   { id: "middle-east", name: "The Middle East", blurb: "Clay tablets, kings of Persia and the oldest written stories.", regions: ["mesopotamian", "persian", "arabian"], coming: ["Canaanite"] },
   { id: "europe", name: "Europe and the North", blurb: "Olympus, the Eddas, the Otherworld and the birch forests.", regions: ["greek", "roman", "norse", "celtic", "slavic"], coming: ["Finnish Kalevala", "Welsh Mabinogion", "Scottish kelpies and selkies"] },
-  { id: "asia", name: "Asia", blurb: "Epics, dragons, moon goddesses and the gods of Japan.", regions: ["indian", "chinese", "japanese", "korean"], coming: ["Indonesian", "Burmese"] },
+  { id: "asia", name: "Asia", blurb: "Epics, dragons, moon goddesses and the gods of Japan.", regions: ["indian", "chinese", "japanese", "korean", "southeast-asia"], coming: [] },
   { id: "americas", name: "The Americas", blurb: "Feathered serpents, hero twins and the raven who stole the sun.", regions: ["aztec", "maya"], coming: ["Inca", "Amazonian", "Northwest Coast"] },
   { id: "oceania", name: "Oceania", blurb: "Island voyagers, Māui's fishhook and the sky over the desert.", regions: ["maori", "polynesian"], coming: ["the sky stories of Aboriginal Australia, from sources communities share"] },
   { id: "everywhere", name: "Told everywhere", blurb: "Fables and frame tales that travelled across many lands.", regions: ["folk"], coming: [] }

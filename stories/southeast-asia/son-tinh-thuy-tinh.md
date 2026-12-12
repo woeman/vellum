@@ -1,0 +1,19 @@
+# Sơn Tinh and Thủy Tinh
+
+*Vietnamese. Traditional Vietnamese legend of Sơn Tinh and Thủy Tinh, recorded in Lĩnh Nam chích quái and related chronicles.*
+
+In the days of the eighteenth Hùng king, who ruled the land of Văn Lang, there lived a princess named Mỵ Nương. She was fair of face and gentle of heart, and many men asked for her hand. The king wished her to marry a man of true power, one who could protect the realm when the rivers rose or the borders were troubled. Two suitors came who stood above the rest.
+
+The first was Sơn Tinh, the spirit of the mountains. He dwelt on the high peak of Tản Viên, and where he walked the earth rose into ridges and the forests thickened. He could raise a hill with a gesture and make stone yield to his will. The second was Thủy Tinh, the spirit of the waters. He commanded rivers and the open sea; with a wave of his hand he could call rain from a clear sky or lift a flood across the plain. Both were ancient powers, older than the kingdom itself.
+
+Both asked for Mỵ Nương. The king could not choose between them by strength alone. He set a test. The man who first brought the wedding gifts would have the princess. The gifts were many: one hundred trays of glutinous rice, one hundred packets of square cakes, a pair of nine-tusked elephants, a pair of nine-spurred roosters, and a pair of nine-maned horses. These were things of the land and the forest, not easily gathered from the water. The suitors departed to gather what was asked.
+
+Sơn Tinh moved swiftly. Before the sun had fully risen he stood at the king’s gate with the gifts complete. The elephants stood quiet, the rice was fresh, the cakes still warm. The king gave him Mỵ Nương. Sơn Tinh took her up the mountain to his high dwelling, and the people of the valleys saw the peaks grow taller that day.
+
+Thủy Tinh arrived when the morning was already bright. He found the princess gone. Anger rose in him like a river in spate. He gathered the creatures of the deep and called the waters up from every channel. Floods poured across the lowlands, seeking the mountain where Sơn Tinh and Mỵ Nương now lived. Villages stood in water; rice fields vanished under the grey surface. The people climbed to higher ground and watched the water climb after them.
+
+Sơn Tinh answered. He raised the land. Hills that had been modest became steep; new ridges stood where the water tried to climb. The higher the flood rose, the higher the mountain grew. He built dikes of stone and earth so that the villages could hold. Thủy Tinh cut new channels and sent his force around the flanks, yet each time the earth lifted and held. At last the waters fell back. Thủy Tinh withdrew, but he did not forget.
+
+Every year, when the rains come heavy in the seventh month, Thủy Tinh remembers the day he arrived too late. He lifts the rivers again and sends them against the mountains. Sơn Tinh answers as he answered the first time: the land rises, the dikes hold, the peaks remain above the flood. The people of the delta still build their houses higher than the water of the year before, and they tell the old story so that children will know why the mountains stand firm when the rivers rise.
+
+In the years after the first battle the people learned to live with the rhythm of the water. They raised their floors on posts, stored their rice on high platforms, and watched the sky in the rainy season. Sơn Tinh remained on Tản Viên, and from time to time a traveller claimed to see a figure standing on the highest ridge when the floods were worst, holding the land steady. Thủy Tinh never ceased his yearly attempt. The contest between mountain and water became part of the shape of the year itself, and the legend of Mỵ Nương’s marriage was told whenever the rivers left their banks and the people waited for the water to fall.
