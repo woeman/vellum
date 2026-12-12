@@ -139,19 +139,20 @@ body.night .card .meta { color: #a99c7c; }
 .tag.soon { color: var(--ink-faint); }
 
 /* ---------- daily story ---------- */
-.seal-wrap { text-align: center; margin: 22px 0 8px; }
+.seal-wrap { text-align: center; margin: 12px 0 6px; }
 .seal {
-  width: 168px; height: 168px; border-radius: 50%;
+  width: 116px; height: 116px; border-radius: 50%;
   border: none; cursor: pointer;
   background: radial-gradient(circle at 38% 32%, #a8322a, #7a1f1a 55%, #4e110e);
   color: #f6e3c0;
-  box-shadow: 0 6px 18px rgba(78,17,14,.45), inset 0 -6px 12px rgba(0,0,0,.35), inset 0 4px 8px rgba(255,200,170,.25);
-  font-family: var(--display); font-size: 21px; line-height: 1.15;
-  padding: 20px;
+  box-shadow: 0 4px 13px rgba(78,17,14,.45), inset 0 -4px 9px rgba(0,0,0,.35), inset 0 3px 6px rgba(255,200,170,.25);
+  font-family: var(--display); font-size: 16px; line-height: 1.12;
+  padding: 12px;
   transition: transform .15s ease;
 }
 .seal:active { transform: scale(.97); }
-.seal small { display: block; font-family: var(--serif); font-style: italic; font-size: 14px; opacity: .85; margin-top: 6px; }
+.seal small { display: block; font-family: var(--serif); font-style: italic; font-size: 12.5px; opacity: .85; margin-top: 4px; }
+.seal:focus-visible { outline: 2px solid var(--oxblood); outline-offset: 4px; }
 
 .story-card {
   background: rgba(255, 248, 228, .7);
@@ -176,8 +177,59 @@ body.night .card .meta { color: #a99c7c; }
 body.night .btn { color: var(--star); border-color: #8f8466; }
 body.night .btn.primary { background: #e8c37a; color: var(--night); border-color: #e8c37a; }
 
+/* ---------- the cover: three wings and the sky note ---------- */
+.cover-label {
+  font-size: 15px; letter-spacing: .12em; color: var(--ink-faint);
+  margin: 14px 0 0; padding-bottom: 6px; border-bottom: 1px solid rgba(90,70,48,.3);
+}
 .wings { display: grid; grid-template-columns: 1fr; gap: 0; }
-.sky-note { font-size: 16px; }
+.wing {
+  display: grid; grid-template-columns: 100px 1fr auto; align-items: center; gap: 14px;
+  min-height: 64px; padding: 10px 2px; color: inherit; text-decoration: none;
+  border-bottom: 1px solid rgba(90,70,48,.3);
+}
+.wing-pic {
+  position: relative; display: grid; place-items: center;
+  width: 100px; height: 64px; overflow: hidden;
+  background: rgba(212,189,140,.45); border: 1px solid rgba(90,70,48,.35);
+  box-shadow: 0 1px 4px rgba(60,40,10,.12);
+}
+.wing-sigil { font-size: 24px; color: var(--oxblood); }
+.wing-pic img.art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.wing-text { display: block; min-width: 0; }
+.wing-title { display: block; font-family: var(--display); font-size: 20px; line-height: 1.15; }
+.wing-line { display: block; font-style: italic; font-size: 15.5px; color: var(--ink-soft); margin-top: 2px; }
+.wing-chev { font-size: 28px; line-height: 1; color: var(--oxblood); padding: 0 6px 0 2px; }
+.wing:hover .wing-title { color: var(--oxblood); }
+.wing:focus-visible, .sky-note:focus-visible { outline: 2px solid var(--oxblood); outline-offset: 2px; }
+
+.sky-note {
+  display: block; min-height: 44px; padding: 12px 2px 14px; margin-top: 2px;
+  color: inherit; text-decoration: none; font-size: 16.5px; line-height: 1.4;
+  border-bottom: 1px solid rgba(90,70,48,.3);
+}
+.sky-kicker { display: block; font-family: var(--display); font-size: 14px; letter-spacing: .1em; color: var(--ink-faint); }
+.sky-q { color: var(--ink); }
+.sky-go { white-space: nowrap; color: var(--oxblood); font-style: italic; margin-left: 4px; }
+.sky-note:hover .sky-go { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (min-width: 900px) {
+  body.is-cover main { max-width: 1060px; padding-left: 28px; padding-right: 28px; }
+  body.is-cover #story { max-width: 640px; margin: 0 auto; }
+  .cover-label { text-align: center; border-bottom: 0; margin-top: 18px; }
+  .wings { grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 6px; }
+  .wing { display: block; border-bottom: 0; padding: 4px; min-height: 0; text-align: center; }
+  .wing-pic {
+    width: 100%; height: auto; aspect-ratio: 2 / 1;
+    border-color: rgba(90,70,48,.45);
+    outline: 1px solid rgba(90,70,48,.25); outline-offset: 3px;
+    box-shadow: 0 3px 12px rgba(60,40,10,.18);
+  }
+  .wing-sigil { font-size: 40px; }
+  .wing-title { font-size: 23px; margin-top: 14px; }
+  .wing-chev { display: none; }
+  .sky-note { max-width: 640px; margin: 22px auto 0; text-align: center; border-top: 1px solid rgba(90,70,48,.3); }
+}
 
 /* ---------- structure maps ---------- */
 .shelf { margin: 14px 0 20px; }
@@ -320,6 +372,7 @@ nav.tabs a {
 }
 nav.tabs a .i { font-size: 22px; line-height: 1.1; }
 nav.tabs a.on { color: var(--oxblood); }
+nav.tabs a:focus-visible { outline: 2px solid var(--oxblood); outline-offset: -4px; }
 body.night nav.tabs { background: #0d121d; border-top-color: rgba(232,195,122,.25); }
 body.night nav.tabs a { color: #8f8466; }
 body.night nav.tabs a.on { color: #e8c37a; }

@@ -50,21 +50,34 @@
     const d = new Date();
     const sunIn = lookupRange(SUN_CONSTELLATION, d);
     const sign = lookupRange(TROPICAL_SIGN, d);
+    document.body.classList.add("is-cover");
+    const wing = (href, img, sigil, title, line) => `
+        <a class="wing" href="${href}">
+          <span class="wing-pic" aria-hidden="true"><span class="wing-sigil">${sigil}</span>${art(img, "wing-img")}</span>
+          <span class="wing-text"><span class="wing-title">${title}</span><span class="wing-line">${line}</span></span>
+          <span class="wing-chev" aria-hidden="true">›</span>
+        </a>`;
+    // the Sun's real constellation against the astrologers' sign, both worked out from today's date
+    const drifted = sunIn.slice(0, 4) !== sign.slice(0, 4);
+    const skyQ = drifted
+      ? `The Sun is in <b>${esc(sunIn)}</b>. Why does the zodiac say <b>${esc(sign)}</b>?`
+      : `The Sun is in <b>${esc(sunIn)}</b>, and for now the zodiac agrees. Why do the two usually differ?`;
     let html = `
       <div class="seal-wrap">
         <button class="seal" id="seal">One story<small>for tonight</small></button>
       </div>
       <div id="story"></div>
-      <div class="card sky-note"><span class="small">The sky today</span><br>
-        The Sun is in front of <b>${esc(sunIn)}</b>. Western astrology's calendar says <b>${esc(sign)}</b>.
-        ${sunIn.slice(0, 4) !== sign.slice(0, 4) ? `The two have drifted apart over two thousand years. <a href="#/heavens/astro">Why?</a>` : ""}
-      </div>
-      <h2>The three wings</h2>
-      <div class="wings">
-        <a class="card link" href="#/texts">${art("art/wings/texts.webp","wing")}<div class="sigil">¶</div><div class="title">Sacred Texts</div><div class="meta">How the Bible, Torah, Quran, Vedas and others are put together</div><div class="clear"></div></a>
-        <a class="card link" href="#/myths">${art("art/wings/myths.webp","wing")}<div class="sigil">⚔︎</div><div class="title">Myths &amp; Folklore</div><div class="meta">A world atlas of myth, from the Yoruba orishas and Anansi to Norse, Greek and Japanese</div><div class="clear"></div></a>
-        <a class="card link" href="#/heavens">${art("art/wings/heavens.webp","wing")}<div class="sigil">✶</div><div class="title">The Heavens</div><div class="meta">The constellations, their myths, and how astronomy parted from astrology</div><div class="clear"></div></a>
-      </div>`;
+      <h2 class="cover-label">The three wings</h2>
+      <nav class="wings" aria-label="The three wings">
+        ${wing("#/texts", "art/wings/texts.webp", "¶", "Sacred Texts", "How scriptures are built")}
+        ${wing("#/myths", "art/wings/myths.webp", "⚔︎", "Myths &amp; Folklore", "A world atlas of stories")}
+        ${wing("#/heavens", "art/wings/heavens.webp", "✶", "The Heavens", "Stars and their stories")}
+      </nav>
+      <a class="sky-note" href="#/heavens/astro">
+        <span class="sky-kicker">The sky today</span>
+        <span class="sky-q">${skyQ}</span>
+        <span class="sky-go">Find out →</span>
+      </a>`;
     $view.innerHTML = html;
     const show = (off) => {
       const s = POOL[dailyIndex(off)];
@@ -403,6 +416,7 @@
     const tab = { "": "today", texts: "texts", myths: "myths", read: "myths", prose: "myths", echoes: "myths", tale: "myths", heavens: "heavens" }[a] || "today";
     document.querySelectorAll("nav.tabs a").forEach(el => el.classList.toggle("on", el.dataset.tab === tab));
     if (window.Globe) Globe.mount(null);
+    document.body.classList.remove("is-cover");
     if (a === "texts") b ? viewText(b) : viewTexts();
     else if (a === "myths") b ? viewRegion(b) : viewMyths();
     else if (a === "read") viewReader(b);
