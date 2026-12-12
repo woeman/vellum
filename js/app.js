@@ -14,7 +14,7 @@
       kind: r.name, title: s.title, text: s.summary,
       link: s.ready ? "#/read/" + s.id : s.md ? "#/tale/" + s.id : "#/myths/" + r.id, linkLabel: s.ready ? "Read the comic" : s.md ? "Read the story" : "More from " + r.name
     })));
-    CONSTELLATIONS.forEach(c => pool.push({
+    CONSTELLATIONS.filter(c => c.group !== "modern").forEach(c => pool.push({
       kind: "In the sky", title: c.name + ", " + c.meaning, text: c.myth,
       link: "#/heavens/" + c.id, linkLabel: "See the stars"
     }));
@@ -354,14 +354,20 @@
   /* ---------- the heavens: real star charts on a night sky ---------- */
   const STAR_COL = ["#ffc58f", "#ffe6bd", "#fff6e4", "#dde7ff"];
   const starR = m => Math.max(.3, 2.55 - .4 * m);
-  const zodiacArt = c => c.sign ? "art/vellum/zodiac/" + c.id + ".png" : null;
+  const drawingFor = c => (c.sign ? "art/vellum/zodiac/" : "art/vellum/constellations/") + c.id + ".png";
+  const byName = (a, b) => a.name.localeCompare(b.name);
+  const SKY_GROUPS = [
+    { id: "signs", title: "The twelve star signs", note: "The constellations the Sun passes through, in their order through the year.", list: () => STAR_SIGNS.map(id => CONSTELLATIONS.find(c => c.id === id)) },
+    { id: "ancient", title: "Ptolemy's constellations", note: "The rest of the 48 that Ptolemy listed in Alexandria in the 2nd century, most of them Greek myths. His great ship Argo is now three.", list: () => CONSTELLATIONS.filter(c => c.group === "ancient").sort(byName) },
+    { id: "modern", title: "Modern constellations", note: "Added from the 1500s on, many for the southern sky that Greek astronomers never saw.", list: () => CONSTELLATIONS.filter(c => c.group === "modern").sort(byName) }
+  ];
   const prefs = { get(k, d) { try { const v = localStorage.getItem("vellum-sky-" + k); return v === null ? d : v === "1"; } catch (e) { return d; } },
                   set(k, v) { try { localStorage.setItem("vellum-sky-" + k, v ? "1" : "0"); } catch (e) {} } };
 
   function starSVG(c, opts = {}) {
     const k = SKY[c.id], gid = "sky-" + c.id + (opts.big ? "-big" : "");
     const f1 = n => n.toFixed(1), f2 = n => n.toFixed(2);
-    const field = k.f.filter(s => opts.big || s[2] <= 5).map(([x, y, m]) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="${f2(starR(m) * .85)}" opacity="${f2(Math.max(.28, Math.min(.8, 1.05 - m * .13)))}"/>`).join("");
+    const field = k.f.map(([x, y, m]) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="${f2(starR(m) * .85)}" opacity="${f2(Math.max(.28, Math.min(.8, 1.05 - m * .13)))}"/>`).join("");
     const lines = k.l.map(([a, b]) => `<line x1="${k.s[a][0]}" y1="${k.s[a][1]}" x2="${k.s[b][0]}" y2="${k.s[b][1]}"/>`).join("");
     const stars = k.s.map(([x, y, m, col]) => (m < 1.6 ? `<circle class="glow" cx="${x}" cy="${y}" r="${f2(starR(m) * 2.6)}" fill="${STAR_COL[col]}"/>` : "") +
       `<circle cx="${x}" cy="${y}" r="${f2(starR(m))}" fill="${STAR_COL[col]}"/>`).join("");
@@ -385,17 +391,18 @@
 
   function viewHeavens() {
     document.body.classList.add("night");
-    const signs = STAR_SIGNS.map(id => CONSTELLATIONS.find(c => c.id === id));
-    const others = CONSTELLATIONS.filter(c => !c.sign);
     $view.innerHTML = `
       <h2>The Heavens</h2>
       <p class="lede">Constellations and the stories hung on them, charted from real star positions, with notes on what you can see from Sydney.</p>
       <a class="card link" href="#/heavens/astro"><div class="title">Astronomy and astrology</div><div class="meta">One study for two thousand years, then two. The zodiac and its myths.</div></a>
-      <h3>The twelve star signs</h3>
-      <div class="con-grid">${signs.map(conTile).join("")}</div>
-      <h3>More constellations</h3>
-      <div class="con-grid">${others.map(conTile).join("")}</div>
-      <p class="small" style="margin-top:12px">Charts show real star positions with north at the top, as in a star atlas. From Sydney, the constellations of the northern sky appear upside down.</p>`;
+      <p class="small">All 88 constellations astronomers use today to map the whole sky. Charts show real star positions with north at the top, as in a star atlas; from Sydney, the northern constellations appear upside down.</p>
+      <div class="chips sky-jump">${SKY_GROUPS.map(g => `<a class="chip" href="#/heavens" data-jump="${g.id}">${esc(g.title.replace("The twelve ", ""))}</a>`).join("")}</div>
+      ${SKY_GROUPS.map(g => { const list = g.list(); return `<section class="sky-group" id="sky-${g.id}">
+        <h3>${esc(g.title)} <span class="count">${list.length}</span></h3><p class="small">${esc(g.note)}</p>
+        <div class="con-grid">${list.map(conTile).join("")}</div></section>`; }).join("")}`;
+    $view.querySelectorAll("[data-jump]").forEach(a => a.addEventListener("click", e => {
+      e.preventDefault(); const s = document.getElementById("sky-" + a.dataset.jump); if (s) s.scrollIntoView({ behavior: "smooth" });
+    }));
   }
 
   function viewConstellation(id) {
@@ -403,8 +410,9 @@
     document.body.classList.add("night");
     const c = CONSTELLATIONS.find(x => x.id === id);
     if (!c) return viewHeavens();
-    const draw = zodiacArt(c), si = STAR_SIGNS.indexOf(c.id);
-    const sib = n => CONSTELLATIONS.find(x => x.id === STAR_SIGNS[(si + n + 12) % 12]);
+    const draw = drawingFor(c);
+    const group = SKY_GROUPS.find(g => g.id === (c.sign ? "signs" : c.group)).list(), gi = group.indexOf(c);
+    const sib = n => group[(gi + n + group.length) % group.length];
     const lines = prefs.get("lines", true), names = prefs.get("names", true), wantDraw = prefs.get("drawing", false);
     $view.innerHTML = `
       <a class="back" href="#/heavens">‹ All constellations</a>
@@ -414,15 +422,15 @@
       <div class="chips sky-chips">
         <button class="chip" data-t="lines" aria-pressed="${lines}">Lines</button>
         <button class="chip" data-t="names" aria-pressed="${names}">Star names</button>
-        ${draw ? `<button class="chip" data-t="drawing" aria-pressed="false" disabled>Drawing</button>` : ""}
+        <button class="chip" data-t="drawing" aria-pressed="false" disabled>Drawing</button>
       </div>
-      ${draw ? `<p class="small sky-soon">The drawing for ${esc(c.name)} is on its way.</p>` : ""}
+      <p class="small sky-soon">No drawing for ${esc(c.name)} yet.</p>
       <p class="small sky-size">About ${SKY[c.id].deg}° across the sky. Your fist held at arm's length covers about 10°.</p>
       ${art("art/constellations/" + c.id + ".webp", "hero")}
       <h3>The myth</h3><p>${esc(c.myth)}</p>
       <h3>From Sydney</h3><p>${esc(c.season)}</p>
-      <h3>Also</h3><p>${esc(c.also)}</p>
-      ${si >= 0 ? `<div class="sign-nav"><a href="#/heavens/${sib(-1).id}">‹ ${esc(sib(-1).name)}</a><a href="#/heavens/${sib(1).id}">${esc(sib(1).name)} ›</a></div>` : ""}`;
+      ${c.also ? `<h3>Also</h3><p>${esc(c.also)}</p>` : ""}
+      <div class="sign-nav"><a href="#/heavens/${sib(-1).id}">‹ ${esc(sib(-1).name)}</a><a href="#/heavens/${sib(1).id}">${esc(sib(1).name)} ›</a></div>`;
     const chart = $view.querySelector(".chart");
     const set = (t, on) => {
       chart.classList.toggle("no-" + t, !on);
@@ -432,7 +440,12 @@
     $view.querySelectorAll(".sky-chips .chip").forEach(b => b.addEventListener("click", () => {
       const on = b.getAttribute("aria-pressed") !== "true"; set(b.dataset.t, on); prefs.set(b.dataset.t, on);
     }));
-    if (draw) {
+    // fainter background stars come in a small file of their own, so the list page stays light
+    fetch("sky/" + c.id + ".json").then(r => r.ok ? r.json() : []).then(deep => {
+      const g = chart.querySelector(".field"); if (!g || !chart.isConnected) return;
+      g.insertAdjacentHTML("beforeend", deep.map(([x, y, m]) => `<circle cx="${x}" cy="${y}" r="${(starR(m) * .85).toFixed(2)}" opacity="${Math.max(.28, Math.min(.8, 1.05 - m * .13)).toFixed(2)}"/>`).join(""));
+    }).catch(() => {});
+    {
       // the drawing button wakes up only once the picture is really there
       const probe = new Image();
       probe.onload = () => {

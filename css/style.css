@@ -419,3 +419,12 @@ a.tag { text-decoration: none; }
 .globe-where b { color: var(--oxblood); font-weight: normal; }
 .globe.globe-off { display: none; }
 .chip.on { background: rgba(140,42,26,.1); border-color: var(--oxblood); color: var(--oxblood); }
+
+/* the 88 constellations, grouped */
+.sky-jump { margin-top: 10px; }
+.sky-jump .chip { text-decoration: none; }
+.sky-group { scroll-margin-top: 12px; }
+.sky-group h3 { margin-top: 24px; }
+.sky-group h3 .count { font-family: var(--serif); font-size: 14px; color: #a99c7c; font-style: italic; margin-left: 4px; }
+.sky-group > .small { margin: 0 0 10px; }
+.con-tile { content-visibility: auto; contain-intrinsic-size: auto 220px; }
