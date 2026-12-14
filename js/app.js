@@ -429,7 +429,7 @@
       btn.textContent = on ? "Hide drawings" : "Show all drawings";
       if (on) addDrawings();
     };
-    setAll(prefs.get("drawing", false));
+    setAll(prefs.get("drawing", true));
     btn.addEventListener("click", () => { const on = btn.getAttribute("aria-pressed") !== "true"; setAll(on); prefs.set("drawing", on); });
   }
 
@@ -441,7 +441,7 @@
     const draw = drawingFor(c);
     const group = SKY_GROUPS.find(g => g.id === (c.sign ? "signs" : c.group)).list(), gi = group.indexOf(c);
     const sib = n => group[(gi + n + group.length) % group.length];
-    const lines = prefs.get("lines", true), names = prefs.get("names", true), wantDraw = prefs.get("drawing", false);
+    const lines = prefs.get("lines", true), names = prefs.get("names", true), wantDraw = prefs.get("drawing", true);
     $view.innerHTML = `
       <a class="back" href="#/heavens">‹ All constellations</a>
       <h2>${c.sign ? `<span class="sym">${c.sign}&#xFE0E;</span> ` : ""}${esc(c.name)}</h2>
