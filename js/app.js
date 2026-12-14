@@ -6,6 +6,14 @@
                   set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} } };
   const art = (src, cls = "") => `<img class="art ${cls}" src="${src}" alt="" loading="lazy" onerror="this.style.display='none'">`;
   const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
+  const readableStories = stories => stories.filter(s => s.ready || s.md).length;
+  const storyCount = () => REGIONS.reduce((n, r) => n + r.stories.length, 0);
+  const readableCount = () => REGIONS.reduce((n, r) => n + readableStories(r.stories), 0);
+  const scrollBehaviour = () => window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  document.querySelector(".skip-link")?.addEventListener("click", event => {
+    event.preventDefault();
+    $view.focus();
+  });
 
   /* ---------- daily story pool ---------- */
   function buildPool() {
@@ -24,7 +32,7 @@
     }));
     return pool;
   }
-  const POOL = buildPool();
+  let POOL = buildPool();
 
   function todayKey(d = new Date()) {
     return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
@@ -64,14 +72,14 @@
       : `The Sun is in <b>${esc(sunIn)}</b>, and for now the zodiac agrees. Why do the two usually differ?`;
     let html = `
       <div class="seal-wrap">
-        <button class="seal" id="seal">One story<small>for tonight</small></button>
+        <button class="seal" id="seal">Discover<small>something tonight</small></button>
       </div>
       <div id="story"></div>
       <h2 class="cover-label">The three wings</h2>
       <nav class="wings" aria-label="The three wings">
-        ${wing("#/texts", "art/wings/texts.webp", "¶", "Sacred Texts", "How scriptures are built")}
-        ${wing("#/myths", "art/wings/myths.webp", "⚔︎", "Myths &amp; Folklore", "A world atlas of stories")}
-        ${wing("#/heavens", "art/wings/heavens.webp", "✶", "The Heavens", "Stars and their stories")}
+        ${wing("#/texts", "art/wings/texts.webp", "¶", "Sacred Texts", TEXTS.length + " guides to texts and traditions")}
+        ${wing("#/myths", "art/wings/myths.webp", "⚔︎", "Myths &amp; Folklore", readableCount() + " retellings to read")}
+        ${wing("#/heavens", "art/wings/heavens.webp", "✶", "The Heavens", CONSTELLATIONS.length + " illustrated star charts")}
       </nav>
       <a class="sky-note" href="#/heavens/astro">
         <span class="sky-kicker">The sky today</span>
@@ -99,7 +107,7 @@
     document.getElementById("seal").onclick = () => {
       store.set("vellum-opened", String(todayKey()));
       show(Number(store.get("vellum-offset") || 0));
-      document.getElementById("story").scrollIntoView({ behavior: "smooth", block: "start" });
+      document.getElementById("story").scrollIntoView({ behavior: scrollBehaviour(), block: "start" });
     };
     if (opened) show(offset);
   }
@@ -111,11 +119,13 @@
     $view.innerHTML = `
       <h2>Sacred Texts</h2>
       <p class="lede">How the great scriptures are built: their parts, languages and ages. Described as each tradition and scholars describe them, without taking sides.</p>
+      <div class="availability-note"><strong>Guides and overviews</strong>These pages explain the texts and traditions. Full scriptures and chapter reading are not yet available in Vellum.</div>
       ${TEXTS.map(t => `
         <a class="card link" href="#/texts/${t.id}">
           <div class="sigil">${t.sigil}</div>
           <div class="title">${esc(t.name)}</div>
           <div class="meta">${esc(t.readers)}</div>
+          <span class="availability-label">${t.id === "vodou" ? "Tradition guide" : "Overview and structure"}</span>
           <div class="clear"></div>
         </a>`).join("")}
       <h3>When they took shape</h3>
@@ -202,6 +212,7 @@
       ${art("art/texts/" + t.id + ".webp", "hero")}
       <h2>${esc(t.name)}</h2>
       <p class="lede">${esc(t.oneLine)}</p>
+      <div class="availability-note"><strong>${t.id === "vodou" ? "Tradition guide" : "Overview only"}</strong>${t.id === "vodou" ? "Explore this living tradition below. It has no single canonical book; the groups and names are a guide, not a scripture index." : "Explore its background and structure below. Full-text reading is not yet available; the book and chapter labels describe the contents."}</div>
       <dl class="facts-dl">
         <dt>Read by</dt><dd>${esc(t.readers)}</dd>
         <dt>Language</dt><dd>${esc(t.language)}</dd>
@@ -218,25 +229,26 @@
     document.body.classList.remove("night");
     $view.innerHTML = `
       <h2>Myths &amp; Folklore</h2>
-      <p class="lede">A world atlas of myth, part of the world by part of the world. Ready stories open as an illustrated reader; the rest are waiting for their art.</p>
+      <p class="lede">A world atlas of myth, part of the world by part of the world. Read available retellings or explore summaries of stories still to come.</p>
+      <p class="availability-count"><strong>${readableCount()} readable retellings</strong> · ${storyCount() - readableCount()} summaries only · ${REGIONS.length} traditions</p>
       <div class="globe" id="globe"></div>
       <div class="chips">${CONTINENTS.map(c => `<button type="button" class="chip" data-c="${c.id}">${esc(c.name)}</button>`).join("")}<button type="button" class="chip" data-c="echoes">Echoes</button></div>
       ${Object.entries(COMICS).map(([id, c]) => `
         <a class="card link" href="${c.art === false ? "#/tale/" : "#/read/"}${id}"><div class="sigil">Α</div><div class="title">${esc(c.title)}<span class="tag">Read</span></div>
-        <div class="meta">${c.art === false ? "The story now, the comic soon" : c.panels.length + " panels"} · Greek</div><div class="clear"></div></a>`).join("")}
+        <div class="meta">${c.art === false ? "Prose retelling · comic artwork not yet available" : c.panels.length + " panels"} · ${esc((REGIONS.find(r => r.id === c.region) || {}).name || "")}</div><div class="clear"></div></a>`).join("")}
       ${CONTINENTS.map(c => `<section class="continent" id="c-${c.id}">
         ${art("art/continents/" + c.id + ".webp", "wing")}
         <h3>${esc(c.name)}</h3><p class="small">${esc(c.blurb)}</p>
         ${c.regions.length ? `<div class="region-grid">${c.regions.map(id => REGIONS.find(r => r.id === id)).map(r => `<a class="region-tile" href="#/myths/${r.id}">${art("art/regions/" + r.id + ".webp", "tile")}
           <div class="mark">${r.mark}</div><div class="name">${esc(r.name)}</div>
-          <div class="count">${r.stories.length} stories</div></a>`).join("")}</div>` : ""}
+          <div class="count">${readableStories(r.stories)} readable · ${r.stories.length} listed</div></a>`).join("")}</div>` : ""}
         ${c.coming.length ? `<p class="coming">Coming: ${c.coming.map(esc).join(", ")}.</p>` : ""}
       </section>`).join("")}
       <section class="continent" id="c-echoes">
         <h3>Echoes: same story, different world</h3>
         <p class="small">The same shapes turn up all over the map.</p>
         ${ECHOES.map(e => `<a class="card link" href="#/echoes/${e.id}"><div class="sigil">${e.mark}</div><div class="title">${esc(e.title)}</div>
-          <div class="meta">${e.items.length} worlds</div><div class="clear"></div></a>`).join("")}
+          <div class="meta">${e.items.length} worlds · ${e.md ? "Essay and comparisons" : "Comparisons only"}</div><div class="clear"></div></a>`).join("")}
       </section>`;
     if (window.Globe) Globe.mount(document.getElementById("globe"), null);
     // a chip turns the globe to that part of the world, then opens its section
@@ -245,7 +257,7 @@
       const turns = window.Globe && Globe.places[b.dataset.c];
       $view.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x === b));
       if (turns) Globe.turn(b.dataset.c);
-      if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), turns ? 1300 : 0);
+      if (el) setTimeout(() => el.scrollIntoView({ behavior: scrollBehaviour(), block: "start" }), turns ? 1300 : 0);
     });
   }
 
@@ -290,9 +302,10 @@
       ${art("art/regions/" + r.id + ".webp", "hero")}
       <h2>${esc(r.name)}</h2>
       <p class="lede">${esc(r.blurb)}</p>
+      <p class="availability-count">${readableStories(r.stories)} readable · ${r.stories.length - readableStories(r.stories)} summaries only</p>
       ${r.stories.map(s => `<div class="story-row">
         ${art("art/stories/" + s.id + ".webp", "story-art")}
-        ${s.ready ? `<a class="t" href="#/read/${s.id}">${esc(s.title)}</a><span class="tag">Read</span>` : s.md ? `<a class="t" href="#/tale/${s.id}">${esc(s.title)}</a><span class="tag">Read</span>` : `<span class="t">${esc(s.title)}</span><span class="tag soon">Soon</span>`}
+        ${s.ready ? `<a class="t" href="#/read/${s.id}">${esc(s.title)}</a><span class="tag">Read comic</span>` : s.md ? `<a class="t" href="#/tale/${s.id}">${esc(s.title)}</a><span class="tag">Read story</span>` : `<span class="t">${esc(s.title)}</span><span class="tag soon">Summary only</span>`}
         <p>${esc(s.summary)}</p></div>`).join("")}
       ${agoraHTML("myths/" + r.id)}`;
     if (window.Globe) Globe.mount(document.getElementById("globe"), r.id);
@@ -389,6 +402,59 @@
   const conTile = c => `<a class="con-tile" data-id="${c.id}" href="#/heavens/${c.id}">${starSVG(c)}
     <div class="name">${c.sign ? `<span class="sym">${c.sign}&#xFE0E;</span> ` : ""}${esc(c.name)}</div><div class="meaning">${esc(c.meaning)}</div></a>`;
 
+  let disposeHeavensDrawings = null;
+
+  function createHeavensDrawingLoader(root) {
+    const tiles = Array.from(root.querySelectorAll(".con-tile[data-id]"));
+    const requested = new WeakSet(), pending = new Set();
+    let active = true, visible = false, observer = null;
+    const load = tile => {
+      if (!active || !visible || !root.contains(tile) || requested.has(tile)) return;
+      const c = CONSTELLATIONS.find(x => x.id === tile.dataset.id); if (!c) return;
+      requested.add(tile);
+      if (observer) observer.unobserve(tile);
+      const src = drawingFor(c), probe = new Image();
+      pending.add(probe);
+      const finish = () => { pending.delete(probe); probe.onload = probe.onerror = null; };
+      probe.onload = () => {
+        finish();
+        if (!active || !root.contains(tile)) return;
+        const svg = tile.querySelector("svg.sky"), lines = svg && svg.querySelector(".lines");
+        if (!lines || svg.querySelector(".drawing")) return;
+        const im = document.createElementNS("http://www.w3.org/2000/svg", "image");
+        im.setAttribute("class", "drawing"); im.setAttribute("href", src);
+        im.setAttribute("x", "0"); im.setAttribute("y", "0"); im.setAttribute("width", "100"); im.setAttribute("height", "100");
+        im.setAttribute("preserveAspectRatio", "xMidYMid meet");
+        svg.insertBefore(im, lines);
+      };
+      probe.onerror = finish;
+      probe.src = src;
+    };
+    // Keep every star chart available; fetch the drawings shortly before their cards enter view.
+    if (typeof IntersectionObserver === "function") {
+      observer = new IntersectionObserver(entries => {
+        if (!active || !visible) return;
+        entries.forEach(entry => { if (entry.isIntersecting) load(entry.target); });
+      }, { rootMargin: "320px 0px" });
+    }
+    return {
+      setVisible(on) {
+        if (!active) return;
+        visible = !!on;
+        if (observer) {
+          observer.disconnect(); observer.takeRecords();
+          if (visible) tiles.forEach(tile => { if (root.contains(tile) && !requested.has(tile)) observer.observe(tile); });
+        } else if (visible) tiles.forEach(load);
+      },
+      dispose() {
+        active = false; visible = false;
+        if (observer) { observer.disconnect(); observer.takeRecords(); }
+        pending.forEach(probe => { probe.onload = probe.onerror = null; });
+        pending.clear();
+      }
+    };
+  }
+
   function viewHeavens() {
     document.body.classList.add("night");
     $view.innerHTML = `
@@ -402,32 +468,17 @@
         <h3>${esc(g.title)} <span class="count">${list.length}</span></h3><p class="small">${esc(g.note)}</p>
         <div class="con-grid">${list.map(conTile).join("")}</div></section>`; }).join("")}`;
     $view.querySelectorAll("[data-jump]").forEach(a => a.addEventListener("click", e => {
-      e.preventDefault(); const s = document.getElementById("sky-" + a.dataset.jump); if (s) s.scrollIntoView({ behavior: "smooth" });
+      e.preventDefault(); const s = document.getElementById("sky-" + a.dataset.jump); if (s) s.scrollIntoView({ behavior: scrollBehaviour() });
     }));
     // one button for every drawing at once; it shares the setting with each chart's own Drawing button
     const btn = $view.querySelector(".sky-all .chip"), root = $view;
-    let loaded = false;
-    const addDrawings = () => {
-      if (loaded) return; loaded = true;
-      root.querySelectorAll(".con-tile[data-id]").forEach(t => {
-        const c = CONSTELLATIONS.find(x => x.id === t.dataset.id); if (!c) return;
-        const src = drawingFor(c), probe = new Image();
-        probe.onload = () => {
-          const svg = t.querySelector("svg.sky"), lines = svg && svg.querySelector(".lines"); if (!lines || svg.querySelector(".drawing")) return;
-          const im = document.createElementNS("http://www.w3.org/2000/svg", "image");
-          im.setAttribute("class", "drawing"); im.setAttribute("href", src);
-          im.setAttribute("x", "0"); im.setAttribute("y", "0"); im.setAttribute("width", "100"); im.setAttribute("height", "100");
-          im.setAttribute("preserveAspectRatio", "xMidYMid meet");
-          svg.insertBefore(im, lines);
-        };
-        probe.src = src;
-      });
-    };
+    const drawings = createHeavensDrawingLoader(root);
+    disposeHeavensDrawings = () => drawings.dispose();
     const setAll = on => {
       root.querySelectorAll(".con-grid").forEach(g => g.classList.toggle("no-drawing", !on));
       btn.setAttribute("aria-pressed", on); btn.classList.toggle("on", on);
       btn.textContent = on ? "Hide drawings" : "Show all drawings";
-      if (on) addDrawings();
+      drawings.setVisible(on);
     };
     setAll(prefs.get("drawing", true));
     btn.addEventListener("click", () => { const on = btn.getAttribute("aria-pressed") !== "true"; setAll(on); prefs.set("drawing", on); });
@@ -505,10 +556,15 @@
 
   /* ---------- router ---------- */
   function route() {
+    if (disposeHeavensDrawings) { disposeHeavensDrawings(); disposeHeavensDrawings = null; }
     const h = location.hash.replace(/^#\/?/, "");
     const [a, b] = h.split("/");
     const tab = { "": "today", texts: "texts", myths: "myths", read: "myths", prose: "myths", echoes: "myths", tale: "myths", heavens: "heavens" }[a] || "today";
-    document.querySelectorAll("nav.tabs a").forEach(el => el.classList.toggle("on", el.dataset.tab === tab));
+    document.querySelectorAll("nav.tabs a").forEach(el => {
+      const active = el.dataset.tab === tab;
+      el.classList.toggle("on", active);
+      if (active) el.setAttribute("aria-current", "page"); else el.removeAttribute("aria-current");
+    });
     if (window.Globe) Globe.mount(null);
     document.body.classList.remove("is-cover");
     if (a === "texts") b ? viewText(b) : viewTexts();
@@ -539,6 +595,9 @@
     DROPINS.list("story-text").forEach(it => REGIONS.forEach(r => r.stories.forEach(s => {
       if (s.id === it.name && !s.md && !s.ready) { s.md = DROPINS.url(it); added++; }
     })));
-    if (added && /^#\/?(myths\/|tale\/)/.test(location.hash)) route();
+    if (added) {
+      POOL = buildPool();
+      if (/^#\/?$|^#\/?(?:myths(?:\/|$)|tale\/)/.test(location.hash) || !location.hash) route();
+    }
   });
 })();

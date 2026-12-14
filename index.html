@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#e6d4ad">
 <title>Vellum — an almanac of the old world</title>
-<meta name="claude:search" content="Vellum is a phone-first almanac of the old world on a parchment background. Readers browse how sacred texts like the Bible, Quran and Vedas are structured, read Greek myths as an illustrated comic, and explore constellations and their myths on a night-sky page. A daily wax-seal button gives one short story for tonight.">
-<meta name="description" content="Sacred texts, myths and folklore, and the stars, told simply.">
+<meta name="claude:search" content="Vellum is a phone-first almanac of the old world on a parchment background. Readers explore guides to sacred texts and traditions, read available myth retellings, and browse all 88 illustrated constellation charts. The home page offers a daily discovery. Full scripture readers and completed comics are not yet available.">
+<meta name="description" content="Guides to sacred texts and traditions, readable myth retellings, and 88 illustrated star charts.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -16,17 +16,18 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip-link" href="#view">Skip to content</a>
 <header class="masthead">
-  <h1>Vellum</h1>
+  <h1><a href="#/" aria-label="Vellum home">Vellum</a></h1>
   <div class="sub">an almanac of the old world</div>
   <div class="rule"></div>
 </header>
-<main id="view"></main>
-<nav class="tabs">
-  <a href="#/" data-tab="today"><span class="i">☾</span>Tonight</a>
-  <a href="#/texts" data-tab="texts"><span class="i">¶</span>Texts</a>
-  <a href="#/myths" data-tab="myths"><span class="i">⚔︎</span>Myths</a>
-  <a href="#/heavens" data-tab="heavens"><span class="i">✶</span>Heavens</a>
+<main id="view" tabindex="-1"></main>
+<nav class="tabs" aria-label="Main navigation">
+  <a href="#/" data-tab="today"><span class="i" aria-hidden="true">☾</span>Home</a>
+  <a href="#/texts" data-tab="texts"><span class="i" aria-hidden="true">¶</span>Texts</a>
+  <a href="#/myths" data-tab="myths"><span class="i" aria-hidden="true">⚔︎</span>Myths</a>
+  <a href="#/heavens" data-tab="heavens"><span class="i" aria-hidden="true">✶</span>Heavens</a>
 </nav>
 <script src="js/data-texts.js"></script>
 <script src="js/data-myths.js"></script>

@@ -1,0 +1,187 @@
+name: Constellation audit
+
+on:
+  pull_request:
+    paths:
+      - 'art/vellum/constellations/**'
+      - 'art/vellum/zodiac/**'
+      - 'incoming/constellation-drawing/**'
+      - 'incoming/zodiac-drawing/**'
+      - 'js/data-sky.js'
+      - 'js/data-heavens.js'
+      - 'js/app.js'
+      - 'css/**'
+      - 'index.html'
+      - 'dropins/slots.json'
+      - 'dropins/manifest.json'
+      - 'dropins/WANTED.md'
+      - 'tools/dropins.mjs'
+      - 'tools/audit-constellation-drawings.py'
+      - 'tools/requirements-constellation-audit.txt'
+      - 'tools/test-heavens-loading.mjs'
+      - 'tools/README-constellation-audit.md'
+      - '.github/workflows/constellation-audit.yml'
+      - '.github/workflows/dropins.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'art/vellum/constellations/**'
+      - 'art/vellum/zodiac/**'
+      - 'incoming/constellation-drawing/**'
+      - 'incoming/zodiac-drawing/**'
+      - 'js/data-sky.js'
+      - 'js/data-heavens.js'
+      - 'js/app.js'
+      - 'css/**'
+      - 'index.html'
+      - 'dropins/slots.json'
+      - 'dropins/manifest.json'
+      - 'dropins/WANTED.md'
+      - 'tools/dropins.mjs'
+      - 'tools/audit-constellation-drawings.py'
+      - 'tools/requirements-constellation-audit.txt'
+      - 'tools/test-heavens-loading.mjs'
+      - 'tools/README-constellation-audit.md'
+      - '.github/workflows/constellation-audit.yml'
+      - '.github/workflows/dropins.yml'
+  workflow_dispatch:
+  # Drop-ins commits converted WebPs with GITHUB_TOKEN. Those bot pushes do not
+  # start push workflows, so audit the resulting main after conversion finishes.
+  workflow_run:
+    workflows: [Drop-ins]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: constellation-audit-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  alignment:
+    name: Check all 88 drawings
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_branch == 'main' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Prepare audit output
+        run: mkdir -p "$RUNNER_TEMP/vellum-constellation-audit"
+
+      - name: Check out the revision to audit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # workflow_run's original head is before the conversion commit.
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.sha }}
+          persist-credentials: false
+
+      - name: Record the checked-out revision
+        run: git rev-parse HEAD > "$RUNNER_TEMP/vellum-constellation-audit/checked-out-revision.txt"
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Install audit dependencies
+        id: dependencies
+        run: |
+          python -m pip install --disable-pip-version-check -r tools/requirements-constellation-audit.txt \
+            2>&1 | tee "$RUNNER_TEMP/vellum-constellation-audit/dependencies.log"
+
+      - name: Check chart code and drawing loading
+        id: loading
+        run: |
+          node --check js/app.js \
+            2>&1 | tee "$RUNNER_TEMP/vellum-constellation-audit/javascript-syntax.log"
+          node tools/test-heavens-loading.mjs \
+            2>&1 | tee "$RUNNER_TEMP/vellum-constellation-audit/drawing-loading.log"
+
+      - name: Test the validator's geometry and failure handling
+        id: selftest
+        run: |
+          python tools/audit-constellation-drawings.py --self-test \
+            2>&1 | tee "$RUNNER_TEMP/vellum-constellation-audit/self-test.log"
+
+      - name: Audit every installed drawing
+        id: audit
+        run: |
+          python tools/audit-constellation-drawings.py --strict --no-sheets \
+            --output "$RUNNER_TEMP/vellum-constellation-audit" \
+            2>&1 | tee "$RUNNER_TEMP/vellum-constellation-audit/audit.log"
+
+      - name: Add annotated sheets for a failed audit
+        if: ${{ failure() && steps.audit.outcome == 'failure' }}
+        run: |
+          # Retain the failed strict step. This second pass adds visual evidence;
+          # it cannot turn the original gate green.
+          python tools/audit-constellation-drawings.py \
+            --output "$RUNNER_TEMP/vellum-constellation-audit" \
+            2>&1 | tee "$RUNNER_TEMP/vellum-constellation-audit/diagnostics.log"
+
+      - name: Write a readable run summary
+        if: ${{ always() }}
+        env:
+          AUDIT_RESULT: ${{ steps.audit.outcome }}
+          SELFTEST_RESULT: ${{ steps.selftest.outcome }}
+          DEPENDENCIES_RESULT: ${{ steps.dependencies.outcome }}
+          LOADING_RESULT: ${{ steps.loading.outcome }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          output = Path(os.environ['RUNNER_TEMP']) / 'vellum-constellation-audit'
+          output.mkdir(parents=True, exist_ok=True)
+          lines = ['# Constellation audit', '']
+          for title, key in [('Dependencies', 'DEPENDENCIES_RESULT'), ('Drawing loading', 'LOADING_RESULT'), ('Self-tests', 'SELFTEST_RESULT'), ('Strict audit', 'AUDIT_RESULT')]:
+              lines.append(f"- {title}: **{os.environ.get(key) or 'not run'}**")
+          revision = output / 'checked-out-revision.txt'
+          if revision.is_file():
+              lines += ['', f"Checked-out revision: `{revision.read_text().strip()}`."]
+          data = output / 'audit.json'
+          if data.is_file():
+              try:
+                  report = json.loads(data.read_text())
+                  summary = report['summary']
+                  lines += ['', f"Installed drawings: **{summary['installed_drawings']}/88**. Figure stars: **{summary['figure_stars']}**.",
+                            f"Primary alpha mask: **{summary['on']} on**, **{summary['near']} near**, **{summary['miss']} misses**.",
+                            f"Structural errors: **{summary['structural_errors']}**. Orientation flags: **{summary['orientation_review_flags']}**. Serpens flags: **{summary['serpens_separation_review_flags']}**."]
+              except (KeyError, ValueError) as error:
+                  lines += ['', f'The JSON summary could not be read: {error}. See the saved logs.']
+          else:
+              lines += ['', 'The audit did not produce measurements. See the failed setup or self-test step and saved logs.']
+          lines += ['', 'Download this run’s **constellation-audit** artifact for the report, per-star CSV, JSON and logs.',
+                    'Successful runs skip PNG sheets. A failed strict audit attempts to add annotated contact sheets; sheet links in the report apply when those PNGs are present.',
+                    'This check measures installed WebPs. Pending incoming drawings are audited after the Drop-ins conversion completes on main.',
+                    'Generated files stay in runner temporary storage; checked-in audit documents and artwork are not rewritten.', '']
+          text = '\n'.join(lines)
+          (output / 'run-summary.md').write_text(text)
+          with Path(os.environ['GITHUB_STEP_SUMMARY']).open('a') as summary_file:
+              summary_file.write(text)
+          PY
+
+      - name: Preserve audit results and failure logs
+        if: ${{ always() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: constellation-audit-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/vellum-constellation-audit/
+          if-no-files-found: warn
+          retention-days: 14
+          compression-level: 1

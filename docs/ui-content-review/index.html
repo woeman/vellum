@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vellum · interface and content review</title>
+<style>
+:root{color-scheme:light;--paper:#f4ead4;--ink:#30251b;--rule:#c3af85;--accent:#792d25}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,serif}main{max-width:1080px;margin:auto;padding:30px 22px 60px}h1,h2{font-weight:normal;line-height:1.2}h1{font-size:36px;margin:8px 0 14px}h2{font-size:25px;margin:28px 0 12px}p{max-width:75ch}a{color:var(--accent);text-underline-offset:3px}.eyebrow{letter-spacing:.12em;text-transform:uppercase;font:12px/1.4 system-ui,sans-serif}.links{display:flex;flex-wrap:wrap;gap:10px 22px;padding:15px 0;border-block:1px solid var(--rule)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}.stat{padding:16px;border:1px solid var(--rule);background:#fff9e9}.stat b{display:block;font-size:29px;font-weight:normal}.stat span{font-size:15px}.note{padding:13px 17px;border-left:3px solid var(--accent);background:#fff9e9}.controls{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:16px 0}.controls label{display:grid;gap:5px;font:14px/1.4 system-ui,sans-serif}select,button{min-height:44px;padding:8px 12px;border:1px solid #8c7554;border-radius:4px;background:#fffaf0;color:var(--ink);font:16px system-ui,sans-serif}button{cursor:pointer}button[aria-pressed=true]{background:var(--accent);color:white}.widths{display:flex;gap:6px}.frame-wrap{overflow:auto;padding:18px;background:#ded0b4;border:1px solid var(--rule);min-height:884px}.frame{display:block;width:390px;height:844px;margin:auto;border:1px solid #705b3d;background:#efe2c4;box-shadow:0 8px 25px #57432925}small,.muted{color:#66543e}code{font-size:.9em}footer{margin-top:28px;border-top:1px solid var(--rule);padding-top:15px;font-size:14px}:focus-visible{outline:3px solid #254f77;outline-offset:3px}@media(max-width:640px){main{padding:22px 14px 40px}.stats{grid-template-columns:1fr}.stat{padding:10px 14px}.stat b{display:inline;margin-right:10px;font-size:24px}.frame-wrap{padding:10px}.controls{align-items:start}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<main>
+<div class="eyebrow">Vellum · 14 December 2026</div>
+<h1>Interface and content review</h1>
+<p>A clear view of what can be read now, what is an overview, and what still needs content. The existing artwork and the three wings remain the foundation.</p>
+<nav class="links" aria-label="Review documents">
+<a href="../../#/">Open Vellum</a>
+<a href="https://github.com/woeman/vellum/blob/main/docs/ui-content-review/ui-review.md">Usability review and overhaul plan</a>
+<a href="https://github.com/woeman/vellum/blob/main/docs/ui-content-review/content-inventory.md">Complete content inventory</a>
+<a href="content-inventory.json" download>Download inventory data</a>
+<a href="../constellation-audit/">Constellation audit</a>
+</nav>
+<div class="stats">
+<div class="stat"><b>12 guides</b><span>Source-scripture readers are not yet installed.</span></div>
+<div class="stat"><b>92 / 198</b><span>Myth listings with readable prose; 106 have summaries only.</span></div>
+<div class="stat"><b>88 / 88</b><span>Constellation charts and transparent drawings available.</span></div>
+</div>
+<p class="note"><strong>This pass:</strong> automatic constellation checks, deferred gallery loading, truthful content labels/counts, clearer home navigation and basic touch/keyboard improvements. No texts or artwork were imported.</p>
+<h2>Review the current interface at phone widths</h2>
+<p>Choose a page and a viewport width. This is the actual app inside a sized frame, so its responsive layout and controls work. It is a layout check, not a physical-device or mobile-network benchmark.</p>
+<div class="controls">
+<label for="page">Page<select id="page">
+<option value="#/">Home</option>
+<option value="#/texts">Sacred Texts</option>
+<option value="#/texts/bible">Bible overview</option>
+<option value="#/texts/quran">Quran overview</option>
+<option value="#/texts/vodou">Vodou guide</option>
+<option value="#/myths">Myths atlas</option>
+<option value="#/myths/greek">Greek stories</option>
+<option value="#/tale/prometheus">Prometheus reader</option>
+<option value="#/echoes/dragons">Dragons comparison</option>
+<option value="#/heavens">Heavens gallery</option>
+<option value="#/heavens/serpens">Serpens chart</option>
+</select></label>
+<div><div class="eyebrow" style="margin-bottom:5px">Viewport width</div><div class="widths" role="group" aria-label="Preview width">
+<button type="button" data-width="360" aria-pressed="false">360</button>
+<button type="button" data-width="390" aria-pressed="true">390</button>
+<button type="button" data-width="430" aria-pressed="false">430</button>
+</div></div>
+<a id="open-page" href="../../#/" target="_blank" rel="noopener">Open selected page</a>
+</div>
+<p id="preview-status" class="muted" role="status">390 × 844 CSS pixels · Home</p>
+<div class="frame-wrap"><iframe class="frame" id="app-preview" src="../../#/" title="Vellum responsive layout preview" width="390" height="844"></iframe></div>
+<h2>The next overhaul</h2>
+<ol>
+<li><strong>Find and choose:</strong> useful home hierarchy, collection search, Read now as the first Myths view, clear status filters and retained back-to-results context.</li>
+<li><strong>Read comfortably:</strong> a shared reader with contents, bookmarks, Continue reading, type controls and reliable navigation.</li>
+<li><strong>Prepare source-text support:</strong> editions, translations and stable passage references before any future scripture import.</li>
+</ol>
+<footer>Inventory baseline: <code>ea15ad24</code>. Counts describe installed content on the review date. The frame always loads the currently published app, so later changes may go beyond this report.</footer>
+</main>
+<script>
+(() => {
+  const frame = document.getElementById('app-preview');
+  const page = document.getElementById('page');
+  const status = document.getElementById('preview-status');
+  const open = document.getElementById('open-page');
+  let width = 390;
+  const describe = () => { status.textContent = width + ' × 844 CSS pixels · ' + page.options[page.selectedIndex].text; };
+  page.addEventListener('change', () => {
+    const target = '../../' + page.value;
+    frame.src = target; open.href = target; describe();
+  });
+  document.querySelectorAll('[data-width]').forEach(button => button.addEventListener('click', () => {
+    width = Number(button.dataset.width);
+    frame.style.width = width + 'px'; frame.width = width;
+    document.querySelectorAll('[data-width]').forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+    describe();
+  }));
+})();
+</script>
+</body>
+</html>

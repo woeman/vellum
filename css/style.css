@@ -42,6 +42,12 @@ body.night {
 a { color: var(--oxblood); }
 body.night a { color: #e8c37a; }
 button { font-family: inherit; }
+.masthead h1 a { color: inherit; text-decoration: none; }
+.skip-link { position: fixed; z-index: 30; top: 8px; left: 8px; padding: 10px 16px; background: var(--parch); color: var(--oxblood); transform: translateY(-160%); }
+.skip-link:focus { transform: translateY(0); }
+:focus-visible { outline: 2px solid var(--oxblood); outline-offset: 3px; }
+body.night :focus-visible { outline-color: #e8c37a; }
+body.night .skip-link { color: var(--oxblood); outline-color: var(--oxblood); }
 
 /* ---------- header ---------- */
 .masthead {
@@ -390,6 +396,7 @@ nav.tabs a:focus-visible { outline: 2px solid var(--oxblood); outline-offset: -4
 body.night nav.tabs { background: #0d121d; border-top-color: rgba(232,195,122,.25); }
 body.night nav.tabs a { color: #8f8466; }
 body.night nav.tabs a.on { color: #e8c37a; }
+body.night nav.tabs a:focus-visible { outline-color: #e8c37a; }
 
 @media (min-width: 700px) {
   .region-grid { grid-template-columns: repeat(3, 1fr); }
@@ -428,3 +435,17 @@ a.tag { text-decoration: none; }
 .sky-group h3 { margin-top: 24px; }
 .sky-group h3 .count { font-family: var(--serif); font-size: 14px; color: #a99c7c; font-style: italic; margin-left: 4px; }
 .sky-group > .small { margin: 0 0 10px; }
+
+/* Clear availability without changing the atlas artwork or reading width. */
+.availability-note { padding: 12px 14px; margin: 12px 0 18px; border-left: 3px solid var(--gold); background: rgba(255,248,228,.55); font-size: 16px; line-height: 1.45; color: var(--ink-soft); }
+.availability-note strong { display: block; color: var(--ink); margin-bottom: 3px; }
+.availability-label { display: block; margin-top: 4px; font-size: 14px; color: var(--oxblood); }
+.availability-count { color: var(--ink-soft); font-size: 16px; }
+.region-tile .count { color: var(--ink-soft); font-size: 14px; }
+.chip, details.booklist summary { min-height: 44px; }
+.chip { display: inline-flex; align-items: center; justify-content: center; }
+details.booklist summary { padding: 10px 0; }
+.back { display: inline-flex; align-items: center; min-height: 44px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
