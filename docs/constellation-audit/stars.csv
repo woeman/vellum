@@ -1,0 +1,768 @@
+constellation,name,path,index,label,x,y,native_x,native_y,sample_x,sample_y,alpha,status,severe,graph_component,distance_alpha_1_chart_units,distance_alpha_16_chart_units,distance_alpha_64_chart_units,distance_alpha_128_chart_units,distance_alpha_1_native_pixels,distance_alpha_16_native_pixels,distance_alpha_64_native_pixels,distance_alpha_128_native_pixels
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,0,Almach,11,31.6,132.0,379.2,132,379,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,1,Mirach,32.6,51.4,391.2,616.8,391,617,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,2,,46.8,63.3,561.6,759.6,562,760,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,3,Alpheratz,62.6,67.1,751.2,805.2,751,805,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,4,,36.9,80.5,442.8,966.0,443,966,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,5,,42.3,78.7,507.6,944.4,508,944,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,6,,47.2,66.9,566.4,802.8,566,803,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,7,,48.1,56.7,577.2,680.4,577,680,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,8,,73.2,32.6,878.4,391.2,878,391,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,9,,89,31.5,1068.0,378.0,1068,378,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,10,,71.8,30.3,861.6,363.6,862,364,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,11,,72.2,25.1,866.4,301.2,866,301,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,12,,39.2,45.2,470.4,542.4,470,542,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,13,,42.6,39.4,511.2,472.8,511,473,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,14,,35.5,24.4,426.0,292.8,426,293,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,15,,24.8,19.5,297.6,234.0,298,234,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+andromeda,Andromeda,art/vellum/constellations/andromeda.webp,16,,68.8,25.8,825.6,309.6,826,310,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+antlia,Antlia,art/vellum/constellations/antlia.webp,0,,84.3,58.8,863.232,602.112,863,602,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+antlia,Antlia,art/vellum/constellations/antlia.webp,1,,38.1,37.4,390.144,382.976,390,383,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+antlia,Antlia,art/vellum/constellations/antlia.webp,2,,15.7,62.6,160.768,641.024,161,641,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+apus,Apus,art/vellum/constellations/apus.webp,0,,61,54,624.64,552.96,625,553,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+apus,Apus,art/vellum/constellations/apus.webp,1,,44,50.1,450.56,513.024,451,513,148,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+apus,Apus,art/vellum/constellations/apus.webp,2,,39,46,399.36,471.04,399,471,148,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+apus,Apus,art/vellum/constellations/apus.webp,3,,41.6,51.1,425.984,523.264,426,523,148,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,0,,89,50.4,1068.0,604.8,1068,605,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,1,,86.7,49.3,1040.4,591.6,1040,592,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,2,Sadalsuud,69,42.2,828.0,506.4,828,506,109,on,False,0,0.0,0.0,0.0,0.91727,0.0,0.0,0.0,11.00727
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,3,Sadalmelik,53.5,32.3,642.0,387.6,642,388,112,on,False,0,0.0,0.0,0.0,0.857,0.0,0.0,0.0,10.28397
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,4,,46.3,34.2,555.6,410.4,556,410,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,5,,43,31.7,516.0,380.4,516,380,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,6,,40,31.9,480.0,382.8,480,383,136,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,7,,32.3,45.6,387.6,547.2,388,547,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,8,,20.9,48.9,250.8,586.8,251,587,136,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,9,,25.6,70.8,307.2,849.6,307,850,133,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,10,,53,57,636.0,684.0,636,684,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,11,,48.4,45.9,580.8,550.8,581,551,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,12,,44.6,29.2,535.2,350.4,535,350,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,13,,19.6,69.2,235.2,830.4,235,830,136,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquarius,Aquarius,art/vellum/zodiac/aquarius.webp,14,,11,65.5,132.0,786.0,132,786,135,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquila,Aquila,art/vellum/constellations/aquila.webp,0,,42.8,26.3,513.6,315.6,514,316,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquila,Aquila,art/vellum/constellations/aquila.webp,1,Altair,38.4,33.1,460.8,397.2,461,397,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquila,Aquila,art/vellum/constellations/aquila.webp,2,,33.9,42.7,406.8,512.4,407,512,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquila,Aquila,art/vellum/constellations/aquila.webp,3,,18.1,70.8,217.2,849.6,217,850,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquila,Aquila,art/vellum/constellations/aquila.webp,4,,36.6,63.8,439.2,765.6,439,766,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquila,Aquila,art/vellum/constellations/aquila.webp,5,,62.9,55.5,754.8,666.0,755,666,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquila,Aquila,art/vellum/constellations/aquila.webp,6,,81.8,13.2,981.6,158.4,982,158,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aquila,Aquila,art/vellum/constellations/aquila.webp,7,,81.9,86.8,982.8,1041.6,983,1042,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ara,Ara,art/vellum/constellations/ara.webp,0,,43.4,54.1,520.8,649.2,521,649,163,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ara,Ara,art/vellum/constellations/ara.webp,1,,41.3,71,495.6,852.0,496,852,163,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ara,Ara,art/vellum/constellations/ara.webp,2,,61.6,65,739.2,780.0,739,780,163,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ara,Ara,art/vellum/constellations/ara.webp,3,,57.9,52.8,694.8,633.6,695,634,163,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ara,Ara,art/vellum/constellations/ara.webp,4,,58,41.7,696.0,500.4,696,500,163,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ara,Ara,art/vellum/constellations/ara.webp,5,,38.4,29,460.8,348.0,461,348,163,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ara,Ara,art/vellum/constellations/ara.webp,6,,43.3,50.8,519.6,609.6,520,610,163,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aries,Aries,art/vellum/zodiac/aries.webp,0,,25,33.9,300.0,406.8,300,407,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aries,Aries,art/vellum/zodiac/aries.webp,1,Hamal,62.3,50,747.6,600.0,748,600,109,on,False,0,0.0,0.0,0.0,1.13333,0.0,0.0,0.0,13.6
+aries,Aries,art/vellum/zodiac/aries.webp,2,,73.8,60.2,885.6,722.4,886,722,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+aries,Aries,art/vellum/zodiac/aries.webp,3,,75,66.1,900.0,793.2,900,793,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+auriga,Auriga,art/vellum/constellations/auriga.webp,0,Menkalinan,33.3,39,399.6,468.0,400,468,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+auriga,Auriga,art/vellum/constellations/auriga.webp,1,Capella,55.9,36.8,670.8,441.6,671,442,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+auriga,Auriga,art/vellum/constellations/auriga.webp,2,,62,50.8,744.0,609.6,744,610,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+auriga,Auriga,art/vellum/constellations/auriga.webp,3,,69.1,74.6,829.2,895.2,829,895,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+auriga,Auriga,art/vellum/constellations/auriga.webp,4,Elnath,50.7,89,608.4,1068.0,608,1068,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+auriga,Auriga,art/vellum/constellations/auriga.webp,5,,30.9,62.1,370.8,745.2,371,745,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+auriga,Auriga,art/vellum/constellations/auriga.webp,6,,36.4,11,436.8,132.0,437,132,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+auriga,Auriga,art/vellum/constellations/auriga.webp,7,,64,42.9,768.0,514.8,768,515,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+auriga,Auriga,art/vellum/constellations/auriga.webp,8,,64.3,51.2,771.6,614.4,772,614,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,0,,70.1,80.6,841.2,967.2,841,967,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,1,,66.3,78.9,795.6,946.8,796,947,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,2,Arcturus,56,77.7,672.0,932.4,672,932,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,3,,48.4,55,580.8,660.0,581,660,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,4,,48.4,38.8,580.8,465.6,581,466,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,5,,36.9,34,442.8,408.0,443,408,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,6,,29.9,47.9,358.8,574.8,359,575,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,7,,42.3,61.5,507.6,738.0,508,738,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,8,,43.4,89,520.8,1068.0,521,1068,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,9,,54.2,22.9,650.4,274.8,650,275,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,10,,54.7,11,656.4,132.0,656,132,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bootes,Boötes,art/vellum/constellations/bootes.webp,11,,51,11,612.0,132.0,612,132,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+caelum,Caelum,art/vellum/constellations/caelum.webp,0,,62.6,68.4,641.024,700.416,641,700,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+caelum,Caelum,art/vellum/constellations/caelum.webp,1,,56,56.1,573.44,574.464,573,574,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+caelum,Caelum,art/vellum/constellations/caelum.webp,2,,55.1,37.7,564.224,386.048,564,386,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+caelum,Caelum,art/vellum/constellations/caelum.webp,3,,37.4,31.6,382.976,323.584,383,324,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+camelopardalis,Camelopardalis,art/vellum/constellations/camelopardalis.webp,0,,42.5,89,435.2,911.36,435,911,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+camelopardalis,Camelopardalis,art/vellum/constellations/camelopardalis.webp,1,,41.1,68.2,420.864,698.368,421,698,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+camelopardalis,Camelopardalis,art/vellum/constellations/camelopardalis.webp,2,,45.2,50.2,462.848,514.048,463,514,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+camelopardalis,Camelopardalis,art/vellum/constellations/camelopardalis.webp,3,,61.3,33.3,627.712,340.992,628,341,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+camelopardalis,Camelopardalis,art/vellum/constellations/camelopardalis.webp,4,,65.5,50.7,670.72,519.168,671,519,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+camelopardalis,Camelopardalis,art/vellum/constellations/camelopardalis.webp,5,,77,65.5,788.48,670.72,788,671,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+camelopardalis,Camelopardalis,art/vellum/constellations/camelopardalis.webp,6,,23,36.4,235.52,372.736,236,373,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+camelopardalis,Camelopardalis,art/vellum/constellations/camelopardalis.webp,7,,25.4,11,260.096,112.64,260,113,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cancer,Cancer,art/vellum/zodiac/cancer.webp,0,Acubens,29.8,77.8,357.6,933.6,358,934,113,on,False,0,0.0,0.0,0.0,0.71744,0.0,0.0,0.0,8.6093
+cancer,Cancer,art/vellum/zodiac/cancer.webp,1,,43.1,53.4,517.2,640.8,517,641,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cancer,Cancer,art/vellum/zodiac/cancer.webp,2,,44.4,40.5,532.8,486.0,533,486,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cancer,Cancer,art/vellum/zodiac/cancer.webp,3,,41.5,11.9,498.0,142.8,498,143,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cancer,Cancer,art/vellum/zodiac/cancer.webp,4,Altarf,70.2,88.1,842.4,1057.2,842,1057,112,on,False,0,0.0,0.0,0.0,1.091,0.0,0.0,0.0,13.09198
+canesvenatici,Canes Venatici,art/vellum/constellations/canesvenatici.webp,0,,41.7,55.9,427.008,572.416,427,572,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canesvenatici,Canes Venatici,art/vellum/constellations/canesvenatici.webp,1,Chara,58.3,44.1,596.992,451.584,597,452,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,0,Mirzam,77.4,38.2,928.8,458.4,929,458,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,1,Sirius,56.6,32.7,679.2,392.4,679,392,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,2,,40.2,60.5,482.4,726.0,482,726,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,3,Wezen,35.7,70.6,428.4,847.2,428,847,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,4,,41.6,76.5,499.2,918.0,499,918,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,5,Adhara,44.3,80.5,531.6,966.0,532,966,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,6,,76.9,85.7,922.8,1028.4,923,1028,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,7,Aludra,22.6,82.5,271.2,990.0,271,990,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,8,,46.3,34,555.6,408.0,556,408,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,9,,39.1,28.5,469.2,342.0,469,342,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canismajor,Canis Major,art/vellum/constellations/canismajor.webp,10,,48.1,14.3,577.2,171.6,577,172,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canisminor,Canis Minor,art/vellum/constellations/canisminor.webp,0,Procyon,44.1,56,529.2,672.0,529,672,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+canisminor,Canis Minor,art/vellum/constellations/canisminor.webp,1,,55.9,44,670.8,528.0,671,528,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+capricornus,Capricornus,art/vellum/zodiac/capricornus.webp,0,,89,24.6,1068.0,295.2,1068,295,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+capricornus,Capricornus,art/vellum/zodiac/capricornus.webp,1,,85.6,32.6,1027.2,391.2,1027,391,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+capricornus,Capricornus,art/vellum/zodiac/capricornus.webp,2,,78.3,43.3,939.6,519.6,940,520,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+capricornus,Capricornus,art/vellum/zodiac/capricornus.webp,3,,63,69.6,756.0,835.2,756,835,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+capricornus,Capricornus,art/vellum/zodiac/capricornus.webp,4,,58.2,75.4,698.4,904.8,698,905,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+capricornus,Capricornus,art/vellum/zodiac/capricornus.webp,5,,29.5,59.6,354.0,715.2,354,715,133,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+capricornus,Capricornus,art/vellum/zodiac/capricornus.webp,6,Deneb Algedi,11,37.8,132.0,453.6,132,454,110,on,False,0,0.0,0.0,0.0,1.08385,0.0,0.0,0.0,13.00615
+capricornus,Capricornus,art/vellum/zodiac/capricornus.webp,7,,17.1,39.4,205.2,472.8,205,473,82,on,False,0,0.0,0.0,0.0,2.02224,0.0,0.0,0.0,24.26685
+capricornus,Capricornus,art/vellum/zodiac/capricornus.webp,8,,32.6,39.4,391.2,472.8,391,473,115,on,False,0,0.0,0.0,0.0,0.88772,0.0,0.0,0.0,10.6527
+capricornus,Capricornus,art/vellum/zodiac/capricornus.webp,9,,46.6,40.6,559.2,487.2,559,487,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,0,,89,35.6,1068.0,427.2,1068,427,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,1,Canopus,82,53.1,984.0,637.2,984,637,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,2,Miaplacidus,36.9,68.3,442.8,819.6,443,820,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,3,,27.5,69.7,330.0,836.4,330,836,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,4,,19.8,61.1,237.6,733.2,238,733,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,5,,20.5,55.7,246.0,668.4,246,668,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,6,,23.5,54.3,282.0,651.6,282,652,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,7,Aspidiske,36.6,49.3,439.2,591.6,439,592,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,8,Avior,49.1,51.2,589.2,614.4,589,614,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,9,,58.6,41.4,703.2,496.8,703,497,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,10,,57.9,30.3,694.8,363.6,695,364,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,11,,45.2,41.6,542.4,499.2,542,499,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,12,,13.9,59.4,166.8,712.8,167,713,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,13,,13.2,58.8,158.4,705.6,158,706,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,14,,11.1,56.4,133.2,676.8,133,677,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,15,,11,53.8,132.0,645.6,132,646,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+carina,Carina,art/vellum/constellations/carina.webp,16,,14.3,52.2,171.6,626.4,172,626,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cassiopeia,Cassiopeia,art/vellum/constellations/cassiopeia.webp,0,,25.7,35,308.4,420.0,308,420,136,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cassiopeia,Cassiopeia,art/vellum/constellations/cassiopeia.webp,1,,36.6,50.3,439.2,603.6,439,604,136,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cassiopeia,Cassiopeia,art/vellum/constellations/cassiopeia.webp,2,Navi,50.6,49,607.2,588.0,607,588,136,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cassiopeia,Cassiopeia,art/vellum/constellations/cassiopeia.webp,3,Schedar,59.5,65,714.0,780.0,714,780,136,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cassiopeia,Cassiopeia,art/vellum/constellations/cassiopeia.webp,4,Caph,74.3,52.8,891.6,633.6,892,634,136,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,0,,89,69.6,1068.0,835.2,1068,835,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,1,,76.5,56.1,918.0,673.2,918,673,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,2,,69.9,53.5,838.8,642.0,839,642,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,3,,65.6,49.9,787.2,598.8,787,599,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,4,,44.8,59,537.6,708.0,538,708,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,5,,38.2,45.7,458.4,548.4,458,548,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,6,,39.6,34.8,475.2,417.6,475,418,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,7,,39.5,33,474.0,396.0,474,396,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,8,Menkent,30.7,21.9,368.4,262.8,368,263,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,9,,20.6,37,247.2,444.0,247,444,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,10,,11,39.5,132.0,474.0,132,474,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,11,,51.6,21.5,619.2,258.0,619,258,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,12,Alpha Centauri,29.6,78.1,355.2,937.2,355,937,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,13,Hadar,39.1,75,469.2,900.0,469,900,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,14,,74.5,59.4,894.0,712.8,894,713,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+centaurus,Centaurus,art/vellum/constellations/centaurus.webp,15,,81.4,78.5,976.8,942.0,977,942,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cepheus,Cepheus,art/vellum/constellations/cepheus.webp,0,,76.8,63.2,921.6,758.4,922,758,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cepheus,Cepheus,art/vellum/constellations/cepheus.webp,1,,71.6,69,859.2,828.0,859,828,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cepheus,Cepheus,art/vellum/constellations/cepheus.webp,2,Alderamin,57.5,68.9,690.0,826.8,690,827,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cepheus,Cepheus,art/vellum/constellations/cepheus.webp,3,,47.6,83.3,571.2,999.6,571,1000,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cepheus,Cepheus,art/vellum/constellations/cepheus.webp,4,,32.4,89,388.8,1068.0,389,1068,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cepheus,Cepheus,art/vellum/constellations/cepheus.webp,5,,34.8,85,417.6,1020.0,418,1020,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cepheus,Cepheus,art/vellum/constellations/cepheus.webp,6,,26.3,83.3,315.6,999.6,316,1000,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cepheus,Cepheus,art/vellum/constellations/cepheus.webp,7,,23.2,54.3,278.4,651.6,278,652,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cepheus,Cepheus,art/vellum/constellations/cepheus.webp,8,,24,11,288.0,132.0,288,132,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cepheus,Cepheus,art/vellum/constellations/cepheus.webp,9,,50.9,40.9,610.8,490.8,611,491,137,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,0,,20.1,35.8,241.2,429.6,241,430,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,1,,23.7,31.2,284.4,374.4,284,374,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,2,,27.4,25.8,328.8,309.6,329,310,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,3,,19.4,22.5,232.8,270.0,233,270,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,4,,12.3,24.7,147.6,296.4,148,296,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,5,Menkar,11,34.1,132.0,409.2,132,409,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,6,,22,41.3,264.0,495.6,264,496,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,7,,31.6,47.6,379.2,571.2,379,571,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,8,,44.8,61.6,537.6,739.2,538,739,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,9,,48.1,72.4,577.2,868.8,577,869,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,10,Diphda,76.3,77.5,915.6,930.0,916,930,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,11,,89,59.9,1068.0,718.8,1068,719,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,12,,65,61.7,780.0,740.4,780,740,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cetus,Cetus,art/vellum/constellations/cetus.webp,13,,57.8,57.7,693.6,692.4,694,692,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chamaeleon,Chamaeleon,art/vellum/constellations/chamaeleon.webp,0,,73.4,49.4,751.616,505.856,752,506,148,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chamaeleon,Chamaeleon,art/vellum/constellations/chamaeleon.webp,1,,44.9,46.4,459.776,475.136,460,475,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chamaeleon,Chamaeleon,art/vellum/constellations/chamaeleon.webp,2,,43,53.6,440.32,548.864,440,549,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chamaeleon,Chamaeleon,art/vellum/constellations/chamaeleon.webp,3,,26.6,52.5,272.384,537.6,272,538,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chamaeleon,Chamaeleon,art/vellum/constellations/chamaeleon.webp,4,,28.4,47.3,290.816,484.352,291,484,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+circinus,Circinus,art/vellum/constellations/circinus.webp,0,,43.8,37.7,448.512,386.048,449,386,162,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+circinus,Circinus,art/vellum/constellations/circinus.webp,1,,59,62.3,604.16,637.952,604,638,162,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+circinus,Circinus,art/vellum/constellations/circinus.webp,2,,41,39.8,419.84,407.552,420,408,162,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+columba,Columba,art/vellum/constellations/columba.webp,0,,29.5,32.1,302.08,328.704,302,329,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+columba,Columba,art/vellum/constellations/columba.webp,1,,54.8,40.3,561.152,412.672,561,413,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+columba,Columba,art/vellum/constellations/columba.webp,2,Phact,64,33.9,655.36,347.136,655,347,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+columba,Columba,art/vellum/constellations/columba.webp,3,,70.5,39.6,721.92,405.504,722,406,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+columba,Columba,art/vellum/constellations/columba.webp,4,,48.8,67.9,499.712,695.296,500,695,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+comaberenices,Coma Berenices,art/vellum/constellations/comaberenices.webp,0,Diadem,31.3,71.3,320.512,730.112,321,730,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+comaberenices,Coma Berenices,art/vellum/constellations/comaberenices.webp,1,,30.7,30.8,314.368,315.392,314,315,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+comaberenices,Coma Berenices,art/vellum/constellations/comaberenices.webp,2,,69.3,28.7,709.632,293.888,710,294,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaaustralis,Corona Australis,art/vellum/constellations/coronaaustralis.webp,0,,45.2,37.7,542.4,452.4,542,452,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaaustralis,Corona Australis,art/vellum/constellations/coronaaustralis.webp,1,,39.2,37.5,470.4,450.0,470,450,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaaustralis,Corona Australis,art/vellum/constellations/coronaaustralis.webp,2,Alfecca Meridiana,36.9,40.9,442.8,490.8,443,491,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaaustralis,Corona Australis,art/vellum/constellations/coronaaustralis.webp,3,,36.7,46.5,440.4,558.0,440,558,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaaustralis,Corona Australis,art/vellum/constellations/coronaaustralis.webp,4,,38,51,456.0,612.0,456,612,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaaustralis,Corona Australis,art/vellum/constellations/coronaaustralis.webp,5,,42,57.1,504.0,685.2,504,685,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaaustralis,Corona Australis,art/vellum/constellations/coronaaustralis.webp,6,,51.6,62.5,619.2,750.0,619,750,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaaustralis,Corona Australis,art/vellum/constellations/coronaaustralis.webp,7,,63.3,58.7,759.6,704.4,760,704,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaborealis,Corona Borealis,art/vellum/constellations/coronaborealis.webp,0,,59.7,39.6,716.4,475.2,716,475,185,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaborealis,Corona Borealis,art/vellum/constellations/coronaborealis.webp,1,,64.3,48.3,771.6,579.6,772,580,185,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaborealis,Corona Borealis,art/vellum/constellations/coronaborealis.webp,2,Alphecca,58.6,57.8,703.2,693.6,703,694,185,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaborealis,Corona Borealis,art/vellum/constellations/coronaborealis.webp,3,,51.6,59.5,619.2,714.0,619,714,185,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaborealis,Corona Borealis,art/vellum/constellations/coronaborealis.webp,4,,45.6,60.4,547.2,724.8,547,725,185,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaborealis,Corona Borealis,art/vellum/constellations/coronaborealis.webp,5,,38.7,57.1,464.4,685.2,464,685,185,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coronaborealis,Corona Borealis,art/vellum/constellations/coronaborealis.webp,6,,35.7,45.4,428.4,544.8,428,545,185,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+corvus,Corvus,art/vellum/constellations/corvus.webp,0,,61.6,66,739.2,792.0,739,792,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+corvus,Corvus,art/vellum/constellations/corvus.webp,1,,60.2,57.8,722.4,693.6,722,694,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+corvus,Corvus,art/vellum/constellations/corvus.webp,2,Gienah,55.2,37.9,662.4,454.8,662,455,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+corvus,Corvus,art/vellum/constellations/corvus.webp,3,,42.1,34,505.2,408.0,505,408,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+corvus,Corvus,art/vellum/constellations/corvus.webp,4,,38.4,60.9,460.8,730.8,461,731,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crater,Crater,art/vellum/constellations/crater.webp,0,,41.6,24.5,499.2,294.0,499,294,167,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crater,Crater,art/vellum/constellations/crater.webp,1,,53.2,28.6,638.4,343.2,638,343,167,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crater,Crater,art/vellum/constellations/crater.webp,2,,58.1,43.9,697.2,526.8,697,527,167,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crater,Crater,art/vellum/constellations/crater.webp,3,Alkes,76.1,58.1,913.2,697.2,913,697,167,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crater,Crater,art/vellum/constellations/crater.webp,4,,64.8,75.5,777.6,906.0,778,906,167,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crater,Crater,art/vellum/constellations/crater.webp,5,,54.3,59.5,651.6,714.0,652,714,167,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crater,Crater,art/vellum/constellations/crater.webp,6,,52.9,55.2,634.8,662.4,635,662,167,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crater,Crater,art/vellum/constellations/crater.webp,7,,34.5,58,414.0,696.0,414,696,167,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crater,Crater,art/vellum/constellations/crater.webp,8,,23.9,53.7,286.8,644.4,287,644,167,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crux,Crux,art/vellum/constellations/crux.webp,0,Mimosa,41.9,48.6,429.056,497.664,429,498,164,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crux,Crux,art/vellum/constellations/crux.webp,1,,58.1,44.9,594.944,459.776,595,460,164,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crux,Crux,art/vellum/constellations/crux.webp,2,Acrux,52.1,61.7,533.504,631.808,534,632,164,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+crux,Crux,art/vellum/constellations/crux.webp,3,Gacrux,50,38.3,512.0,392.192,512,392,164,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cygnus,Cygnus,art/vellum/constellations/cygnus.webp,0,,16,79.9,192.0,958.8,192,959,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cygnus,Cygnus,art/vellum/constellations/cygnus.webp,1,,34.7,70.8,416.4,849.6,416,850,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cygnus,Cygnus,art/vellum/constellations/cygnus.webp,2,Sadr,50.5,52.7,606.0,632.4,606,632,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cygnus,Cygnus,art/vellum/constellations/cygnus.webp,3,,70.9,37.6,850.8,451.2,851,451,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cygnus,Cygnus,art/vellum/constellations/cygnus.webp,4,,76.6,16.8,919.2,201.6,919,202,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cygnus,Cygnus,art/vellum/constellations/cygnus.webp,5,,81.7,11,980.4,132.0,980,132,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cygnus,Cygnus,art/vellum/constellations/cygnus.webp,6,Deneb,40.8,36.8,489.6,441.6,490,442,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cygnus,Cygnus,art/vellum/constellations/cygnus.webp,7,,66,68.4,792.0,820.8,792,821,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cygnus,Cygnus,art/vellum/constellations/cygnus.webp,8,,84,89,1008.0,1068.0,1008,1068,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+delphinus,Delphinus,art/vellum/constellations/delphinus.webp,0,,56.4,59.4,676.8,712.8,677,713,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+delphinus,Delphinus,art/vellum/constellations/delphinus.webp,1,Rotanev,52.2,46.6,626.4,559.2,626,559,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+delphinus,Delphinus,art/vellum/constellations/delphinus.webp,2,,50.2,41.4,602.4,496.8,602,497,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+delphinus,Delphinus,art/vellum/constellations/delphinus.webp,3,,43.6,40.6,523.2,487.2,523,487,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+delphinus,Delphinus,art/vellum/constellations/delphinus.webp,4,,46.6,44.7,559.2,536.4,559,536,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dorado,Dorado,art/vellum/constellations/dorado.webp,0,,75.8,23,776.192,235.52,776,236,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dorado,Dorado,art/vellum/constellations/dorado.webp,1,,63.3,35.2,648.192,360.448,648,360,148,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dorado,Dorado,art/vellum/constellations/dorado.webp,2,,32.9,63.8,336.896,653.312,337,653,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dorado,Dorado,art/vellum/constellations/dorado.webp,3,,29.8,77,305.152,788.48,305,788,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dorado,Dorado,art/vellum/constellations/dorado.webp,4,,24.2,67.5,247.808,691.2,248,691,148,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dorado,Dorado,art/vellum/constellations/dorado.webp,5,,45.6,43.6,466.944,446.464,467,446,148,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,0,,22.4,75,268.8,900.0,269,900,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,1,Eltanin,18.4,86.5,220.8,1038.0,221,1038,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,2,,27.7,86.6,332.4,1039.2,332,1039,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,3,,28.2,80.1,338.4,961.2,338,961,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,4,,13.1,44.7,157.2,536.4,157,536,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,5,,26,42.1,312.0,505.2,312,505,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,6,,37.5,57.5,450.0,690.0,450,690,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,7,,48.6,66.7,583.2,800.4,583,800,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,8,,55.7,72.3,668.4,867.6,668,868,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,9,,65.9,68.8,790.8,825.6,791,826,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,10,,79.1,48,949.2,576.0,949,576,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,11,,83.2,24.7,998.4,296.4,998,296,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,12,,89,13.4,1068.0,160.8,1068,161,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,13,,27.1,39.2,325.2,470.4,325,470,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+draco,Draco,art/vellum/constellations/draco.webp,14,,11,35.7,132.0,428.4,132,428,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+equuleus,Equuleus,art/vellum/constellations/equuleus.webp,0,Kitalpha,47.4,59.5,485.376,609.28,485,609,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+equuleus,Equuleus,art/vellum/constellations/equuleus.webp,1,,48.7,41,498.688,419.84,499,420,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+equuleus,Equuleus,art/vellum/constellations/equuleus.webp,2,,52.6,40.5,538.624,414.72,539,415,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,0,,22,14.6,225.28,149.504,225,150,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,1,,29.8,11.1,305.152,113.664,305,114,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,2,,33.1,11,338.944,112.64,339,113,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,3,,42,15.4,430.08,157.696,430,158,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,4,,47.2,24.5,483.328,250.88,483,251,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,5,,51.1,22.5,523.264,230.4,523,230,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,6,,52.1,19.2,533.504,196.608,534,197,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,7,,55.6,18.8,569.344,192.512,569,193,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,8,,68.2,18.3,698.368,187.392,698,187,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,9,,71.9,25.5,736.256,261.12,736,261,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,10,,71.1,32,728.064,327.68,728,328,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,11,,65.1,38.5,666.624,394.24,667,394,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,12,,59.8,35.7,612.352,365.568,612,366,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,13,,55.3,35.5,566.272,363.52,566,364,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,14,,51.2,37.7,524.288,386.048,524,386,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,15,,37.2,48.8,380.928,499.712,381,500,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,16,,41.1,53.1,420.864,543.744,421,544,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,17,,42.8,52.6,438.272,538.624,438,539,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,18,,51,55.4,522.24,567.296,522,567,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,19,,54.4,60.9,557.056,623.616,557,624,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,20,,58.8,64.8,602.112,663.552,602,664,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,21,,64.6,61.4,661.504,628.736,662,629,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,22,,69.4,61.2,710.656,626.688,711,627,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,23,,71.1,72.7,728.064,744.448,728,744,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,24,,72.4,78.5,741.376,803.84,741,804,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,25,,76.9,79.8,787.456,817.152,787,817,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eridanus,Eridanus,art/vellum/constellations/eridanus.webp,26,Achernar,78,89,798.72,911.36,799,911,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fornax,Fornax,art/vellum/constellations/fornax.webp,0,Fornacis,21.2,43.7,217.088,447.488,217,447,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fornax,Fornax,art/vellum/constellations/fornax.webp,1,,41,56.3,419.84,576.512,420,577,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fornax,Fornax,art/vellum/constellations/fornax.webp,2,,78.8,45.4,806.912,464.896,807,465,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini,Gemini,art/vellum/zodiac/gemini.webp,0,,89,48.4,1068.0,580.8,1068,581,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini,Gemini,art/vellum/zodiac/gemini.webp,1,,81.9,48.9,982.8,586.8,983,587,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini,Gemini,art/vellum/zodiac/gemini.webp,2,,63.1,39.8,757.2,477.6,757,478,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini,Gemini,art/vellum/zodiac/gemini.webp,3,,39.9,20.5,478.8,246.0,479,246,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini,Gemini,art/vellum/zodiac/gemini.webp,4,Castor,21,13.4,252.0,160.8,252,161,110,on,False,0,0.0,0.0,0.0,1.08346,0.0,0.0,0.0,13.00154
+gemini,Gemini,art/vellum/zodiac/gemini.webp,5,Pollux,11,27.6,132.0,331.2,132,331,109,on,False,0,0.0,0.0,0.0,1.08346,0.0,0.0,0.0,13.00154
+gemini,Gemini,art/vellum/zodiac/gemini.webp,6,,18.7,32.5,224.4,390.0,224,390,133,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini,Gemini,art/vellum/zodiac/gemini.webp,7,,31.5,51.8,378.0,621.6,378,622,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini,Gemini,art/vellum/zodiac/gemini.webp,8,,45.6,57.4,547.2,688.8,547,689,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini,Gemini,art/vellum/zodiac/gemini.webp,9,Alhena,69.8,72.9,837.6,874.8,838,875,109,on,False,0,0.0,0.0,0.0,1.06589,0.0,0.0,0.0,12.79062
+gemini,Gemini,art/vellum/zodiac/gemini.webp,10,,63.1,86.6,757.2,1039.2,757,1039,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini,Gemini,art/vellum/zodiac/gemini.webp,11,,32.8,72.6,393.6,871.2,394,871,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+grus,Grus,art/vellum/constellations/grus.webp,0,,27.3,80.2,279.552,821.248,280,821,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+grus,Grus,art/vellum/constellations/grus.webp,1,,34.2,73.8,350.208,755.712,350,756,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+grus,Grus,art/vellum/constellations/grus.webp,2,,36.8,56.3,376.832,576.512,377,577,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+grus,Grus,art/vellum/constellations/grus.webp,3,,45.2,43.7,462.848,447.488,463,447,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+grus,Grus,art/vellum/constellations/grus.webp,4,Alnair,59.7,56.5,611.328,578.56,611,579,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+grus,Grus,art/vellum/constellations/grus.webp,5,,45.5,42.8,465.92,438.272,466,438,140,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+grus,Grus,art/vellum/constellations/grus.webp,6,,55.4,34.4,567.296,352.256,567,352,140,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+grus,Grus,art/vellum/constellations/grus.webp,7,,62.7,27.7,642.048,283.648,642,284,140,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+grus,Grus,art/vellum/constellations/grus.webp,8,,72.7,19.8,744.448,202.752,744,203,140,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,0,,74.9,76.5,766.976,783.36,767,783,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,1,Kornephoros,69.8,71.2,714.752,729.088,715,729,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,2,,62.4,47.2,638.976,483.328,639,483,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,3,,60.8,29.7,622.592,304.128,623,304,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,4,,64.3,21,658.432,215.04,658,215,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,5,,69.6,11,712.704,112.64,713,113,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,6,,74.6,13.7,763.904,140.288,764,140,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,7,,82.7,18.5,846.848,189.44,847,189,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,8,,52.7,49.1,539.648,502.784,540,503,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,9,,45.6,34.9,466.944,357.376,467,357,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,10,,25.9,32.1,265.216,328.704,265,329,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,11,,41.5,33.9,424.96,347.136,425,347,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,12,,44.7,63.6,457.728,651.264,458,651,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,13,,28.2,55.6,288.768,569.344,289,569,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,14,,22.6,51.2,231.424,524.288,231,524,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,15,,17.3,51.7,177.152,529.408,177,529,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hercules,Hercules,art/vellum/constellations/hercules.webp,16,,44.3,89,453.632,911.36,454,911,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+horologium,Horologium,art/vellum/constellations/horologium.webp,0,,17.5,11,179.2,112.64,179,113,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+horologium,Horologium,art/vellum/constellations/horologium.webp,1,,80,38.7,819.2,396.288,819,396,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+horologium,Horologium,art/vellum/constellations/horologium.webp,2,,82.5,45.6,844.8,466.944,845,467,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+horologium,Horologium,art/vellum/constellations/horologium.webp,3,,79.9,53.1,818.176,543.744,818,544,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+horologium,Horologium,art/vellum/constellations/horologium.webp,4,,67.1,72.3,687.104,740.352,687,740,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+horologium,Horologium,art/vellum/constellations/horologium.webp,5,,69,89,706.56,911.36,707,911,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,0,,87,28.9,890.88,295.936,891,296,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,1,,86.6,29.4,886.784,301.056,887,301,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,2,,87.7,31.6,898.048,323.584,898,324,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,3,,88.7,31.7,908.288,324.608,908,325,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,4,,89,29.6,911.36,303.104,911,303,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,5,,85,29.3,870.4,300.032,870,300,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,6,,80.8,32.4,827.392,331.776,827,332,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,7,,75.3,35.3,771.072,361.472,771,361,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,8,Alphard,77.7,41.8,795.648,428.032,796,428,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,9,,72.6,46.9,743.424,480.256,743,480,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,10,,68.7,44.7,703.488,457.728,703,458,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,11,,65.5,48.5,670.72,496.64,671,497,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,12,,60.7,48.1,621.568,492.544,622,493,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,13,,53.2,62.3,544.768,637.952,545,638,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,14,,49.7,64.7,508.928,662.528,509,663,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,15,,30.2,58.6,309.248,600.064,309,600,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,16,,20.6,65.4,210.944,669.696,211,670,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydra,Hydra,art/vellum/constellations/hydra.webp,17,,11,71.1,112.64,728.064,113,728,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydrus,Hydrus,art/vellum/constellations/hydrus.webp,0,,73.4,83.1,751.616,850.944,752,851,152,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydrus,Hydrus,art/vellum/constellations/hydrus.webp,1,,26.6,70.9,272.384,726.016,272,726,152,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydrus,Hydrus,art/vellum/constellations/hydrus.webp,2,,41.5,43.3,424.96,443.392,425,443,152,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydrus,Hydrus,art/vellum/constellations/hydrus.webp,3,,48,44.4,491.52,454.656,492,455,152,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydrus,Hydrus,art/vellum/constellations/hydrus.webp,4,,57.8,40.7,591.872,416.768,592,417,151,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hydrus,Hydrus,art/vellum/constellations/hydrus.webp,5,Head of Hydrus,57.8,16.9,591.872,173.056,592,173,152,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+indus,Indus,art/vellum/constellations/indus.webp,0,,73.9,28.6,756.736,292.864,757,293,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+indus,Indus,art/vellum/constellations/indus.webp,1,,68.2,46.3,698.368,474.112,698,474,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+indus,Indus,art/vellum/constellations/indus.webp,2,,60.8,71.4,622.592,731.136,623,731,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+indus,Indus,art/vellum/constellations/indus.webp,3,,26.1,60.5,267.264,619.52,267,620,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+indus,Indus,art/vellum/constellations/indus.webp,4,,47,52,481.28,532.48,481,532,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lacerta,Lacerta,art/vellum/constellations/lacerta.webp,0,,52,21.8,532.48,223.232,532,223,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lacerta,Lacerta,art/vellum/constellations/lacerta.webp,1,,47.3,29.4,484.352,301.056,484,301,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lacerta,Lacerta,art/vellum/constellations/lacerta.webp,2,,48.2,39.4,493.568,403.456,494,403,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lacerta,Lacerta,art/vellum/constellations/lacerta.webp,3,,53.9,44,551.936,450.56,552,451,146,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lacerta,Lacerta,art/vellum/constellations/lacerta.webp,4,,47.3,57.3,484.352,586.752,484,587,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lacerta,Lacerta,art/vellum/constellations/lacerta.webp,5,,40.4,52.6,413.696,538.624,414,539,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lacerta,Lacerta,art/vellum/constellations/lacerta.webp,6,,51.5,32.5,527.36,332.8,527,333,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lacerta,Lacerta,art/vellum/constellations/lacerta.webp,7,,59.6,70.5,610.304,721.92,610,722,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lacerta,Lacerta,art/vellum/constellations/lacerta.webp,8,,58.2,78.2,595.968,800.768,596,801,146,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leo,Leo,art/vellum/zodiac/leo.webp,0,Regulus,76.3,68.9,915.6,826.8,916,827,113,on,False,0,0.0,0.0,0.0,0.71686,0.0,0.0,0.0,8.60233
+leo,Leo,art/vellum/zodiac/leo.webp,1,,76.6,56.1,919.2,673.2,919,673,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leo,Leo,art/vellum/zodiac/leo.webp,2,,68.4,48.2,820.8,578.4,821,578,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leo,Leo,art/vellum/zodiac/leo.webp,3,Zosma,34.7,45.6,416.4,547.2,416,547,115,on,False,0,0.0,0.0,0.0,0.7002,0.0,0.0,0.0,8.40238
+leo,Leo,art/vellum/zodiac/leo.webp,4,Denebola,11,59.8,132.0,717.6,132,718,113,on,False,0,0.0,0.0,0.0,0.75074,0.0,0.0,0.0,9.00888
+leo,Leo,art/vellum/zodiac/leo.webp,5,,33.8,59.2,405.6,710.4,406,710,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leo,Leo,art/vellum/zodiac/leo.webp,6,,70.2,38.6,842.4,463.2,842,463,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leo,Leo,art/vellum/zodiac/leo.webp,7,,84.4,31.1,1012.8,373.2,1013,373,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leo,Leo,art/vellum/zodiac/leo.webp,8,,89,36.7,1068.0,440.4,1068,440,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leominor,Leo Minor,art/vellum/constellations/leominor.webp,0,,55.5,50.3,568.32,515.072,568,515,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leominor,Leo Minor,art/vellum/constellations/leominor.webp,1,,40.6,56,415.744,573.44,416,573,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leominor,Leo Minor,art/vellum/constellations/leominor.webp,2,Praecipua,18.6,53.2,190.464,544.768,190,545,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leominor,Leo Minor,art/vellum/constellations/leominor.webp,3,,39.3,44.6,402.432,456.704,402,457,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+leominor,Leo Minor,art/vellum/constellations/leominor.webp,4,,81.4,44,833.536,450.56,834,451,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,0,,21.9,39.6,224.256,405.504,224,406,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,1,,31.1,36.3,318.464,371.712,318,372,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,2,,40.1,38.6,410.624,395.264,411,395,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,3,Arneb,53.5,50.2,547.84,514.048,548,514,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,4,,72,44.2,737.28,452.608,737,453,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,5,,78.1,68.6,799.744,702.464,800,702,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,6,,57.5,61.7,588.8,631.808,589,632,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,7,,42.8,68.4,438.272,700.416,438,700,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,8,,36.5,62.4,373.76,638.976,374,639,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,9,,72.1,31.4,738.304,321.536,738,322,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lepus,Lepus,art/vellum/constellations/lepus.webp,10,,66,32.2,675.84,329.728,676,330,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libra,Libra,art/vellum/zodiac/libra.webp,0,,58.1,71.8,697.2,861.6,697,862,184,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libra,Libra,art/vellum/zodiac/libra.webp,1,Zubenelgenubi,71.1,37,853.2,444.0,853,444,152,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libra,Libra,art/vellum/zodiac/libra.webp,2,Zubeneschamali,47.3,11,567.6,132.0,568,132,149,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libra,Libra,art/vellum/zodiac/libra.webp,3,,30.1,31.8,361.2,381.6,361,382,184,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libra,Libra,art/vellum/zodiac/libra.webp,4,,30.1,82.7,361.2,992.4,361,992,185,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libra,Libra,art/vellum/zodiac/libra.webp,5,,28.9,89,346.8,1068.0,347,1068,185,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,0,,31.2,14,319.488,143.36,319,143,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,1,,40.4,16.7,413.696,171.008,414,171,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,2,,54.8,23.9,561.152,244.736,561,245,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,3,,54.8,41,561.152,419.84,561,420,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,4,,70.8,51.6,724.992,528.384,725,528,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,5,,80.2,69.5,821.248,711.68,821,712,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,6,,59.3,86,607.232,880.64,607,881,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,7,,56,69.2,573.44,708.608,573,709,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,8,,53.5,56.7,547.84,580.608,548,581,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,9,,44.6,43,456.704,440.32,457,440,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,10,,25.3,33.2,259.072,339.968,259,340,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lupus,Lupus,art/vellum/constellations/lupus.webp,11,,19.8,27.5,202.752,281.6,203,282,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lynx,Lynx,art/vellum/constellations/lynx.webp,0,,89,13,911.36,133.12,911,133,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lynx,Lynx,art/vellum/constellations/lynx.webp,1,,76.5,19.3,783.36,197.632,783,198,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lynx,Lynx,art/vellum/constellations/lynx.webp,2,,70.5,47.2,721.92,483.328,722,483,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lynx,Lynx,art/vellum/constellations/lynx.webp,3,Alsciaukat,44.9,65.8,459.776,673.792,460,674,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lynx,Lynx,art/vellum/constellations/lynx.webp,4,,25.3,68.3,259.072,699.392,259,699,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lynx,Lynx,art/vellum/constellations/lynx.webp,5,,13.5,80.5,138.24,824.32,138,824,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lynx,Lynx,art/vellum/constellations/lynx.webp,6,,11,87,112.64,890.88,113,891,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lyra,Lyra,art/vellum/constellations/lyra.webp,0,,52.8,44.4,540.672,454.656,541,455,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lyra,Lyra,art/vellum/constellations/lyra.webp,1,,53,36.5,542.72,373.76,543,374,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lyra,Lyra,art/vellum/constellations/lyra.webp,2,Vega,58.7,39.7,601.088,406.528,601,407,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lyra,Lyra,art/vellum/constellations/lyra.webp,3,,45.2,47.1,462.848,482.304,463,482,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lyra,Lyra,art/vellum/constellations/lyra.webp,4,,41.3,63.5,422.912,650.24,423,650,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lyra,Lyra,art/vellum/constellations/lyra.webp,5,,48.6,60.9,497.664,623.616,498,624,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mensa,Mensa,art/vellum/constellations/mensa.webp,0,,40.5,54.6,414.72,559.104,415,559,146,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mensa,Mensa,art/vellum/constellations/mensa.webp,1,,50.4,59.7,516.096,611.328,516,611,146,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mensa,Mensa,art/vellum/constellations/mensa.webp,2,,59.5,54.6,609.28,559.104,609,559,146,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mensa,Mensa,art/vellum/constellations/mensa.webp,3,,58.9,40.3,603.136,412.672,603,413,146,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+microscopium,Microscopium,art/vellum/constellations/microscopium.webp,0,,61.9,33.2,633.856,339.968,634,340,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+microscopium,Microscopium,art/vellum/constellations/microscopium.webp,1,,61.4,73.1,628.736,748.544,629,749,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+microscopium,Microscopium,art/vellum/constellations/microscopium.webp,2,,38.1,60.7,390.144,621.568,390,622,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+microscopium,Microscopium,art/vellum/constellations/microscopium.webp,3,,39,26.9,399.36,275.456,399,275,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+microscopium,Microscopium,art/vellum/constellations/microscopium.webp,4,,52.7,27.1,539.648,277.504,540,278,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+monoceros,Monoceros,art/vellum/constellations/monoceros.webp,0,,30.2,76.8,309.248,786.432,309,786,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+monoceros,Monoceros,art/vellum/constellations/monoceros.webp,1,,11,58.7,112.64,601.088,113,601,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+monoceros,Monoceros,art/vellum/constellations/monoceros.webp,2,,50.1,51.7,513.024,529.408,513,529,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+monoceros,Monoceros,art/vellum/constellations/monoceros.webp,3,,79.4,69.6,813.056,712.704,813,713,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+monoceros,Monoceros,art/vellum/constellations/monoceros.webp,4,,89,67.6,911.36,692.224,911,692,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+monoceros,Monoceros,art/vellum/constellations/monoceros.webp,5,,66.5,43.8,680.96,448.512,681,449,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+monoceros,Monoceros,art/vellum/constellations/monoceros.webp,6,,82.9,37.8,848.896,387.072,849,387,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+monoceros,Monoceros,art/vellum/constellations/monoceros.webp,7,,76.7,30.3,785.408,310.272,785,310,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+monoceros,Monoceros,art/vellum/constellations/monoceros.webp,8,,71.1,23.2,728.064,237.568,728,238,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+musca,Musca,art/vellum/constellations/musca.webp,0,,63.4,40.2,649.216,411.648,649,412,146,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+musca,Musca,art/vellum/constellations/musca.webp,1,,51,43.6,522.24,446.464,522,446,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+musca,Musca,art/vellum/constellations/musca.webp,2,,44,48.2,450.56,493.568,451,494,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+musca,Musca,art/vellum/constellations/musca.webp,3,,40.5,44.3,414.72,453.632,415,454,146,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+musca,Musca,art/vellum/constellations/musca.webp,4,,36.6,58.2,374.784,595.968,375,596,146,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+musca,Musca,art/vellum/constellations/musca.webp,5,,45.8,59.8,468.992,612.352,469,612,146,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+norma,Norma,art/vellum/constellations/norma.webp,0,,56.1,40.3,574.464,412.672,574,413,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+norma,Norma,art/vellum/constellations/norma.webp,1,,42.2,49.7,432.128,508.928,432,509,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+norma,Norma,art/vellum/constellations/norma.webp,2,,47.3,59.7,484.352,611.328,484,611,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+norma,Norma,art/vellum/constellations/norma.webp,3,,57.8,56.2,591.872,575.488,592,575,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+octans,Octans,art/vellum/constellations/octans.webp,0,,69.9,75.8,715.776,776.192,716,776,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+octans,Octans,art/vellum/constellations/octans.webp,1,,30.1,42.5,308.224,435.2,308,435,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+octans,Octans,art/vellum/constellations/octans.webp,2,,36.1,24.2,369.664,247.808,370,248,156,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,0,,26.4,52.6,270.336,538.624,270,539,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,1,,30.9,29.4,316.416,301.056,316,301,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,2,,32.9,26,336.896,266.24,337,266,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,3,Rasalhague,36.8,11,376.832,112.64,377,113,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,4,,53.9,17,551.936,174.08,552,174,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,5,,66.2,30.7,677.888,314.368,678,314,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,6,,73.6,41.2,753.664,421.888,754,422,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,7,,71.7,42.9,734.208,439.296,734,439,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,8,,63.1,53.5,646.144,547.84,646,548,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,9,Sabik,48.4,62.8,495.616,643.072,496,643,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,10,,65.5,64.5,670.72,660.48,671,660,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,11,,67.2,67.9,688.128,695.296,688,695,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,12,,68.3,70.9,699.392,726.016,699,726,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,13,,67.5,77.1,691.2,789.504,691,790,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,14,,43.7,79.9,447.488,818.176,447,818,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ophiuchus,Ophiuchus,art/vellum/constellations/ophiuchus.webp,15,,41.9,89,429.056,911.36,429,911,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,0,,26.8,25.1,274.432,257.024,274,257,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,1,,35.4,11,362.496,112.64,362,113,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,2,,29.6,11.2,303.104,114.688,303,115,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,3,,23.9,26.5,244.736,271.36,245,271,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,4,,29.7,38.6,304.128,395.264,304,395,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,5,Betelgeuse,34.2,44.5,350.208,455.68,350,456,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,6,Bellatrix,53.4,47.3,546.816,484.352,547,484,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,7,,72.7,37.3,744.448,381.952,744,382,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,8,,70.6,59.2,722.944,606.208,723,606,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,9,,73.4,57.3,751.616,586.752,752,587,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,10,,75.2,49.1,770.048,502.784,770,503,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,11,,76.1,45.5,779.264,465.92,779,466,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,12,,75.5,40.5,773.12,414.72,773,415,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,13,,71.5,28.6,732.16,292.864,732,293,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,14,,66.3,23.8,678.912,243.712,679,244,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,15,,63.1,23.4,646.144,239.616,646,240,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,16,Rigel,60.3,85.1,617.472,871.424,617,871,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,17,,53.9,70,551.936,716.8,552,717,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,18,Mintaka,49,64.5,501.76,660.48,502,660,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,19,,47.1,38.1,482.304,390.144,482,390,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,20,Alnitak,43.3,68.8,443.392,704.512,443,705,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,21,Saiph,38.7,89,396.288,911.36,396,911,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+orion,Orion,art/vellum/constellations/orion.webp,22,Alnilam,46.2,66.9,473.088,685.056,473,685,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pavo,Pavo,art/vellum/constellations/pavo.webp,0,Peacock,24.8,23.3,253.952,238.592,254,239,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pavo,Pavo,art/vellum/constellations/pavo.webp,1,,25.8,57.1,264.192,584.704,264,585,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pavo,Pavo,art/vellum/constellations/pavo.webp,2,,38.1,54.1,390.144,553.984,390,554,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pavo,Pavo,art/vellum/constellations/pavo.webp,3,,66.6,40,681.984,409.6,682,410,144,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pavo,Pavo,art/vellum/constellations/pavo.webp,4,,78.7,40,805.888,409.6,806,410,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pavo,Pavo,art/vellum/constellations/pavo.webp,5,,82.2,48.8,841.728,499.712,842,500,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pavo,Pavo,art/vellum/constellations/pavo.webp,6,,89,55.3,911.36,566.272,911,566,144,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pavo,Pavo,art/vellum/constellations/pavo.webp,7,,64.6,72.1,661.504,738.304,662,738,144,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pavo,Pavo,art/vellum/constellations/pavo.webp,8,,44,76.7,450.56,785.408,451,785,144,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pavo,Pavo,art/vellum/constellations/pavo.webp,9,,11,60.1,112.64,615.424,113,615,144,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,0,,72.6,21.1,743.424,216.064,743,216,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,1,,57.8,28,591.872,286.72,592,287,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,2,Scheat,48,32.3,491.52,330.752,492,331,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,3,Alpheratz,17.7,27.2,181.248,278.528,181,279,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,4,,11,57.1,112.64,584.704,113,585,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,5,Markab,46.6,59.7,477.184,611.328,477,611,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,6,,55.9,66.4,572.416,679.936,572,680,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,7,,58.6,69.2,600.064,708.608,600,709,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,8,,75.4,78.9,772.096,807.936,772,808,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,9,Enif,89,70.2,911.36,718.848,911,719,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,10,,54.4,39.9,557.056,408.576,557,409,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,11,,56.1,42.1,574.464,431.104,574,431,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,12,,75.1,37.8,769.024,387.072,769,387,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pegasus,Pegasus,art/vellum/constellations/pegasus.webp,13,,85.8,36.3,878.592,371.712,879,372,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,0,,24.1,88,246.784,901.12,247,901,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,1,,17.2,88.8,176.128,909.312,176,909,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,2,,15.1,75.8,154.624,776.192,155,776,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,3,,17.2,62.3,176.128,637.952,176,638,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,4,,25.6,54.6,262.144,559.104,262,559,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,5,,27.9,37.9,285.696,388.096,286,388,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,6,,31.5,36.8,322.56,376.832,323,377,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,7,Mirfak,38,31.6,389.12,323.584,389,324,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,8,,47.5,19.5,486.4,199.68,486,200,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,9,,53.4,11.2,546.816,114.688,547,115,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,10,,52.8,21.5,540.672,220.16,541,220,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,11,,46,32.2,471.04,329.728,471,330,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,12,,46.5,47.5,476.16,486.4,476,486,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,13,Algol,47.8,60.1,489.472,615.424,489,615,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,14,,46.1,64.5,472.064,660.48,472,660,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,15,,50,66.8,512.0,684.032,512,684,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,16,,53.8,63.9,550.912,654.336,551,654,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,17,,53,59.5,542.72,609.28,543,609,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,18,,16.3,28.4,166.912,290.816,167,291,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,19,,11,34,112.64,348.16,113,348,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,20,,14,36.7,143.36,375.808,143,376,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,21,,59.1,32.3,605.184,330.752,605,331,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+perseus,Perseus,art/vellum/constellations/perseus.webp,22,,89,20.5,911.36,209.92,911,210,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+phoenix,Phoenix,art/vellum/constellations/phoenix.webp,0,Ankaa,67.2,25.2,688.128,258.048,688,258,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+phoenix,Phoenix,art/vellum/constellations/phoenix.webp,1,,38.9,41.4,398.336,423.936,398,424,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+phoenix,Phoenix,art/vellum/constellations/phoenix.webp,2,,22.7,29.1,232.448,297.984,232,298,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+phoenix,Phoenix,art/vellum/constellations/phoenix.webp,3,,23.1,51.7,236.544,529.408,237,529,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+phoenix,Phoenix,art/vellum/constellations/phoenix.webp,4,,38.5,74.8,394.24,765.952,394,766,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+phoenix,Phoenix,art/vellum/constellations/phoenix.webp,5,,77.3,40.1,791.552,410.624,792,411,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pictor,Pictor,art/vellum/constellations/pictor.webp,0,,34.6,71.8,354.304,735.232,354,735,149,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pictor,Pictor,art/vellum/constellations/pictor.webp,1,,62.7,48,642.048,491.52,642,492,150,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pictor,Pictor,art/vellum/constellations/pictor.webp,2,,65.4,28.2,669.696,288.768,670,289,150,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,0,,33.5,34.7,402.0,416.4,402,416,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,1,,34.8,25,417.6,300.0,418,300,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,2,,31.5,29.8,378.0,357.6,378,358,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,3,,34.1,41,409.2,492.0,409,492,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,4,Kullat Nunu,25.4,50.6,304.8,607.2,305,607,126,on,False,0,0.0,0.0,0.0,0.06872,0.0,0.0,0.0,0.82462
+pisces,Pisces,art/vellum/zodiac/pisces.webp,5,,18.9,61.1,226.8,733.2,227,733,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,6,Alrescha,11,72.1,132.0,865.2,132,865,129,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,7,,14.8,71.5,177.6,858.0,178,858,58,on,False,0,0.0,0.0,0.25221,2.23165,0.0,0.0,3.02655,26.77984
+pisces,Pisces,art/vellum/zodiac/pisces.webp,8,,20.3,67.7,243.6,812.4,244,812,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,9,,25.3,66.7,303.6,800.4,304,800,110,on,False,0,0.0,0.0,0.0,0.12134,0.0,0.0,0.0,1.45602
+pisces,Pisces,art/vellum/zodiac/pisces.webp,10,,32.5,64.4,390.0,772.8,390,773,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,11,,37.1,63.9,445.2,766.8,445,767,135,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,12,,43.2,64.5,518.4,774.0,518,774,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,13,,64.4,65.6,772.8,787.2,773,787,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,14,,72.9,67.5,874.8,810.0,875,810,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,15,,78.1,66,937.2,792.0,937,792,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,16,,81.5,67.6,978.0,811.2,978,811,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,17,,83.1,71.3,997.2,855.6,997,856,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,18,,78.9,75,946.8,900.0,947,900,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,19,,72.2,74.3,866.4,891.6,866,892,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,20,,70.2,71.3,842.4,855.6,842,856,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pisces,Pisces,art/vellum/zodiac/pisces.webp,21,,89,70,1068.0,840.0,1068,840,159,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+piscisaustrinus,Piscis Austrinus,art/vellum/constellations/piscisaustrinus.webp,0,,33.9,37.5,347.136,384.0,347,384,151,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+piscisaustrinus,Piscis Austrinus,art/vellum/constellations/piscisaustrinus.webp,1,Fomalhaut,19.8,48.3,202.752,494.592,203,495,151,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+piscisaustrinus,Piscis Austrinus,art/vellum/constellations/piscisaustrinus.webp,2,,22,59.6,225.28,610.304,225,610,151,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+piscisaustrinus,Piscis Austrinus,art/vellum/constellations/piscisaustrinus.webp,3,,24.9,60.7,254.976,621.568,255,622,151,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+piscisaustrinus,Piscis Austrinus,art/vellum/constellations/piscisaustrinus.webp,4,,42.1,58.1,431.104,594.944,431,595,151,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+piscisaustrinus,Piscis Austrinus,art/vellum/constellations/piscisaustrinus.webp,5,,61,60.9,624.64,623.616,625,624,151,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+piscisaustrinus,Piscis Austrinus,art/vellum/constellations/piscisaustrinus.webp,6,,80.2,62.5,821.248,640.0,821,640,151,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+piscisaustrinus,Piscis Austrinus,art/vellum/constellations/piscisaustrinus.webp,7,,78.7,53.9,805.888,551.936,806,552,151,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,0,,77.8,78.6,796.672,804.864,797,805,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,1,,56.2,56.4,575.488,577.536,575,578,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,2,,45.2,28.3,462.848,289.792,463,290,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,3,,42.9,23.3,439.296,238.592,439,239,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,4,,35.4,17.2,362.496,176.128,362,176,152,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,5,,29.8,11,305.152,112.64,305,113,152,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,6,,22.2,15.8,227.328,161.792,227,162,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,7,Naos,27.4,65.4,280.576,669.696,281,670,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,8,,25.5,89,261.12,911.36,261,911,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,9,,36.3,20.6,371.712,210.944,372,211,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+puppis,Puppis,art/vellum/constellations/puppis.webp,10,,39.4,30.1,403.456,308.224,403,308,153,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pyxis,Pyxis,art/vellum/constellations/pyxis.webp,0,Naos,68.5,74.4,701.44,761.856,701,762,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pyxis,Pyxis,art/vellum/constellations/pyxis.webp,1,,40.9,55.1,418.816,564.224,419,564,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pyxis,Pyxis,art/vellum/constellations/pyxis.webp,2,,38,46.8,389.12,479.232,389,479,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pyxis,Pyxis,art/vellum/constellations/pyxis.webp,3,,31.5,25.6,322.56,262.144,323,262,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+reticulum,Reticulum,art/vellum/constellations/reticulum.webp,0,,44.3,51.5,453.632,527.36,454,527,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+reticulum,Reticulum,art/vellum/constellations/reticulum.webp,1,,42.8,39.2,438.272,401.408,438,401,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+reticulum,Reticulum,art/vellum/constellations/reticulum.webp,2,,51.5,47.2,527.36,483.328,527,483,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+reticulum,Reticulum,art/vellum/constellations/reticulum.webp,3,,57.2,60.8,585.728,622.592,586,623,155,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagitta,Sagitta,art/vellum/constellations/sagitta.webp,0,Sham,58.6,51.9,600.064,531.456,600,531,169,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagitta,Sagitta,art/vellum/constellations/sagitta.webp,1,,51.8,49.9,530.432,510.976,530,511,170,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagitta,Sagitta,art/vellum/constellations/sagitta.webp,2,,41.4,46,423.936,471.04,424,471,170,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagitta,Sagitta,art/vellum/constellations/sagitta.webp,3,,57.7,54,590.848,552.96,591,553,170,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,0,,74.2,68.9,890.4,826.8,890,827,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,1,Kaus Australis,71.2,62.1,854.4,745.2,854,745,115,on,False,0,0.0,0.0,0.0,1.08333,0.0,0.0,0.0,13.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,2,,74.1,49.8,889.2,597.6,889,598,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,3,,70.9,37.5,850.8,450.0,851,450,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,4,,80.8,26.3,969.6,315.6,970,316,136,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,5,,39.5,89,474.0,1068.0,474,1068,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,6,,38.4,78.4,460.8,940.8,461,941,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,7,Ascella,49.6,48.8,595.2,585.6,595,586,116,on,False,0,0.0,0.0,0.0,0.55403,0.0,0.0,0.0,6.64831
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,8,,59.8,41.2,717.6,494.4,718,494,103,on,False,0,0.0,0.0,0.0,1.00733,0.0,0.0,0.0,12.08801
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,9,,22.4,83.3,268.8,999.6,269,1000,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,10,,17.7,65.5,212.4,786.0,212,786,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,11,,17.1,40.7,205.2,488.4,205,488,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,12,,28.5,35.9,342.0,430.8,342,431,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,13,,35.6,34.5,427.2,414.0,427,414,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,14,,41.6,36.3,499.2,435.6,499,436,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,15,Nunki,54.1,39.1,649.2,469.2,649,469,116,on,False,0,0.0,0.0,0.0,0.56691,0.0,0.0,0.0,6.80294
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,16,,82.9,52.4,994.8,628.8,995,629,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,17,,47,42.8,564.0,513.6,564,514,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,18,,48.3,26.7,579.6,320.4,580,320,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,19,,45.1,24.7,541.2,296.4,541,296,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,20,,39.9,19.2,478.8,230.4,479,230,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,21,,37.2,16.2,446.4,194.4,446,194,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,22,,37,11,444.0,132.0,444,132,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,23,,52.7,25,632.4,300.0,632,300,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sagittarius,Sagittarius,art/vellum/zodiac/sagittarius.webp,24,,54.9,29.5,658.8,354.0,659,354,129,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,0,,87.5,32.8,1050.0,393.6,1050,394,149,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,1,Dschubba,87.6,20.9,1051.2,250.8,1051,251,123,on,False,0,0.0,0.0,0.0,0.23393,0.0,0.0,0.0,2.80713
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,2,,84.4,11,1012.8,132.0,1013,132,149,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,3,,70.8,29.6,849.6,355.2,850,355,120,on,False,0,0.0,0.0,0.0,0.35158,0.0,0.0,0.0,4.219
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,4,Antares,64.4,32.1,772.8,385.2,773,385,122,on,False,0,0.0,0.0,0.0,0.23393,0.0,0.0,0.0,2.80713
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,5,,59.4,37.9,712.8,454.8,713,455,149,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,6,,49,58,588.0,696.0,588,696,149,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,7,,47.9,70.5,574.8,846.0,575,846,149,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,8,,46.4,84.9,556.8,1018.8,557,1019,149,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,9,,35.7,88.3,428.4,1059.6,428,1060,148,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,10,Sargas,20.2,89,242.4,1068.0,242,1068,123,on,False,0,0.0,0.0,0.0,0.26034,0.0,0.0,0.0,3.1241
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,11,,12.4,80.3,148.8,963.6,149,964,149,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,12,Girtab,15.2,76.2,182.4,914.4,182,914,123,on,False,0,0.0,0.0,0.0,0.28284,0.0,0.0,0.0,3.39411
+scorpius,Scorpius,art/vellum/zodiac/scorpius.webp,13,Shaula,20.2,69,242.4,828.0,242,828,122,on,False,0,0.0,0.0,0.0,0.28333,0.0,0.0,0.0,3.4
+sculptor,Sculptor,art/vellum/constellations/sculptor.webp,0,,11,40.2,112.64,411.648,113,412,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sculptor,Sculptor,art/vellum/constellations/sculptor.webp,1,,66.2,32.2,677.888,329.728,678,330,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sculptor,Sculptor,art/vellum/constellations/sculptor.webp,2,,89,49.3,911.36,504.832,911,505,142,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sculptor,Sculptor,art/vellum/constellations/sculptor.webp,3,,77.1,67.8,789.504,694.272,790,694,143,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scutum,Scutum,art/vellum/constellations/scutum.webp,0,,53,44.5,542.72,455.68,543,456,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scutum,Scutum,art/vellum/constellations/scutum.webp,1,,41.4,30.8,423.936,315.392,424,315,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scutum,Scutum,art/vellum/constellations/scutum.webp,2,,46.2,47.6,473.088,487.424,473,487,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scutum,Scutum,art/vellum/constellations/scutum.webp,3,,58.6,69.2,600.064,708.608,600,709,147,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,0,,84.3,29.2,863.232,299.008,863,299,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,1,,85.8,22.4,878.592,229.376,879,229,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,2,,83.2,24.9,851.968,254.976,852,255,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,3,,80.5,29,824.32,296.96,824,297,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,4,,89,36.7,911.36,375.808,911,376,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,5,,85.5,43.2,875.52,442.368,876,442,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,6,,83.1,46.3,850.944,474.112,851,474,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,7,,74.1,58.9,758.784,603.136,759,603,154,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,8,Sabik,52.7,77.6,539.648,794.624,540,795,154,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,9,,42.4,77.3,434.176,791.552,434,792,154,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,10,,33.9,68.6,347.136,702.464,347,702,154,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,11,,32.3,66.1,330.752,676.864,331,677,154,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,12,,25,57.7,256.0,590.848,256,591,153,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+serpens,Serpens,art/vellum/constellations/serpens.webp,13,,11,45.9,112.64,470.016,113,470,152,on,False,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sextans,Sextans,art/vellum/constellations/sextans.webp,0,,53.5,34.9,547.84,357.376,548,357,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sextans,Sextans,art/vellum/constellations/sextans.webp,1,,68.3,65.1,699.392,666.624,699,667,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sextans,Sextans,art/vellum/constellations/sextans.webp,2,,32.5,44.1,332.8,451.584,333,452,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sextans,Sextans,art/vellum/constellations/sextans.webp,3,,31.7,35.9,324.608,367.616,325,368,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+taurus,Taurus,art/vellum/zodiac/taurus.webp,0,,11,32.5,132.0,390.0,132,390,122,on,False,0,0.0,0.0,0.0,0.58333,0.0,0.0,0.0,7.0
+taurus,Taurus,art/vellum/zodiac/taurus.webp,1,Aldebaran,46.3,46.2,555.6,554.4,556,554,109,on,False,0,0.0,0.0,0.0,1.13382,0.0,0.0,0.0,13.60588
+taurus,Taurus,art/vellum/zodiac/taurus.webp,2,,50.5,47.8,606.0,573.6,606,574,83,on,False,0,0.0,0.0,0.0,2.03333,0.0,0.0,0.0,24.4
+taurus,Taurus,art/vellum/zodiac/taurus.webp,3,,55.7,48.4,668.4,580.8,668,581,101,on,False,0,0.0,0.0,0.0,1.43372,0.0,0.0,0.0,17.20465
+taurus,Taurus,art/vellum/zodiac/taurus.webp,4,,53.9,43.8,646.8,525.6,647,526,103,on,False,0,0.0,0.0,0.0,1.37032,0.0,0.0,0.0,16.44384
+taurus,Taurus,art/vellum/zodiac/taurus.webp,5,,50.6,39.7,607.2,476.4,607,476,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+taurus,Taurus,art/vellum/zodiac/taurus.webp,6,Elnath,19.5,14.6,234.0,175.2,234,175,98,on,False,0,0.0,0.0,0.0,6.10728,0.0,0.0,0.0,73.28738
+taurus,Taurus,art/vellum/zodiac/taurus.webp,7,,67.1,56,805.2,672.0,805,672,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+taurus,Taurus,art/vellum/zodiac/taurus.webp,8,,87.5,62.1,1050.0,745.2,1050,745,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+taurus,Taurus,art/vellum/zodiac/taurus.webp,9,,65.8,71.9,789.6,862.8,790,863,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+taurus,Taurus,art/vellum/zodiac/taurus.webp,10,,89,63.8,1068.0,765.6,1068,766,134,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+taurus,Taurus,art/vellum/zodiac/taurus.webp,11,,82.3,85.4,987.6,1024.8,988,1025,130,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+telescopium,Telescopium,art/vellum/constellations/telescopium.webp,0,,55.8,44,571.392,450.56,571,451,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+telescopium,Telescopium,art/vellum/constellations/telescopium.webp,1,,45.2,43.9,462.848,449.536,463,450,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+telescopium,Telescopium,art/vellum/constellations/telescopium.webp,2,,44.2,56.1,452.608,574.464,453,574,157,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+triangulum,Triangulum,art/vellum/constellations/triangulum.webp,0,Mothallah,60.1,60.5,615.424,619.52,615,620,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+triangulum,Triangulum,art/vellum/constellations/triangulum.webp,1,,46.3,39.5,474.112,404.48,474,404,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+triangulum,Triangulum,art/vellum/constellations/triangulum.webp,2,,39.9,43.9,408.576,449.536,409,450,165,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+triangulumaustrale,Triangulum Australe,art/vellum/constellations/triangulumaustrale.webp,0,Atria,34.3,61.7,351.232,631.808,351,632,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+triangulumaustrale,Triangulum Australe,art/vellum/constellations/triangulumaustrale.webp,1,,53.3,38.3,545.792,392.192,546,392,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+triangulumaustrale,Triangulum Australe,art/vellum/constellations/triangulumaustrale.webp,2,,65.7,59.9,672.768,613.376,673,613,158,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+tucana,Tucana,art/vellum/constellations/tucana.webp,0,,80.6,47.5,825.344,486.4,825,486,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+tucana,Tucana,art/vellum/constellations/tucana.webp,1,,52.7,35.3,539.648,361.472,540,361,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+tucana,Tucana,art/vellum/constellations/tucana.webp,2,,19.4,57.2,198.656,585.728,199,586,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+tucana,Tucana,art/vellum/constellations/tucana.webp,3,,25.9,63.4,265.216,649.216,265,649,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+tucana,Tucana,art/vellum/constellations/tucana.webp,4,,34.5,64.7,353.28,662.528,353,663,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+tucana,Tucana,art/vellum/constellations/tucana.webp,5,,72.2,64.4,739.328,659.456,739,659,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,0,,38.4,32.7,393.216,334.848,393,335,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,1,Dubhe,55,27.4,563.2,280.576,563,281,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,2,Merak,55.1,36.5,564.224,373.76,564,374,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,3,Phecda,42.1,39.5,431.104,404.48,431,404,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,4,Alioth,29.1,31.2,297.984,319.488,298,319,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,5,Mizar,21.8,29.4,223.232,301.056,223,301,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,6,Alkaid,11,34.4,112.64,352.256,113,352,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,7,,42.2,49.8,432.128,509.952,432,510,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,8,,48.1,76,492.544,778.24,493,778,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,9,,48,78.7,491.52,805.888,492,806,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,10,,52.3,56.6,535.552,579.584,536,580,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,11,,67.1,61.3,687.104,627.712,687,628,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,12,,68.5,58.7,701.44,601.088,701,601,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,13,,72.7,22.7,744.448,232.448,744,232,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,14,,85.8,21.3,878.592,218.112,879,218,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,15,,70.6,30.4,722.944,311.296,723,311,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,16,,72.3,38.8,740.352,397.312,740,397,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,17,,78.1,41.5,799.744,424.96,800,425,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,18,,89,44.3,911.36,453.632,911,454,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursamajor,Ursa Major,art/vellum/constellations/ursamajor.webp,19,,88.4,46.2,905.216,473.088,905,473,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursaminor,Ursa Minor,art/vellum/constellations/ursaminor.webp,0,,47.1,63.8,482.304,653.312,482,653,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursaminor,Ursa Minor,art/vellum/constellations/ursaminor.webp,1,,39.1,71.2,400.384,729.088,400,729,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursaminor,Ursa Minor,art/vellum/constellations/ursaminor.webp,2,,54.4,86.7,557.056,887.808,557,888,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursaminor,Ursa Minor,art/vellum/constellations/ursaminor.webp,3,Kochab,61.3,76.3,627.712,781.312,628,781,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursaminor,Ursa Minor,art/vellum/constellations/ursaminor.webp,4,,38.7,46.2,396.288,473.088,396,473,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursaminor,Ursa Minor,art/vellum/constellations/ursaminor.webp,5,,40.8,28.1,417.792,287.744,418,288,140,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ursaminor,Ursa Minor,art/vellum/constellations/ursaminor.webp,6,Polaris,45.8,13.3,468.992,136.192,469,136,141,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vela,Vela,art/vellum/constellations/vela.webp,0,,68,72.2,696.32,739.328,696,739,150,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vela,Vela,art/vellum/constellations/vela.webp,1,,51.7,71.6,529.408,733.184,529,733,150,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vela,Vela,art/vellum/constellations/vela.webp,2,,36.6,70.8,374.784,724.992,375,725,150,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vela,Vela,art/vellum/constellations/vela.webp,3,,11,59.6,112.64,610.304,113,610,150,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vela,Vela,art/vellum/constellations/vela.webp,4,,23.3,34.6,238.592,354.304,239,354,150,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vela,Vela,art/vellum/constellations/vela.webp,5,,47.9,27.8,490.496,284.672,490,285,150,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vela,Vela,art/vellum/constellations/vela.webp,6,Suhail,60.3,37.2,617.472,380.928,617,381,150,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vela,Vela,art/vellum/constellations/vela.webp,7,,89,53.8,911.36,550.912,911,551,150,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,0,,89,38.2,1068.0,458.4,1068,458,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,1,,87,46.7,1044.0,560.4,1044,560,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,2,,74.2,51,890.4,612.0,890,612,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,3,,64.8,52.3,777.6,627.6,778,628,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,4,,52.7,59.3,632.4,711.6,632,712,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,5,Spica,46.2,69,554.4,828.0,554,828,114,on,False,0,0.0,0.0,0.0,0.78333,0.0,0.0,0.0,9.4
+virgo,Virgo,art/vellum/zodiac/virgo.webp,6,,24.4,60.3,292.8,723.6,293,724,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,7,,12.5,59.9,150.0,718.8,150,719,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,8,,55.9,31,670.8,372.0,671,372,138,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,9,,58.8,44,705.6,528.0,706,528,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,10,,42.1,50.9,505.2,610.8,505,611,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,11,,30.5,47.2,366.0,566.4,366,566,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+virgo,Virgo,art/vellum/zodiac/virgo.webp,12,,11,46.5,132.0,558.0,132,558,139,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volans,Volans,art/vellum/constellations/volans.webp,0,,29.7,44.1,304.128,451.584,304,452,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volans,Volans,art/vellum/constellations/volans.webp,1,,43.8,40.7,448.512,416.768,449,417,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volans,Volans,art/vellum/constellations/volans.webp,2,,51,50,522.24,512.0,522,512,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volans,Volans,art/vellum/constellations/volans.webp,3,,69.5,49,711.68,501.76,712,502,144,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volans,Volans,art/vellum/constellations/volans.webp,4,,70.3,59.3,719.872,607.232,720,607,144,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vulpecula,Vulpecula,art/vellum/constellations/vulpecula.webp,0,,76.4,62.5,782.336,640.0,782,640,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vulpecula,Vulpecula,art/vellum/constellations/vulpecula.webp,1,Lucida Anseris,64.6,50.2,661.504,514.048,662,514,144,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vulpecula,Vulpecula,art/vellum/constellations/vulpecula.webp,2,,42.7,52.7,437.248,539.648,437,540,144,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vulpecula,Vulpecula,art/vellum/constellations/vulpecula.webp,3,,36.2,38.3,370.688,392.192,371,392,145,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+vulpecula,Vulpecula,art/vellum/constellations/vulpecula.webp,4,,23.6,37.5,241.664,384.0,242,384,144,on,False,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

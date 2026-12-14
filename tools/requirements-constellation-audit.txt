@@ -1,0 +1,4 @@
+# Runtime used for the checked-in audit. Python 3.10+ and Node.js are required.
+Pillow>=10.0,<14
+numpy>=1.24,<3
+scipy>=1.10,<2
