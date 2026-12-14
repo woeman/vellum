@@ -27,6 +27,7 @@ No source text, retelling, translation, artwork or other external content was im
 5. **Clear home navigation.** The former Tonight tab is Home. The masthead returns home. The discovery seal no longer promises a complete story when it may show an overview. The three wing descriptions expose useful content counts.
 6. **Basic keyboard and touch improvements.** Skip-to-content works without changing the hash route. Main navigation exposes its current page. Decorative nav symbols are hidden from screen readers. Chips, back links and disclosure summaries have a 44-pixel minimum height, and focus indicators account for both parchment and night themes.
 7. **Accurate metadata and README.** Removed obsolete claims about 57 myths, 12 regions and a finished illustrated Greek comic.
+8. **Fixed observed phone overflow.** The preview exposed overflowing Bible shelf labels and oversized continent images. Shelf groups now wrap into readable two-column blocks on narrow screens, and continent art matches its horizontal margins. The preview frame uses a content-box width so its stated 360/390/430-pixel widths match the actual inner viewport.
 
 This is a foundation and clarity pass, not the complete navigation or scripture-reader overhaul described below.
 
