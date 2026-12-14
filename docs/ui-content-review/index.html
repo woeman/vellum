@@ -48,10 +48,10 @@
 <button type="button" data-width="390" aria-pressed="true">390</button>
 <button type="button" data-width="430" aria-pressed="false">430</button>
 </div></div>
-<a id="open-page" href="../../#/" target="_blank" rel="noopener">Open selected page</a>
+<a id="open-page" href="../../?review=8faa1fa#/" target="_blank" rel="noopener">Open selected page</a>
 </div>
 <p id="preview-status" class="muted" role="status">390 × 844 CSS pixels · Home</p>
-<div class="frame-wrap"><iframe class="frame" id="app-preview" src="../../#/" title="Vellum responsive layout preview" width="390" height="844"></iframe></div>
+<div class="frame-wrap"><iframe class="frame" id="app-preview" src="../../?review=8faa1fa#/" title="Vellum responsive layout preview" width="390" height="844"></iframe></div>
 <h2>The next overhaul</h2>
 <ol>
 <li><strong>Find and choose:</strong> useful home hierarchy, collection search, Read now as the first Myths view, clear status filters and retained back-to-results context.</li>
@@ -69,7 +69,7 @@
   let width = 390;
   const describe = () => { status.textContent = width + ' × 844 CSS pixels · ' + page.options[page.selectedIndex].text; };
   page.addEventListener('change', () => {
-    const target = '../../' + page.value;
+    const target = '../../?review=8faa1fa' + page.value;
     frame.src = target; open.href = target; describe();
   });
   document.querySelectorAll('[data-width]').forEach(button => button.addEventListener('click', () => {
