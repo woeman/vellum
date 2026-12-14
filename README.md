@@ -2,11 +2,11 @@
 
 *An almanac of the old world.* A phone-first web app with three wings:
 
-- **Sacred Texts**: how the Bible, Tanakh, Quran, Vedas, Gita, Pali Canon, Tao Te Ching, Confucian Classics, Guru Granth Sahib, Avesta and Kojiki are built, with structure maps and a timeline. Descriptive and neutral.
-- **Myths & Folklore**: a graphic-novel reader (starting with *Prometheus and the Stolen Fire*) and an index of 57 myths across 12 regions.
+- **Sacred Texts**: guides to the Bible, Tanakh, Quran, Vedas, Gita, Pali Canon, Tao Te Ching, Confucian Classics, Guru Granth Sahib, Avesta, Kojiki and Haitian Vodou. Structure maps and a timeline are available; full scripture readers are not yet installed.
+- **Myths & Folklore**: a regional atlas with readable prose retellings and summaries of planned stories. Availability counts distinguish those states. The comic reader exists, but the first comic's panel artwork is not yet installed.
 - **The Heavens**: all 88 constellations, grouped as the twelve star signs, Ptolemy's constellations and the modern ones, charted from real star positions on a night sky, with their myths and notes for the Sydney sky, plus how astronomy and astrology parted ways.
 
-The **Tonight** tab has one wax-seal button: one short story for tonight, the same all day, with "Another" if you want more.
+The **Home** tab has a wax-seal discovery button, choosing from myth summaries, constellation descriptions and sacred-text overviews, with "Another" if you want more.
 
 Plain HTML, CSS and JavaScript. No build step.
 
@@ -42,3 +42,9 @@ Prompts for ChatGPT, Gemini and Grok are in `docs/prompts.md`. New pictures and 
 The [constellation audit](docs/constellation-audit/index.html) includes annotated contact sheets for all 88 installed drawings, an [exception report](docs/constellation-audit/exception-report.md), per-star measurements and publication evidence. Drawings are visible by default in the Heavens wing; readers can hide them with the shared Drawing control.
 
 To repeat the alpha-mask alignment audit, install `tools/requirements-constellation-audit.txt`, then run `python tools/audit-constellation-drawings.py --self-test` and `python tools/audit-constellation-drawings.py --strict`. Python 3.10+ and Node.js are required. The validator preserves the full canvas, checks all figure-star centres, and separately examines orientation, Serpens and narrow instruments. It writes only audit outputs.
+
+The read-only [automatic audit](tools/README-constellation-audit.md) also checks relevant changes in GitHub Actions and audits converted drawings after Drop-ins completes. Gallery drawings load as their cards approach the viewport; individual charts retain their full-resolution artwork.
+
+## Interface and content review
+
+The [interface review and responsive preview](docs/ui-content-review/index.html), [overhaul plan](docs/ui-content-review/ui-review.md) and [complete content inventory](docs/ui-content-review/content-inventory.md) distinguish readable source material from summaries, illustrations and planned content. The review does not import any new texts or artwork.
