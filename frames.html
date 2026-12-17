@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>frames</title>
+<style>body{margin:0;display:flex;gap:6px;background:#888;align-items:flex-start}iframe{border:0;background:#fff;height:860px}</style>
+<script>
+const q=new URLSearchParams(location.search), src=q.get('src')||'', w=(q.get('w')||'360').split(',');
+document.write(w.map(x=>`<iframe width="${x}" src="${src}"></iframe>`).join(''));
+</script>
