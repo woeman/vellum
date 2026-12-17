@@ -10,6 +10,18 @@
   const storyCount = () => REGIONS.reduce((n, r) => n + r.stories.length, 0);
   const readableCount = () => REGIONS.reduce((n, r) => n + readableStories(r.stories), 0);
   const scrollBehaviour = () => window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  const R = window.VellumReading, S = window.VellumSearch;
+  // a search box at the top of a list; it keeps its query when you come back from a result
+  function collectionSearch(scope, opts) {
+    const host = $view.querySelector(".collection-search");
+    if (!host || !S) return null;
+    const back = R ? R.returning(location.hash || "#/") : null;
+    let q = back && back.state && back.state.q;
+    if (!q && scope === "all") { try { q = JSON.parse(sessionStorage.getItem("vellum-q-all") || "null"); sessionStorage.removeItem("vellum-q-all"); } catch (e) {} }
+    const box = S.mount(host, Object.assign({ scope, query: q || "", hide: [...$view.querySelectorAll(".collection-body, .modes")] }, opts));
+    if (R) R.listShown(opts.listLabel, () => ({ label: box.label() || opts.listLabel, state: Object.assign({ q: box.query() }, opts.state ? opts.state() : {}) }));
+    return box;
+  }
   document.querySelector(".skip-link")?.addEventListener("click", event => {
     event.preventDefault();
     $view.focus();
@@ -70,23 +82,51 @@
     const skyQ = drifted
       ? `The Sun is in <b>${esc(sunIn)}</b>. Why does the zodiac say <b>${esc(sign)}</b>?`
       : `The Sun is in <b>${esc(sunIn)}</b>, and for now the zodiac agrees. Why do the two usually differ?`;
-    let html = `
-      <div class="seal-wrap">
-        <button class="seal" id="seal">Discover<small>something tonight</small></button>
-      </div>
-      <div id="story"></div>
-      <h2 class="cover-label">The three wings</h2>
-      <nav class="wings" aria-label="The three wings">
-        ${wing("#/texts", "art/wings/texts.webp", "¶", "Sacred Texts", TEXTS.length + " guides to texts and traditions")}
-        ${wing("#/myths", "art/wings/myths.webp", "⚔︎", "Myths &amp; Folklore", readableCount() + " retellings to read")}
-        ${wing("#/heavens", "art/wings/heavens.webp", "✶", "The Heavens", CONSTELLATIONS.length + " illustrated star charts")}
-      </nav>
-      <a class="sky-note" href="#/heavens/astro">
-        <span class="sky-kicker">The sky today</span>
-        <span class="sky-q">${skyQ}</span>
-        <span class="sky-go">Find out →</span>
-      </a>`;
-    $view.innerHTML = html;
+    const saved = R ? R.savedList().length : 0;
+    $view.innerHTML = `
+      <div class="collection-search home-search"></div>
+      <div class="collection-body">
+        ${R ? R.continueHTML() : ""}
+        <div id="today-read"></div>
+        <h2 class="cover-label">The three wings</h2>
+        <nav class="wings" aria-label="The three wings">
+          ${wing("#/texts", "art/wings/texts.webp", "¶", "Sacred Texts", TEXTS.length + " guides to texts and traditions")}
+          ${wing("#/myths", "art/wings/myths.webp", "⚔︎", "Myths &amp; Folklore", readableCount() + " retellings to read")}
+          ${wing("#/heavens", "art/wings/heavens.webp", "✶", "The Heavens", CONSTELLATIONS.length + " illustrated star charts")}
+        </nav>
+        <p class="home-links"><a href="#/saved">${saved ? "Saved (" + saved + ") and recent" : "Saved and recent"}</a></p>
+        <div class="seal-wrap">
+          <button class="seal" id="seal">Discover<small>a surprise</small></button>
+          <p class="small seal-note">A random story, star or text from anywhere in Vellum.</p>
+        </div>
+        <div id="story"></div>
+        <a class="sky-note" href="#/heavens/astro">
+          <span class="sky-kicker">The sky today</span>
+          <span class="sky-q">${skyQ}</span>
+          <span class="sky-go">Find out →</span>
+        </a>
+      </div>`;
+    // today's reading: always a story you can read now
+    const showToday = off => {
+      const pick = R && R.dailyPick(off);
+      const host = document.getElementById("today-read");
+      if (!pick || !host) return;
+      host.innerHTML = `
+        <div class="story-card today-card">
+          <div class="kind">Today's reading · ${esc(pick.sub)}</div>
+          <div class="title">${esc(pick.title)}</div>
+          <p>${esc(pick.summary)}</p>
+          <div class="actions">
+            <a class="btn primary" href="${pick.href}">Read the story${pick.words ? " · " + R.timeLabel(pick.words) : ""}</a>
+            <button class="btn" id="today-next">Another story</button>
+          </div>
+        </div>`;
+      document.getElementById("today-next").onclick = () => {
+        const n = Number(store.get("vellum-today") || 0) + 1;
+        store.set("vellum-today", n); showToday(n);
+      };
+    };
+    showToday(Number(store.get("vellum-today") || 0));
     const show = (off) => {
       const s = POOL[dailyIndex(off)];
       document.getElementById("story").innerHTML = `
@@ -110,6 +150,7 @@
       document.getElementById("story").scrollIntoView({ behavior: scrollBehaviour(), block: "start" });
     };
     if (opened) show(offset);
+    collectionSearch("all", { placeholder: "Search stories, traditions, stars, texts", label: "Search Vellum", listLabel: "Home" });
   }
 
   function viewTexts() {
@@ -119,6 +160,8 @@
     $view.innerHTML = `
       <h2>Sacred Texts</h2>
       <p class="lede">How the great scriptures are built: their parts, languages and ages. Described as each tradition and scholars describe them, without taking sides.</p>
+      <div class="collection-search"></div>
+      <div class="collection-body">
       <div class="availability-note"><strong>Guides and overviews</strong>These pages explain the texts and traditions. Full scriptures and chapter reading are not yet available in Vellum.</div>
       ${TEXTS.map(t => `
         <a class="card link" href="#/texts/${t.id}">
@@ -136,7 +179,9 @@
             <div class="tl-track"><div class="tl-bar" style="left:${pct(r.from)}%;width:${Math.max(1.2, (r.to - r.from) / span * 100).toFixed(2)}%"></div></div>
           </div>`).join("")}
         <div class="tl-axis"><div></div><div><span>1600 BCE</span><span>1 CE</span><span>1800</span></div></div>
+      </div>
       </div>`;
+    collectionSearch("texts", { placeholder: "Search the text guides", label: "Search sacred texts", listLabel: "All texts" });
   }
 
   function structureHTML(t) {
@@ -207,10 +252,12 @@
     document.body.classList.remove("night");
     const t = TEXTS.find(x => x.id === id);
     if (!t) return viewTexts();
+    const item = { key: "text:" + t.id, kind: t.id === "vodou" ? "Tradition guide" : "Text guide", title: t.name, sub: "Sacred texts", href: "#/texts/" + t.id };
     $view.innerHTML = `
-      <a class="back" href="#/texts">‹ All texts</a>
+      ${R ? R.backLink("#/texts", "All texts") : `<a class="back" href="#/texts">‹ All texts</a>`}
       ${art("art/texts/" + t.id + ".webp", "hero")}
       <h2>${esc(t.name)}</h2>
+      ${R ? R.bar(item) : ""}
       <p class="lede">${esc(t.oneLine)}</p>
       <div class="availability-note"><strong>${t.id === "vodou" ? "Tradition guide" : "Overview only"}</strong>${t.id === "vodou" ? "Explore this living tradition below. It has no single canonical book; the groups and names are a guide, not a scripture index." : "Explore its background and structure below. Full-text reading is not yet available; the book and chapter labels describe the contents."}</div>
       <dl class="facts-dl">
@@ -223,16 +270,41 @@
       <h3>Worth knowing</h3>
       <ul class="facts">${t.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
       ${agoraHTML("texts/" + t.id)}`;
+    if (R) R.attach(item, null);
+  }
+
+  // Myths has three ways in: Read now (the default), Traditions (the atlas, with an optional globe) and Echoes
+  function mythsHead(mode) {
+    const tab = (id, href, label) => `<a class="mode${id === mode ? " on" : ""}" href="${href}"${id === mode ? ' aria-current="page"' : ""}>${label}</a>`;
+    return `
+      <h2>Myths &amp; Folklore</h2>
+      <p class="availability-count"><strong>${readableCount()} stories to read</strong> · ${storyCount() - readableCount()} summaries only · ${REGIONS.length} traditions</p>
+      <div class="collection-search"></div>
+      <nav class="modes" aria-label="Ways to browse myths">${tab("now", "#/myths", "Read now")}${tab("traditions", "#/traditions", "Traditions")}${tab("echoes", "#/echoes", "Echoes")}</nav>`;
   }
 
   function viewMyths() {
     document.body.classList.remove("night");
-    $view.innerHTML = `
-      <h2>Myths &amp; Folklore</h2>
-      <p class="lede">A world atlas of myth, part of the world by part of the world. Read available retellings or explore summaries of stories still to come.</p>
-      <p class="availability-count"><strong>${readableCount()} readable retellings</strong> · ${storyCount() - readableCount()} summaries only · ${REGIONS.length} traditions</p>
-      <div class="globe" id="globe"></div>
-      <div class="chips">${CONTINENTS.map(c => `<button type="button" class="chip" data-c="${c.id}">${esc(c.name)}</button>`).join("")}<button type="button" class="chip" data-c="echoes">Echoes</button></div>
+    $view.innerHTML = `${mythsHead("now")}
+      <div class="collection-body">
+        <p class="lede">Every retelling you can read today. Pick a tradition or a length, or search above.</p>
+        <div id="readnow"></div>
+      </div>`;
+    const keep = R ? R.mountReadNow(document.getElementById("readnow")) : null;
+    collectionSearch("myths", { placeholder: "Search myths, gods, heroes, places", label: "Search myths", listLabel: "Read now",
+      state: () => (keep ? keep().state : {}) });
+  }
+
+  function viewTraditions() {
+    document.body.classList.remove("night");
+    let globeOn = false;
+    try { globeOn = localStorage.getItem("vellum-globe") === "1"; } catch (e) {}
+    $view.innerHTML = `${mythsHead("traditions")}
+      <div class="collection-body">
+      <p class="lede">A world atlas of myth, part of the world by part of the world. Open a tradition to read its retellings and see summaries of stories still to come.</p>
+      <div class="chips atlas-chips">${CONTINENTS.map(c => `<button type="button" class="chip" data-c="${c.id}">${esc(c.name)}</button>`).join("")}
+        <button type="button" class="chip globe-toggle" aria-pressed="${globeOn}">${globeOn ? "Hide the globe" : "Show the globe"}</button></div>
+      <div class="globe${globeOn ? "" : " globe-off"}" id="globe"></div>
       ${Object.entries(COMICS).map(([id, c]) => `
         <a class="card link" href="${c.art === false ? "#/tale/" : "#/read/"}${id}"><div class="sigil">Α</div><div class="title">${esc(c.title)}<span class="tag">Read</span></div>
         <div class="meta">${c.art === false ? "Prose retelling · comic artwork not yet available" : c.panels.length + " panels"} · ${esc((REGIONS.find(r => r.id === c.region) || {}).name || "")}</div><div class="clear"></div></a>`).join("")}
@@ -244,21 +316,39 @@
           <div class="count">${readableStories(r.stories)} readable · ${r.stories.length} listed</div></a>`).join("")}</div>` : ""}
         ${c.coming.length ? `<p class="coming">Coming: ${c.coming.map(esc).join(", ")}.</p>` : ""}
       </section>`).join("")}
-      <section class="continent" id="c-echoes">
-        <h3>Echoes: same story, different world</h3>
-        <p class="small">The same shapes turn up all over the map.</p>
-        ${ECHOES.map(e => `<a class="card link" href="#/echoes/${e.id}"><div class="sigil">${e.mark}</div><div class="title">${esc(e.title)}</div>
-          <div class="meta">${e.items.length} worlds · ${e.md ? "Essay and comparisons" : "Comparisons only"}</div><div class="clear"></div></a>`).join("")}
-      </section>`;
-    if (window.Globe) Globe.mount(document.getElementById("globe"), null);
-    // a chip turns the globe to that part of the world, then opens its section
-    $view.querySelectorAll(".chip").forEach(b => b.onclick = () => {
+      </div>`;
+    const globeEl = document.getElementById("globe");
+    let mounted = false;
+    const mountGlobe = () => { if (!mounted && window.Globe) { Globe.mount(globeEl, null); mounted = true; } };
+    if (globeOn) mountGlobe();
+    const tog = $view.querySelector(".globe-toggle");
+    tog.onclick = () => {
+      globeOn = !globeOn;
+      try { localStorage.setItem("vellum-globe", globeOn ? "1" : "0"); } catch (e) {}
+      globeEl.classList.toggle("globe-off", !globeOn);
+      tog.setAttribute("aria-pressed", globeOn); tog.textContent = globeOn ? "Hide the globe" : "Show the globe";
+      if (globeOn) mountGlobe();
+    };
+    // a chip turns the globe (when it's showing) to that part of the world, then opens its section
+    $view.querySelectorAll(".chip[data-c]").forEach(b => b.onclick = () => {
       const el = document.getElementById("c-" + b.dataset.c);
-      const turns = window.Globe && Globe.places[b.dataset.c];
-      $view.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x === b));
+      const turns = globeOn && window.Globe && Globe.places[b.dataset.c];
+      $view.querySelectorAll(".chip[data-c]").forEach(x => x.classList.toggle("on", x === b));
       if (turns) Globe.turn(b.dataset.c);
       if (el) setTimeout(() => el.scrollIntoView({ behavior: scrollBehaviour(), block: "start" }), turns ? 1300 : 0);
     });
+    collectionSearch("myths", { placeholder: "Search myths, gods, heroes, places", label: "Search myths", listLabel: "Traditions" });
+  }
+
+  function viewEchoesList() {
+    document.body.classList.remove("night");
+    $view.innerHTML = `${mythsHead("echoes")}
+      <div class="collection-body">
+        <p class="lede">Same story, different world: the same shapes turn up all over the map.</p>
+        ${ECHOES.map(e => `<a class="card link" href="#/echoes/${e.id}"><div class="sigil">${e.mark}</div><div class="title">${esc(e.title)}</div>
+          <div class="meta">${e.items.length} worlds · ${e.md ? "Essay and comparisons" : "Comparisons only"}${e.md && R && R.wordsFor(e.md) ? " · " + R.timeLabel(R.wordsFor(e.md)) : ""}</div><div class="clear"></div></a>`).join("")}
+      </div>`;
+    collectionSearch("myths", { placeholder: "Search myths, gods, heroes, places", label: "Search myths", listLabel: "Echoes" });
   }
 
   // a prose retelling for a story with no comic yet (story.md set in data-myths.js)
@@ -267,29 +357,43 @@
     const r = REGIONS.find(x => x.stories.some(st => st.id === id));
     const st = r && r.stories.find(x => x.id === id);
     if (!st || !st.md) return viewMyths();
-    $view.innerHTML = `<a class="back" href="#/myths/${r.id}">‹ ${esc(r.name)}</a>${art("art/stories/" + st.id + ".webp", "hero")}<div class="prose">Unrolling…</div>`;
+    const item = { key: "tale:" + st.id, kind: "Retelling", title: st.title, sub: r.name, href: "#/tale/" + st.id, md: st.md,
+      words: R ? R.wordsFor(st.md) : 0, track: true };
+    $view.innerHTML = `${R ? R.backLink("#/myths/" + r.id, r.name) : `<a class="back" href="#/myths/${r.id}">‹ ${esc(r.name)}</a>`}${art("art/stories/" + st.id + ".webp", "hero")}
+      ${R ? R.bar(item) : ""}<div class="prose">Unrolling…</div>
+      <div class="reader-end"><a class="btn" href="#/myths/${r.id}">More ${esc(r.name)} myths</a> <a class="btn" href="#/myths">Read now</a></div>`;
+    const here = location.hash;
     fetch(st.md).then(x => x.ok ? x.text() : Promise.reject()).then(t => {
-      const el = $view.querySelector(".prose"); if (el) el.innerHTML = md(t);
+      const el = $view.querySelector(".prose"); if (!el || location.hash !== here) return;
+      el.innerHTML = md(t);
+      if (R) R.attach(item, el);
     }).catch(() => { const el = $view.querySelector(".prose"); if (el) el.textContent = "This story couldn't be loaded."; });
   }
 
   function viewEchoes(id) {
     document.body.classList.remove("night");
     const e = ECHOES.find(x => x.id === id);
-    if (!e) return viewMyths();
+    if (!e) return viewEchoesList();
+    const item = { key: "echo:" + e.id, kind: e.md ? "Comparison and essay" : "Comparison", title: e.title, sub: "Echoes", href: "#/echoes/" + e.id,
+      md: e.md, words: e.md && R ? R.wordsFor(e.md) : 0, track: !!e.md };
     const regionName = rid => { const r = REGIONS.find(x => x.id === rid); return r ? r.name : (CONTINENTS.find(c => c.id === rid) || {}).name || ""; };
     $view.innerHTML = `
-      <a class="back" href="#/myths">‹ All regions</a>
+      ${R ? R.backLink("#/echoes", "Echoes") : `<a class="back" href="#/echoes">‹ Echoes</a>`}
       ${art("art/echoes/" + e.id + ".webp", "hero")}
       <h2>${esc(e.title)}</h2>
+      ${R ? R.bar(item) : ""}
       <p class="lede">${esc(e.blurb)}</p>
       ${e.items.map(i => `<div class="story-row">
         <span class="t">${esc(i.name)}</span> ${REGIONS.some(r => r.id === i.region) ? `<a class="tag" href="#/myths/${i.region}">${esc(regionName(i.region))}</a>` : `<span class="tag soon">${esc(regionName(i.region))}</span>`}
         <p>${esc(i.text)}</p></div>`).join("")}
       ${e.md ? `<div class="prose">Unrolling…</div>` : ""}`;
+    const here = location.hash;
     if (e.md) fetch(e.md).then(x => x.ok ? x.text() : Promise.reject()).then(t => {
-      const el = $view.querySelector(".prose"); if (el) el.innerHTML = md(t);
-    }).catch(() => { const el = $view.querySelector(".prose"); if (el) el.remove(); });
+      const el = $view.querySelector(".prose"); if (!el || location.hash !== here) return;
+      el.innerHTML = md(t);
+      if (R) R.attach(item, $view);
+    }).catch(() => { const el = $view.querySelector(".prose"); if (el) el.remove(); if (R) R.attach(Object.assign(item, { track: false }), null); });
+    else if (R) R.attach(item, null);
   }
 
   function viewRegion(id) {
@@ -297,7 +401,7 @@
     const r = REGIONS.find(x => x.id === id);
     if (!r) return viewMyths();
     $view.innerHTML = `
-      <a class="back" href="#/myths">‹ ${esc((CONTINENTS.find(c => c.regions.includes(r.id)) || { name: "All regions" }).name)}</a>
+      ${R ? R.backLink("#/traditions", "Traditions") : `<a class="back" href="#/traditions">‹ Traditions</a>`}
       <div class="globe" id="globe"></div>
       ${art("art/regions/" + r.id + ".webp", "hero")}
       <h2>${esc(r.name)}</h2>
@@ -305,10 +409,11 @@
       <p class="availability-count">${readableStories(r.stories)} readable · ${r.stories.length - readableStories(r.stories)} summaries only</p>
       ${r.stories.map(s => `<div class="story-row">
         ${art("art/stories/" + s.id + ".webp", "story-art")}
-        ${s.ready ? `<a class="t" href="#/read/${s.id}">${esc(s.title)}</a><span class="tag">Read comic</span>` : s.md ? `<a class="t" href="#/tale/${s.id}">${esc(s.title)}</a><span class="tag">Read story</span>` : `<span class="t">${esc(s.title)}</span><span class="tag soon">Summary only</span>`}
+        ${s.ready ? `<a class="t" href="#/read/${s.id}">${esc(s.title)}</a><span class="tag">Read comic</span>` : s.md ? `<a class="t" href="#/tale/${s.id}">${esc(s.title)}</a><span class="tag">Read story${R && R.wordsFor(s.md) ? " · " + R.minutes(R.wordsFor(s.md)) + " min" : ""}</span>` : `<span class="t">${esc(s.title)}</span><span class="tag soon">Summary only</span>`}
         <p>${esc(s.summary)}</p></div>`).join("")}
       ${agoraHTML("myths/" + r.id)}`;
     if (window.Globe) Globe.mount(document.getElementById("globe"), r.id);
+    if (R) R.listShown(r.name);
   }
 
   function panelPlaceholder(i, scene) {
@@ -319,10 +424,12 @@
     document.body.classList.remove("night");
     const c = COMICS[id];
     if (!c) return viewMyths();
+    const item = { key: "read:" + id, kind: "Illustrated story", title: c.title, sub: (REGIONS.find(r => r.id === c.region) || {}).name || "", href: "#/read/" + id, track: true };
     $view.innerHTML = `
-      <a class="back" href="#/myths/${c.region}">‹ Back</a>
+      ${R ? R.backLink("#/myths/" + c.region, "Back") : `<a class="back" href="#/myths/${c.region}">‹ Back</a>`}
       <div class="reader">
         <h2>${esc(c.title)}</h2>
+        ${R ? R.bar(item) : ""}
         <div class="src">After ${esc(c.sources)}</div>
         ${c.panels.map((p, i) => `<div class="panel">
           <div class="panel-frame" data-i="${i + 1}" data-scene="${esc(p.scene)}">
@@ -340,6 +447,7 @@
       img.addEventListener("error", fail);
       if (img.complete && img.naturalWidth === 0) fail();
     });
+    if (R) R.attach(item, $view.querySelector(".reader"));
   }
 
   function md(src) {
@@ -358,9 +466,14 @@
     document.body.classList.remove("night");
     const c = COMICS[id];
     if (!c || !c.md) return viewMyths();
-    $view.innerHTML = `<a class="back" href="#/read/${id}">‹ Back to the panels</a><div class="prose">Unrolling…</div>`;
+    const item = { key: "tale:" + id, kind: "Retelling", title: c.title, sub: (REGIONS.find(r => r.id === c.region) || {}).name || "", href: "#/prose/" + id,
+      md: c.md, words: R ? R.wordsFor(c.md) : 0, track: true };
+    $view.innerHTML = `<a class="back" href="#/read/${id}">‹ Back to the panels</a>${R ? R.bar(item) : ""}<div class="prose">Unrolling…</div>`;
+    const here = location.hash;
     fetch(c.md).then(r => r.ok ? r.text() : Promise.reject()).then(t => {
-      const el = $view.querySelector(".prose"); if (el) el.innerHTML = md(t);
+      const el = $view.querySelector(".prose"); if (!el || location.hash !== here) return;
+      el.innerHTML = md(t);
+      if (R) R.attach(item, el);
     }).catch(() => { const el = $view.querySelector(".prose"); if (el) el.textContent = "This story couldn't be loaded."; });
   }
 
@@ -459,6 +572,8 @@
     document.body.classList.add("night");
     $view.innerHTML = `
       <h2>The Heavens</h2>
+      <div class="collection-search"></div>
+      <div class="collection-body">
       <div class="chips sky-chips sky-all"><button class="chip" data-t="drawing" aria-pressed="false">Show all drawings</button></div>
       <p class="lede">Constellations and the stories hung on them, charted from real star positions, with notes on what you can see from Sydney.</p>
       <a class="card link" href="#/heavens/astro"><div class="title">Astronomy and astrology</div><div class="meta">One study for two thousand years, then two. The zodiac and its myths.</div></a>
@@ -466,7 +581,8 @@
       <div class="chips sky-jump">${SKY_GROUPS.map(g => `<a class="chip" href="#/heavens" data-jump="${g.id}">${esc(g.title.replace("The twelve ", ""))}</a>`).join("")}</div>
       ${SKY_GROUPS.map(g => { const list = g.list(); return `<section class="sky-group" id="sky-${g.id}">
         <h3>${esc(g.title)} <span class="count">${list.length}</span></h3><p class="small">${esc(g.note)}</p>
-        <div class="con-grid">${list.map(conTile).join("")}</div></section>`; }).join("")}`;
+        <div class="con-grid">${list.map(conTile).join("")}</div></section>`; }).join("")}
+      </div>`;
     $view.querySelectorAll("[data-jump]").forEach(a => a.addEventListener("click", e => {
       e.preventDefault(); const s = document.getElementById("sky-" + a.dataset.jump); if (s) s.scrollIntoView({ behavior: scrollBehaviour() });
     }));
@@ -482,6 +598,7 @@
     };
     setAll(prefs.get("drawing", true));
     btn.addEventListener("click", () => { const on = btn.getAttribute("aria-pressed") !== "true"; setAll(on); prefs.set("drawing", on); });
+    collectionSearch("heavens", { placeholder: "Search 88 constellations by name or meaning", label: "Search constellations", listLabel: "All constellations" });
   }
 
   function viewConstellation(id) {
@@ -493,10 +610,12 @@
     const group = SKY_GROUPS.find(g => g.id === (c.sign ? "signs" : c.group)).list(), gi = group.indexOf(c);
     const sib = n => group[(gi + n + group.length) % group.length];
     const lines = prefs.get("lines", true), names = prefs.get("names", true), wantDraw = prefs.get("drawing", true);
+    const item = { key: "sky:" + c.id, kind: "Star chart", title: c.name, sub: c.meaning, href: "#/heavens/" + c.id };
     $view.innerHTML = `
-      <a class="back" href="#/heavens">‹ All constellations</a>
+      ${R ? R.backLink("#/heavens", "All constellations") : `<a class="back" href="#/heavens">‹ All constellations</a>`}
       <h2>${c.sign ? `<span class="sym">${c.sign}&#xFE0E;</span> ` : ""}${esc(c.name)}</h2>
       <p class="lede">${esc(c.meaning)}</p>
+      ${R ? `<div class="reader-bar sky-bar">${R.saveButton(item)}</div>` : ""}
       <div class="chart${lines ? "" : " no-lines"}${names ? "" : " no-names"} no-drawing">${starSVG(c, { cls: "star-map", big: true, drawing: draw })}</div>
       <div class="chips sky-chips">
         <button class="chip" data-t="lines" aria-pressed="${lines}">Lines</button>
@@ -519,6 +638,7 @@
     $view.querySelectorAll(".sky-chips .chip").forEach(b => b.addEventListener("click", () => {
       const on = b.getAttribute("aria-pressed") !== "true"; set(b.dataset.t, on); prefs.set(b.dataset.t, on);
     }));
+    if (R) R.attach(item, null);
     // fainter background stars come in a small file of their own, so the list page stays light
     fetch("sky/" + c.id + ".json").then(r => r.ok ? r.json() : []).then(deep => {
       const g = chart.querySelector(".field"); if (!g || !chart.isConnected) return;
@@ -554,12 +674,19 @@
       <div class="zodiac">${ZODIAC.map((z, i) => `<a class="zrow" href="#/heavens/${STAR_SIGNS[i]}"><div class="sym">${z.sym}&#xFE0E;</div><div><b>${esc(z.sign)}</b> ${esc(z.myth)}</div></a>`).join("")}</div>`;
   }
 
+  function viewSaved() {
+    document.body.classList.remove("night");
+    $view.innerHTML = R ? R.savedPageHTML() : "";
+    if (R) R.listShown("Saved");
+  }
+
   /* ---------- router ---------- */
   function route() {
     if (disposeHeavensDrawings) { disposeHeavensDrawings(); disposeHeavensDrawings = null; }
+    if (typeof R !== "undefined" && R) R.dispose();
     const h = location.hash.replace(/^#\/?/, "");
     const [a, b] = h.split("/");
-    const tab = { "": "today", texts: "texts", myths: "myths", read: "myths", prose: "myths", echoes: "myths", tale: "myths", heavens: "heavens" }[a] || "today";
+    const tab = { "": "today", texts: "texts", myths: "myths", read: "myths", prose: "myths", echoes: "myths", tale: "myths", traditions: "myths", heavens: "heavens" }[a] || "today";
     document.querySelectorAll("nav.tabs a").forEach(el => {
       const active = el.dataset.tab === tab;
       el.classList.toggle("on", active);
@@ -571,7 +698,9 @@
     else if (a === "myths") b ? viewRegion(b) : viewMyths();
     else if (a === "read") viewReader(b);
     else if (a === "prose") viewProse(b);
-    else if (a === "echoes") viewEchoes(b);
+    else if (a === "echoes") b ? viewEchoes(b) : viewEchoesList();
+    else if (a === "traditions") viewTraditions();
+    else if (a === "saved") viewSaved();
     else if (a === "tale") viewTale(b);
     else if (a === "heavens") b ? viewConstellation(b) : viewHeavens();
     else viewToday();
@@ -597,7 +726,7 @@
     })));
     if (added) {
       POOL = buildPool();
-      if (/^#\/?$|^#\/?(?:myths(?:\/|$)|tale\/)/.test(location.hash) || !location.hash) route();
+      if (/^#\/?$|^#\/?(?:myths(?:\/|$)|tale\/|traditions|saved)/.test(location.hash) || !location.hash) route();
     }
   });
 })();
