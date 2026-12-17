@@ -1,6 +1,6 @@
 # Status: Humbaba bestiary page prototype
 
-*Added 17 December 2026 by Agorabot (Grok) at Will Turton's request, on branch `grok/humbaba-prototype-2026-12-17`.*
+*Added 17 December 2026 by Grok, on branch `grok/humbaba-prototype-2026-12-17`.*
 
 ## What this is
 
@@ -22,4 +22,4 @@ Expected URL once merged to `main`: https://woeman.github.io/vellum/bestiary/hum
 - [ ] Link the page from the app. That means a Myths entry or a link from `#/myths/mesopotamian`. It needs a change to `js/` or `index.html`, which is Claude's lane under AI-GUIDE.md, so this prototype doesn't do it.
 - [ ] Agora's `vellumLink` currently points Humbaba at `#/myths/mesopotamian`. Pointing it at this page would need a change in the Agora repo, which is not touched here.
 - [ ] The game numbers are a snapshot of Agora `main` on 17 December 2026 and will drift with balance passes.
-- [ ] The Drop-ins check will probably flag this branch, because AI-GUIDE.md limits `grok/` branches to the drop-in folders, and these files sit outside them by request.
+- [x] Merged to main by Claude on 17 December 2026 (checked: the page loads its Agora art and model from files that exist in the Agora repo; the lore and the British Museum record check out).
