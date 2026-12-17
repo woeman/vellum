@@ -34,6 +34,8 @@
       "#/heavens/" + c.id, (c.sign ? "star sign zodiac " : "") + (c.group || ""), (c.myth || "") + " " + (c.also || ""), { rank: 1, nm: norm(c.meaning) }));
     if (typeof TEXTS !== "undefined") TEXTS.forEach(t => add("texts", t.id === "vodou" ? "Tradition guide" : "Text guide", t.name, t.readers,
       "#/texts/" + t.id, t.readers + " " + t.language, t.oneLine + " " + (t.facts || []).join(" "), { rank: 0 }));
+    // books, surahs and chapters that can be read in the scripture reader (js/reader.js)
+    if (window.VellumReader) VellumReader.searchEntries().forEach(e => add("texts", "Scripture", e.title, e.sub, e.href, e.alt, "", { rank: 1 }));
     return out;
   }
 
@@ -56,9 +58,13 @@
     const q = norm(query);
     if (!q) return [];
     const words = q.split(" ").filter(Boolean);
-    return build().filter(e => scope === "all" || e.scope === scope)
+    // a reference such as "John 3:16" or "Surah 112" goes straight to the passage
+    const refs = window.VellumReader && (scope === "all" || scope === "texts") ? VellumReader.lookup(query)
+      .map(r => ({ type: "Scripture", title: r.title, sub: r.sub, href: r.href })) : [];
+    return refs.concat(build().filter(e => scope === "all" || e.scope === scope)
       .map(e => ({ e, s: score(e, q, words) })).filter(x => x.s > 0)
-      .sort((a, b) => b.s - a.s || a.e.title.localeCompare(b.e.title)).map(x => x.e);
+      .sort((a, b) => b.s - a.s || a.e.title.localeCompare(b.e.title)).map(x => x.e)
+      .filter(e => !refs.some(r => r.href === e.href)));
   }
 
   function resultHTML(e) {
