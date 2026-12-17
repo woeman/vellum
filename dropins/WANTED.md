@@ -15,6 +15,18 @@ Save to `dropins/stories/<name>.md`. A prose retelling in Markdown: # title, bla
 
 `adze`, `aeneas`, `aesop`, `anansi-jamaica`, `anansi-turtle`, `argonauts`, `atrahasis`, `balafon`, `baldr`, `bois-caiman`, `bonfim`, `brer-rabbit`, `change`, `chango-oya`, `churning`, `congo-square`, `cowherd`, `dan`, `douen`, `duppies`, `ellegua`, `erzulie`, `eshu-hat`, `flying-africans`, `ganesha`, `ganga`, `gede`, `gilgamesh`, `grand-zombi`, `grootslang`, `healing-dance`, `heracles`, `hiiaka`, `hina-moon`, `hine-nui`, `icarus`, `iemanja`, `impundulu`, `inanna`, `inkanyamba`, `jamshid`, `janus`, `journey`, `kaggen-eland`, `kaggen-moon`, `kaldi`, `krik-krak`, `la-diablesse`, `lalibela`, `laveau`, `legba-gate`, `legba-sky`, `mabinogi`, `mahuika`, `makeda`, `mama-dlo`, `mami-wata`, `maui-sun`, `milky-way`, `mokele-mbembe`, `ninki-nanka`, `numa`, `nun`, `nuwa`, `nyame-sky`, `odin-runes`, `olokun-flood`, `orange-tree`, `orpheus`, `oshun-rain`, `osiris`, `oxossi`, `pangu`, `papa-bois`, `pele`, `persephone`, `perseus`, `perun`, `pyramus`, `ra-night`, `rabbit-moon`, `ragnarok`, `rama`, `romulus`, `saints`, `savitri`, `scheherazade`, `shango`, `silk-cotton`, `sinbad`, `sogolon`, `soucouyant`, `st-john`, `sundiata`, `tagaloa`, `theseus`, `tokoloshe`, `troy`, `utgard`, `wayfinding`, `weighing`, `world-tree`, `yared`, `yemaya`, `yggdrasil`, `ymir`
 
+## Longer retellings (replace a short one) (41 of 41 missing)
+
+Save to `dropins/longer/<name>.md`. A fuller retelling that replaces a story's short text (under 350 words today). Same Markdown as story retellings, at least 500 words. Grok writes these.
+
+`ali-baba`, `calendar`, `cheoyong`, `city-of-brass`, `coyolxauhqui`, `dangun`, `dobrynya`, `domovoi`, `dragon-prince`, `enuma`, `frog-princess`, `green-frog`, `hatim-tai`, `hero-twins`, `heungbu-nolbu`, `ixchel`, `jumong`, `kaveh`, `kongjwi-patjwi`, `koschei`, `ladon`, `leshy`, `maize-people`, `mawu-lisa`, `nights-frame`, `orochi`, `popol-creation`, `princess-bari`, `rostam`, `rostam-rakhsh`, `rusalka`, `simurgh`, `sinbad-roc`, `sinbad-whale`, `sun-moon`, `tenochtitlan`, `tiger-persimmon`, `tollan`, `twelve-months`, `vritra`, `woodcutter-fairy`
+
+## Echoes essays (1 of 9 missing)
+
+Save to `dropins/echoes/<name>.md`. The essay under an Echoes page: the shared story told across cultures, side by side. Markdown like a retelling, 450 to 800 words. Grok writes these.
+
+`dragons`
+
 ## Region tiles (1 of 34 missing)
 
 Save to `incoming/region-art/<name>.png`, 1024×1024. Square. A painted emblem scene for the whole region (its gods, land and art style).
@@ -38,6 +50,12 @@ Save to `incoming/continent-art/<name>.png`, 1024×1024. Square. A painted map-l
 Save to `incoming/text-art/<name>.png`, 1200×900. 4:3. A respectful still life or manuscript scene for the text. No holy figures' faces.
 
 `vodou`
+
+## Prometheus comic panels (8 of 8 missing)
+
+Save to `incoming/comic-art/<name>.png`, 1200×900. 4:3. One panel of the Prometheus comic, numbered in story order (the scene for each number is in docs/prompts/fill-2026-12-17.md). Painted, no words or speech bubbles in the picture: the app prints the caption underneath.
+
+`prometheus-01`, `prometheus-02`, `prometheus-03`, `prometheus-04`, `prometheus-05`, `prometheus-06`, `prometheus-07`, `prometheus-08`
 
 ## Constellation pictures (75 of 88 missing)
 
