@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e6d4ad">
+<title>Humbaba — Vellum</title>
+<meta name="description" content="Humbaba, guardian of the Cedar Forest: the surviving tradition, how the game Agora portrays him, and what the game ties to him. A Vellum prototype page.">
+<link rel="icon" href="../icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<style>
+:root{--parch:#efe2c4;--parch-2:#e6d4ad;--parch-dark:#d4bd8c;--ink:#2a1c0f;--ink-soft:#5a4630;--ink-faint:#8a7356;--oxblood:#7a1f1a;--gold:#a67c2e;--moss:#4a5a3a;--cedar:#c8a060;
+--serif:"IM Fell English","EB Garamond",Georgia,"Times New Roman",serif;--display:"IM Fell English SC","IM Fell English",Georgia,serif}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:var(--serif);color:var(--ink);background:var(--parch);background-image:radial-gradient(ellipse at 50% 0%,rgba(255,250,235,.6),transparent 60%),radial-gradient(ellipse at 100% 100%,rgba(120,80,30,.18),transparent 55%),radial-gradient(ellipse at 0% 80%,rgba(120,80,30,.14),transparent 50%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .24  0 0 0 0 .1  0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");background-attachment:fixed;font-size:18px;line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh}
+a{color:var(--oxblood)}:focus-visible{outline:2px solid var(--oxblood);outline-offset:3px}
+.skip-link{position:fixed;z-index:30;top:8px;left:8px;padding:10px 16px;background:var(--parch);color:var(--oxblood);transform:translateY(-160%)}.skip-link:focus{transform:none}
+.masthead{text-align:center;padding:calc(env(safe-area-inset-top) + 18px) 16px 6px}
+.masthead .home{font-family:var(--display);font-size:34px;letter-spacing:.06em;line-height:1;color:inherit;text-decoration:none}
+.masthead .sub{font-style:italic;color:var(--ink-faint);font-size:15px;margin-top:4px}
+.rule{height:14px;margin:10px auto 4px;max-width:320px;position:relative;background:linear-gradient(var(--ink-soft),var(--ink-soft)) left 50%/42% 1px no-repeat,linear-gradient(var(--ink-soft),var(--ink-soft)) right 50%/42% 1px no-repeat}
+.rule::after{content:"❦";position:absolute;left:50%;top:50%;transform:translate(-50%,-54%);color:var(--oxblood);font-size:15px}
+main{max-width:620px;margin:0 auto;padding:8px 16px 48px}
+.crumbs{font-size:15px;color:var(--ink-faint);margin:6px 0 10px}
+.proto{border:1px dashed var(--ink-faint);padding:8px 12px;font-size:14px;color:var(--ink-soft);margin:0 0 16px;background:rgba(255,250,235,.35)}
+h1{font-family:var(--display);font-weight:normal;font-size:40px;margin:4px 0 0;letter-spacing:.02em;line-height:1.05}
+.aka{font-style:italic;color:var(--ink-soft);margin:2px 0 12px}
+h2{font-family:var(--display);font-weight:normal;font-size:26px;margin:30px 0 6px;letter-spacing:.02em}
+h3{font-family:var(--display);font-weight:normal;font-size:20px;margin:18px 0 6px}
+p{margin:0 0 12px}.lede{font-size:19px;font-style:italic;color:var(--ink-soft)}
+.kicker{font-family:var(--display);font-size:13px;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;margin:24px 0 0}
+.band{border-top:1px solid var(--ink-faint);margin-top:28px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:16px;margin:8px 0 4px;padding:0;list-style:none}
+.slot{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;margin:14px 0 6px;border:1px solid var(--ink-soft);outline:1px solid rgba(90,70,48,.35);outline-offset:4px;text-align:center;padding:18px;color:var(--ink-soft);background:repeating-linear-gradient(135deg,rgba(166,124,46,.08) 0 10px,transparent 10px 20px),radial-gradient(ellipse at 50% 45%,rgba(255,250,235,.55),rgba(212,189,140,.5))}
+.slot.wide{aspect-ratio:16/9}.slot.tall{aspect-ratio:4/5;max-width:340px;margin-left:auto;margin-right:auto}
+.slot svg{width:84px;height:84px}.slot .what{font-family:var(--display);font-size:17px;letter-spacing:.06em;color:var(--ink)}.slot small{font-size:14px;max-width:34ch;line-height:1.35}
+.slot code{font-size:12px}
+figure{margin:14px 0}figcaption{font-size:15px;color:var(--ink-soft);font-style:italic;margin-top:6px;line-height:1.35}
+.plates{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.plates img{width:100%;height:auto;display:block;border:1px solid var(--ink-soft)}
+.plates figcaption{font-style:normal;font-family:var(--display);font-size:13px;letter-spacing:.04em;text-align:center}
+.card{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:start}.card img{width:150px;height:auto;background:radial-gradient(circle at 50% 40%,#f6ecd3,#d9c597);border:1px solid var(--ink-soft)}
+@media(max-width:460px){.card{grid-template-columns:1fr}.card img{margin:auto}.plates{grid-template-columns:1fr}}
+model-viewer{width:100%;height:380px;background:radial-gradient(ellipse at 50% 60%,#f6ecd3,#cdb68a);border:1px solid var(--ink-soft);--poster-color:transparent}
+.box{border-left:3px solid var(--gold);padding:4px 0 4px 12px;margin:12px 0}
+.box.game{border-color:var(--moss)}.box.reading{border-color:var(--oxblood)}
+.box .tag{font-family:var(--display);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);display:block;margin-bottom:2px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:8px 0 14px}th,td{text-align:left;vertical-align:top;padding:5px 6px;border-bottom:1px solid rgba(90,70,48,.3)}th{font-family:var(--display);font-weight:normal;color:var(--ink-soft);width:34%}
+pre{white-space:pre-wrap;word-break:break-word;font-size:12.5px;line-height:1.45;background:rgba(255,250,235,.5);border:1px solid rgba(90,70,48,.35);padding:10px;overflow-x:auto}
+.flag{font-size:15px;color:var(--ink-soft)}.flag::before{content:"⚠︎ ";color:var(--oxblood)}
+ol.sources{padding-left:20px;font-size:16px}ol.sources li{margin:0 0 10px}
+blockquote{margin:10px 0;padding:0 0 0 14px;border-left:1px solid var(--ink-faint);font-style:italic;color:var(--ink-soft)}
+footer{max-width:620px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--ink-faint);text-align:center}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#top">Skip to content</a>
+<header class="masthead">
+  <a class="home" href="../#/" aria-label="Vellum home">Vellum</a>
+  <div class="sub">an almanac of the old world</div>
+  <div class="rule"></div>
+</header>
+<main id="top" tabindex="-1">
+<p class="crumbs"><a href="../#/myths">Myths</a> › <a href="../#/myths/mesopotamian">Mesopotamian</a> › Humbaba</p>
+<p class="proto">Prototype bestiary page, December 2026. The pictures marked “art pending” haven’t been painted yet, and this page isn’t linked from the app’s menus yet.</p>
+
+<h1>Humbaba</h1>
+<p class="aka">Sumerian Huwawa · guardian of the Cedar Forest</p>
+<p class="lede">The keeper of the cedars, whom Gilgamesh and Enkidu went a long way to kill. The poems remember him as a terror. They also remember, if you read closely, that his forest made music for him every day.</p>
+
+<!-- ART SLOT 1 (scene). Prompt: art/prompts/humbaba-cedar-forest-chatgpt.txt / -gemini.txt. Replace this div with <img src="../art/bestiary/humbaba-cedar-forest.webp" ...> once painted. -->
+<div class="slot wide" role="img" aria-label="Placeholder: a painted plate of the Cedar Forest encounter, not yet made">
+  <svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#a67c2e" stroke-width="2"><path d="M60 60m-4 0a4 4 0 1 1 8 0a8 8 0 1 1-16 0a12 12 0 1 1 24 0a16 16 0 1 1-32 0a20 20 0 1 1 40 0a24 24 0 1 1-48 0a28 28 0 1 1 56 0"/></g></svg>
+  <span class="what">Plate · The Cedar Forest</span>
+  <small>Art pending. Two travellers stop at the edge of the forest; the guardian, half hidden among the cedars, has already seen them.</small>
+  <small><code>art/prompts/humbaba-cedar-forest-*.txt</code></small>
+</div>
+
+<ul class="toc" aria-label="On this page">
+  <li><a href="#tradition">I · The surviving tradition</a></li>
+  <li><a href="#agora">II · Humbaba in Agora</a></li>
+  <li><a href="#reading">III · What the game ties to him</a></li>
+  <li><a href="#sources">Sources</a></li>
+</ul>
+
+<section class="band" id="tradition" aria-labelledby="h-tradition">
+<p class="kicker">Documented tradition</p>
+<h2 id="h-tradition">I · The surviving tradition</h2>
+
+<h3>Two names, many tablets</h3>
+<p>He appears in Sumerian as <b>Huwawa</b> and in the later Akkadian epic as <b>Humbaba</b>. Broadly, the older texts use the Huwawa form, including the Old Babylonian Akkadian ones, and the Standard Babylonian epic uses Humbaba. In every version he guards the cedars, and two heroes from Uruk go to take them.</p>
+
+<h3>The Sumerian poem</h3>
+<p>The Sumerian poem now called <i>Gilgamesh and Huwawa</i> survives in several manuscripts that disagree on details. In version A, Gilgamesh goes to the Mountains of Cedar-felling to make a lasting name. Huwawa radiates his “terrors”, and one fragmentary manuscript calls them “auras”. Gilgamesh captures him by a trick. Who strikes the blow differs between manuscripts. They carry his head to Enlil in a leather bag. Enlil is angry, and he hands Huwawa’s auras out to the fields, the rivers, the reed-beds, the lions, the palace, the forests and the goddess Nungal. The translators note that the manuscripts are “extremely confused” about the order in which the auras are given.</p>
+
+<h3>The Babylonian epic: Tablet V</h3>
+<p>In the Standard Babylonian epic, the Cedar Forest episode is mainly Tablet V. Before 2011 it was known chiefly from two manuscripts: a Neo-Assyrian one from Nineveh and a Late Babylonian one from Uruk. In 2011 a Neo-Babylonian tablet was identified in the Suleimaniyah Museum in Iraq. Published in 2014, it changed the picture of the forest considerably. The cedars weep resin that drips like rain (lines 14–16). Birds, a tree-cricket and monkeys make music daily before Humbaba (lines 17–26, partly restored). Al-Rawi and George read this as a foreign ruler entertained at court, in the manner of Babylonian kings, rather than a barbarian ogre. Later in the tablet his tusks are taken as booty (line 290). Enkidu plans a great cedar door, six rods high, two broad and a cubit thick, whose pole and both pivots are all of a piece, to be floated down the Euphrates to Enlil’s house at Nippur (lines 313–319).</p>
+
+<h3>Auras, terrors, beams</h3>
+<p>The Babylonian tradition speaks of Humbaba’s seven <i>melemmū</i> “auras”, also called <i>pulḫātu</i> “terrors” or <i>namrirrū</i> “radiant beams”. In one Old Babylonian fragment, from Ishchali, the auras are left running about the forest after their owner’s capture. A broken passage of the Hittite version also uses the simile “like musicians” of the heroes’ arrival at the forest, which the Suleimaniyah tablet now helps to explain.</p>
+
+<h3>The face</h3>
+<p>Old Babylonian diviners linked his face with the coiled intestines of a sacrificed sheep. A small fired-clay mask in the British Museum, excavated at Sippar and dated about 1800–1600 BC, carries an omen on its back. The museum translates it: <q>If the coils of the colon resemble the head of Huwawa, (this is) an omen of Sargon who ruled the land.</q> This is why his face is drawn in spirals.</p>
+
+<p class="flag">Uncertainty: several key passages are broken or restored. Line numbers follow the eBL edition, and the wording of restored lines may change. The summary above paraphrases translations; it does not quote the epic.</p>
+</section>
+
+<section class="band" id="agora" aria-labelledby="h-agora">
+<p class="kicker">In the game</p>
+<h2 id="h-agora">II · Humbaba in Agora</h2>
+<p>In <a href="https://woeman.github.io/Agora/">Agora</a>’s bestiary, Humbaba is a Middle East champion from the realm of Mesopotamia. Everything in this section describes the game, not the ancient sources.</p>
+
+<div class="card">
+  <img src="https://woeman.github.io/Agora/bestiary/art/humbaba.webp" width="384" height="384" alt="Agora card art: a squat green-skinned giant with a spiral-carved face, rust-red mane and gold collar." loading="lazy">
+  <div>
+    <h3 style="margin-top:0">The card art</h3>
+    <p>A squat giant faces the viewer square-on, barefoot, with skin the green-brown of moss on weathered bronze. His face is carved into coils: tight spirals on each cheek and across the brow, and a beard of curled ringlets under a rust-red mane. A short cape of overlapping russet plumes covers his shoulders. He wears a gold collar, gold armbands and a belt boss set with blue-and-gold rosettes over a pleated rust-red kilt. His hands are oversized and empty.</p>
+  </div>
+</div>
+
+<h3>The three chronicle plates</h3>
+<div class="plates">
+  <figure><img src="https://woeman.github.io/Agora/bestiary/art/chronicles/humbaba-1.webp" width="1536" height="1024" alt="A traveller with a staff crosses a stream beneath an immense moss-covered face among ruined arches." loading="lazy"><figcaption>Outer Grove</figcaption></figure>
+  <figure><img src="https://woeman.github.io/Agora/bestiary/art/chronicles/humbaba-2.webp" width="1536" height="1024" alt="The guardian rises from the forest, one hand gripping a ruined column, as birds scatter." loading="lazy"><figcaption>The Forest Wakes</figcaption></figure>
+  <figure><img src="https://woeman.github.io/Agora/bestiary/art/chronicles/humbaba-3.webp" width="1536" height="1024" alt="The guardian, mouth open, frames a burning temple between his hands under a red moon." loading="lazy"><figcaption>The Cedar God</figcaption></figure>
+</div>
+<p>Will Turton’s plates move from landscape to god. At first he is a vast face in the moss with a small traveller at his feet. Then he rises with a hand on a ruined column. Finally he has a red moon behind him and a burning roof between his hands. The plates also give him a purple mantle with gold shoulder-plates and a necklace of skulls. The skulls, the ruins, the burning and the title “The Cedar God” are Agora’s own; the ancient texts mention none of them. The plate titles are visual inspiration, not historical claims.</p>
+
+<h3>The model</h3>
+<model-viewer src="https://woeman.github.io/Agora/bestiary/models/humbaba.glb" poster="https://woeman.github.io/Agora/bestiary/art/humbaba.webp" alt="Agora’s 3D model of Humbaba" camera-controls auto-rotate autoplay shadow-intensity="0.6" exposure="1" loading="lazy" touch-action="pan-y"></model-viewer>
+<p style="font-size:15px;color:var(--ink-soft)">Drag to turn. The model is Agora’s Meshy export, rigged and animated, and loads from the game’s own site (<a href="https://woeman.github.io/Agora/bestiary/models/humbaba.glb">humbaba.glb</a>). If it doesn’t appear, the card art above shows the same figure.</p>
+<p>It was generated from this prompt in Agora’s <code>bestiary/docs/MESHY_PROMPTS.md</code>:</p>
+<blockquote>A hulking forest giant with a wrinkled coiled face, lion claws, cedar branches and seven glowing halos. Stylised caricature, chunky readable silhouette, slightly oversized head and hands, hand-painted textures, muted earthy colours with one bright accent, standing on its own with no base or ground, facing forward, game-ready low poly.</blockquote>
+<p>The prompt asks for cedar branches and seven halos, but neither is visible in the card art.</p>
+
+<h3>As a champion</h3>
+<table>
+  <tr><th>Cost</th><td>3 (costs run 1 to 5 for creatures)</td></tr>
+  <tr><th>Realm</th><td>Mesopotamia, in the Middle East mode. Realm bonus “Code of Laws”: rivals deal 10% / 20% / 30% / 45% less damage at 2 / 4 / 6 / 8 Mesopotamian champions.</td></tr>
+  <tr><th>Kinds</th><td>Guardian (“Walls that protect those behind”: 20 / 45 / 80 armour at 2 / 4 / 6, and at 4 allies beside a Guardian gain 15) and Beast (“Front-line brutes that hit hard”: heal 15% / 25% / 40% of damage dealt)</td></tr>
+  <tr><th>Role</th><td>Juggernaut (“Stomps, kicks and stampedes”: 15 / 30 / 50 armour, and their stuns last longer)</td></tr>
+  <tr><th>Range</th><td>1 (melee)</td></tr>
+  <tr><th>Ability</th><td><b>Seven Auras</b>: “Flares its auras: {p} to everything beside it, and they must attack it for 2 seconds.” (p = 200, radius 1, taunt 2 seconds)</td></tr>
+  <tr><th>Colours</th><td><span style="color:#4a5a3a">■</span> #4a5a3a moss · <span style="color:#c8a060">■</span> #c8a060 cedar gold</td></tr>
+  <tr><th>Rank titles</th><td>Outer Grove · The Forest Wakes · The Cedar God (Nocturne ranks; motif “cedar”, green glow)</td></tr>
+</table>
+<p>The entry in the game’s <code>bestiary/js/data.js</code>, verbatim:</p>
+<pre>  {id: 'humbaba', name: 'Humbaba', cost: 3, realm: 'mesopotamia', kinds: ['guardian', 'beast'], range: 1, vellum: 'mesopotamian',
+    myth: 'The giant set by the gods to guard the Cedar Forest, with a face like coiled entrails and seven terrible auras. Gilgamesh and Enkidu cut him down.',
+    ab: {name: 'Seven Auras', type: 'stomp', p: 200, r: 1, taunt: 2, txt: 'Flares its auras: {p} to everything beside it, and they must attack it for 2 seconds.'},
+    look: ['#4a5a3a', '#c8a060'], meshy: 'a hulking forest giant with a wrinkled coiled face, lion claws, cedar branches and seven glowing halos'},</pre>
+<p class="flag">Game numbers change with balance passes. These are copied from Agora’s main branch on 17 December 2026.</p>
+</section>
+
+<section class="band" id="reading" aria-labelledby="h-reading">
+<p class="kicker">Reading</p>
+<h2 id="h-reading">III · What the game ties to him</h2>
+<div class="box reading"><span class="tag">An interpretation, not a source</span>
+<p><b>A guardian whose purpose is to be attacked.</b> Humbaba’s ability forces everything beside him to attack him. In combat terms that is a taunt. It is also the shape of his story: the heroes don’t pass the forest, they make him the point of the journey. He is a Guardian because the gods set him over the cedars. He is a Beast because the heroes, and the people telling their story, needed him to be one.</p>
+<p><b>Seven auras.</b> The ability’s name comes directly from the tradition’s seven <i>melemmū</i>. In Agora the auras flare outward and hurt whoever stands near. In the Sumerian poem they outlast him: Enlil gives them to the fields, the rivers, the reed-beds and the lions. The game keeps the radiance and leaves the afterlife of the auras for the stories.</p>
+<p><b>The face as a reading.</b> The spirals on the card, the plates and the model come from the diviners’ masks, where his face was something to be read in a sheep’s entrails. Agora keeps that coiled face as his most recognisable feature. That makes him both a monster and a sign.</p>
+<p><b>Law and wilderness.</b> His realm bonus is “Code of Laws”, so Mesopotamia’s strength in the game is order: rivals simply hurt less. Humbaba sits awkwardly and interestingly inside that order. He is a creature of the forest, fighting under the banner of the cities that cut it down.</p>
+<p><b>From grove to god.</b> The tradition ends with his trees floated downstream to become a temple door. Agora’s ranks run the other way, from Outer Grove to The Cedar God, and promote the guardian as the player invests in him. The last plate, with a roof burning between his hands, is the game’s own addition. It is perhaps the most pointed thing Agora says about him: in the tradition his timber went to build a temple, and in the plate a building burns.</p>
+</div>
+</section>
+
+<section class="band" aria-labelledby="h-portrait">
+<!-- ART SLOT 2 (portrait). Prompt: art/prompts/humbaba-portrait-chatgpt.txt / -gemini.txt. Replace with <img src="../art/bestiary/humbaba-portrait.webp" ...> once painted. -->
+<h2 id="h-portrait" class="kicker" style="font-size:13px">Portrait</h2>
+<div class="slot tall" role="img" aria-label="Placeholder: a painted portrait of Humbaba, not yet made">
+  <svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#a67c2e" stroke-width="2"><path d="M60 60m-4 0a4 4 0 1 1 8 0a8 8 0 1 1-16 0a12 12 0 1 1 24 0a16 16 0 1 1-32 0a20 20 0 1 1 40 0a24 24 0 1 1-48 0a28 28 0 1 1 56 0"/></g></svg>
+  <span class="what">Portrait · Humbaba</span>
+  <small>Art pending. A card-style portrait in the almanac’s plate style, faithful to Agora’s design.</small>
+  <small><code>art/prompts/humbaba-portrait-*.txt</code></small>
+</div>
+</section>
+
+<section class="band" id="sources" aria-labelledby="h-sources">
+<h2 id="h-sources">Sources</h2>
+<ol class="sources">
+  <li>A. R. George, <i>Poem of Gilgameš</i>, Standard Babylonian Tablet V, electronic Babylonian Library (LMU Munich), 2022. <a href="https://www.ebl.lmu.de/corpus/L/1/4/SB/V">ebl.lmu.de/corpus/L/1/4/SB/V</a>. Resin (14–16), the forest’s music (17–26, partly restored), the tusks (290), the door (313–319).</li>
+  <li>F. N. H. Al-Rawi and A. R. George, “Back to the Cedar Forest: The Beginning and End of Tablet V of the Standard Babylonian Epic of Gilgameš”, <i>Journal of Cuneiform Studies</i> 66 (2014). <a href="https://soas-repository.worktribe.com/OutputFile/451827">SOAS Research Online (PDF)</a>. The manuscripts, the Suleimaniyah tablet, the auras, the Ishchali fragment and the Hittite “like musicians” simile.</li>
+  <li>ETCSL (University of Oxford), <i>Gilgamesh and Huwawa</i>, version A, translation (c.1.8.1.5). <a href="https://etcsl.orinst.ox.ac.uk/section1/tr1815.htm">etcsl.orinst.ox.ac.uk/section1/tr1815.htm</a>. Terrors and auras, the leather bag, Enlil’s anger and the distribution of the auras.</li>
+  <li>British Museum, clay mask of Humbaba, 1883,0118.AH.2598 (Old Babylonian, 1800–1600 BC, Sippar). <a href="https://www.britishmuseum.org/collection/object/W_1883-0118-AH-2598">britishmuseum.org collection record</a>. The omen inscription and its translation.</li>
+</ol>
+</section>
+</main>
+<footer>Vellum · prototype bestiary page · Agora data as of 17 December 2026 · <a href="../">Back to Vellum</a></footer>
+</body>
+</html>

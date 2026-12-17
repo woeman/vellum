@@ -1,0 +1,32 @@
+Paste into ChatGPT (image generation). One image per prompt. If it adds any text, ask it to regenerate with no text.
+
+HUMBABA: PORTRAIT / CARD-STYLE PLATE (ChatGPT)
+For: Vellum prototype page https://woeman.github.io/vellum/bestiary/humbaba.html, portrait slot ("ART SLOT 2").
+Suggested file name: humbaba-portrait.png (Vellum file names are lowercase with hyphens).
+Do not save to GitHub. Give the image to Will as a download.
+
+PROMPT
+A portrait plate of Humbaba (Sumerian Huwawa), guardian of the Cedar Forest in the Epic of Gilgamesh. Portrait orientation, 4:5 (1024 x 1280 or larger).
+Composition: a three-quarter-length figure, standing square to the viewer, filling about 80% of the height. Hands are relaxed and open at his sides, with no weapon. The head is slightly lowered, looking straight out. Behind him stand two or three trunks of great cedars (Cedrus libani, with flat, layered, tabular branches and blue-green needles). Resin beads catch the light on the bark. Seven faint concentric rings of pale gold light stand behind his head like a halo, subtle and translucent, the "seven auras" of the tradition. At his feet are a few birds and a small monkey, unafraid, half hidden in the ferns.
+Light: late-afternoon sun slanting through the cedars, with dust in the air and warm on the gold ornaments.
+Mood: stillness, size and dignity. He has been here longer than anyone who will come to cut the trees.
+
+CHARACTER (match Agora's existing Humbaba, the card art at https://woeman.github.io/Agora/bestiary/art/humbaba.webp and the chronicle plates at https://woeman.github.io/Agora/bestiary/art/chronicles/humbaba-1.webp, -2.webp and -3.webp):
+- A huge, heavy, broad-shouldered forest giant: a low, solid stance and oversized hands and head. Dignified and watchful, not snarling. He is a keeper, not a brute.
+- Skin the green-brown of moss on weathered bronze, with moss and cedar sprigs growing in the creases.
+- The face is the key feature. It is built from coils: a tight spiral on each cheek and across the brow, like a coiled rope or the coils of an entrail, with heavy brows, a broad flat nose, a wide mouth and two short tusks at the lower corners. The eyes are amber, with a faint inner glow.
+- A rust-red mane and a beard of curled ringlets, in the manner of Mesopotamian sculpture.
+- A short cape of overlapping russet plumes over the shoulders. A gold collar, gold armbands and a belt boss set with blue-and-gold rosettes. A pleated rust-red kilt with a woven border.
+- Palette: moss green #4a5a3a and cedar gold #c8a060 lead. Rust red and lapis blue are accents only.
+
+STYLE: Vellum's almanac plate style. Painted and grown-up, like a plate from an old atlas or a museum book: warm ink linework with muted colour washes (ochre, umber, oxblood, slate blue, gold) on parchment tones. Draw on Mesopotamian art for the dress and ornament: Old Babylonian clay masks, Assyrian palace reliefs and cylinder-seal carving. Keep the painterly texture and the moss-and-cedar colouring of Agora's chronicle plates, but hold it to the restraint of an atlas plate. Dramatic, but not gory.
+
+AVOID:
+- Any words, letters, cuneiform, signatures, watermarks, frames or logos in the picture.
+- Skulls and skull necklaces (Agora's chronicle plates use them, but Vellum's almanac plates do not), blood, gore, severed heads.
+- "Ancient evil" horror styling: a dripping maw, glowing red demonic eyes, black smoke, a fantasy-orc look.
+- Gamer-poster styling: rim-lit 3D render, lens flares, HUD, glossy plastic, anime.
+- Modern objects; Greek or Roman temples (use Mesopotamian mud-brick and cedar instead); European oak or pine forest.
+- Turning him into a tree-man or ent. He is a giant who lives in the forest, not made of it.
+- Real living people's likenesses.
+- A cropped close-up with no body: we need the costume and the hands as well as the face.

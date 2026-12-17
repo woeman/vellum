@@ -1,0 +1,35 @@
+Paste into Gemini (image generation). One image per prompt. Gemini follows descriptive paragraphs well, so the key instructions are repeated at the end. If it adds any text or a border, ask for "the same image with no text, no border".
+
+HUMBABA: CEDAR FOREST ENCOUNTER (SCENE PLATE) (Gemini)
+For: Vellum prototype page https://woeman.github.io/vellum/bestiary/humbaba.html, wide slot at the top of the page ("ART SLOT 1").
+Suggested file name: humbaba-cedar-forest.png (Vellum's story-picture shape: landscape 16:9).
+Do not save to GitHub. Give the image to Will as a download.
+
+PROMPT
+The moment before the fight in the Epic of Gilgamesh. Two travellers from the city of Uruk have reached the edge of the Cedar Forest, and its guardian Humbaba has already seen them. Aspect ratio 16:9, landscape orientation, high resolution.
+Composition: a wide landscape, with the viewpoint low behind the two travellers in the lower left third. They are small figures, seen from behind and the side, in Mesopotamian dress: belted kilts and fringed shawls. One carries an axe on his shoulder, and the other has stopped mid-step with a hand raised. Ahead of them the forest rises up a mountainside. Huge Lebanon cedars with flat, layered branches stand in tiers, with shafts of light between them. On the right, half hidden among the trunks and far larger than the travellers, Humbaba leans forward out of the shade. One great hand rests on a cedar trunk. His coiled face is turned towards them, calm and attentive. His amber eyes catch the light. Seven faint rings of pale gold light hang in the air around him, barely visible. Resin glints on the bark like rain. Birds are rising from the canopy all at once, and a monkey watches from a branch.
+Light: golden late afternoon, with a cool blue-green shadow inside the forest.
+Mood: awe and quiet. It is a guarded threshold, not an ambush. The viewer should feel that the travellers are the intruders.
+
+CHARACTER (match Agora's existing Humbaba, the card art at https://woeman.github.io/Agora/bestiary/art/humbaba.webp and the chronicle plates at https://woeman.github.io/Agora/bestiary/art/chronicles/humbaba-1.webp, -2.webp and -3.webp):
+- A huge, heavy, broad-shouldered forest giant: a low, solid stance and oversized hands and head. Dignified and watchful, not snarling. He is a keeper, not a brute.
+- Skin the green-brown of moss on weathered bronze, with moss and cedar sprigs growing in the creases.
+- The face is the key feature. It is built from coils: a tight spiral on each cheek and across the brow, like a coiled rope or the coils of an entrail, with heavy brows, a broad flat nose, a wide mouth and two short tusks at the lower corners. The eyes are amber, with a faint inner glow.
+- A rust-red mane and a beard of curled ringlets, in the manner of Mesopotamian sculpture.
+- A short cape of overlapping russet plumes over the shoulders. A gold collar, gold armbands and a belt boss set with blue-and-gold rosettes. A pleated rust-red kilt with a woven border.
+- Palette: moss green #4a5a3a and cedar gold #c8a060 lead. Rust red and lapis blue are accents only.
+
+STYLE: Vellum's almanac plate style. Painted and grown-up, like a plate from an old atlas or a museum book: warm ink linework with muted colour washes (ochre, umber, oxblood, slate blue, gold) on parchment tones. Draw on Mesopotamian art for the dress and ornament: Old Babylonian clay masks, Assyrian palace reliefs and cylinder-seal carving. Keep the painterly texture and the moss-and-cedar colouring of Agora's chronicle plates, but hold it to the restraint of an atlas plate. Dramatic, but not gory.
+
+AVOID:
+- Any words, letters, cuneiform, signatures, watermarks, frames or logos in the picture.
+- Skulls and skull necklaces (Agora's chronicle plates use them, but Vellum's almanac plates do not), blood, gore, severed heads.
+- "Ancient evil" horror styling: a dripping maw, glowing red demonic eyes, black smoke, a fantasy-orc look.
+- Gamer-poster styling: rim-lit 3D render, lens flares, HUD, glossy plastic, anime.
+- Modern objects; Greek or Roman temples (use Mesopotamian mud-brick and cedar instead); European oak or pine forest.
+- Turning him into a tree-man or ent. He is a giant who lives in the forest, not made of it.
+- Real living people's likenesses.
+- Burning buildings, ruins or a red sky (those belong to Agora's "The Cedar God" plate, not this moment).
+- Making the heroes look like Greek or Norse warriors, or giving them armour and helmets.
+
+KEY POINTS (restated): painted atlas plate on parchment tones; a dignified coiled-face forest giant in moss green and cedar gold; Lebanon cedars; seven faint gold rings; no skulls, no gore, no text.
