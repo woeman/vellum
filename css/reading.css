@@ -41,6 +41,7 @@ body.night .sr-row { border-bottom-color: rgba(232, 195, 122, .15); }
 body.night .sr-type { color: #e8c37a; }
 body.night .sr-sub, body.night .sr-type.sr-summary { color: #a99c7c; }
 body.night .sr-sum { color: #cdbf9b; }
+body.night .sr-row:hover .sr-title { color: #f3d28f; }
 
 /* ---------- Myths: Read now / Traditions / Echoes ---------- */
 .modes { display: flex; border: 1px solid rgba(90, 70, 48, .4); border-radius: 3px; margin: 4px 0 12px; overflow: hidden; }

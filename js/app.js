@@ -18,7 +18,7 @@
     const back = R ? R.returning(location.hash || "#/") : null;
     let q = back && back.state && back.state.q;
     if (!q && scope === "all") { try { q = JSON.parse(sessionStorage.getItem("vellum-q-all") || "null"); sessionStorage.removeItem("vellum-q-all"); } catch (e) {} }
-    const box = S.mount(host, Object.assign({ scope, query: q || "", hide: $view.querySelector(".collection-body") }, opts));
+    const box = S.mount(host, Object.assign({ scope, query: q || "", hide: [...$view.querySelectorAll(".collection-body, .modes")] }, opts));
     if (R) R.listShown(opts.listLabel, () => ({ label: box.label() || opts.listLabel, state: Object.assign({ q: box.query() }, opts.state ? opts.state() : {}) }));
     return box;
   }

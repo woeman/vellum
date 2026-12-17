@@ -18,7 +18,7 @@
       REGIONS.forEach(r => {
         const readable = r.stories.filter(s => s.ready || s.md).length;
         const cont = continentOf(r.id).name;
-        add("myths", "Tradition", r.name + " myths", `${readable} to read · ${r.stories.length} stories`, "#/myths/" + r.id,
+        add("myths", "Tradition", r.name, `${readable} to read · ${r.stories.length} stories`, "#/myths/" + r.id,
           r.name + " " + cont, r.blurb, { rank: 1 });
         r.stories.forEach(s => {
           const type = s.ready ? "Illustrated story" : s.md ? "Retelling" : "Summary";
@@ -86,7 +86,7 @@
     const run = () => {
       const q = input.value.trim();
       clear.hidden = !q;
-      if (opts.hide) opts.hide.hidden = !!q;
+      [].concat(opts.hide || []).forEach(el => { if (el) el.hidden = !!q; });
       if (!q) { out.innerHTML = ""; return; }
       const list = find(q, scope);
       out.innerHTML = list.length
