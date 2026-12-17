@@ -1,59 +1,43 @@
 # The Twelve Labours of Heracles
 
-*Retold from Apollodorus, Library 2.4 to 2.5.*
+*Retold from Apollodorus, Library 2.4 to 2.5, with Euripides, Heracles as the variant.*
 
-Heracles was the son of Zeus and Alcmena, the wife of Amphitryon. Zeus stretched one night into three so that he might take Amphitryon's likeness and lie with her. Alcmena bore two sons: Heracles, the elder by a night, and Iphicles, Amphitryon's own. When the boy was eight months old, Hera sent two great serpents to his cradle. He rose and strangled them with both hands.
+Heracles was the son of Zeus and Alcmene. Zeus took the form of her husband Amphitryon and lengthened the night so that he might lie with her. She bore twin sons: Heracles by Zeus, the elder by one night, and Iphicles by Amphitryon. When the boy was eight months old Hera sent two great serpents into the bed to kill him. Alcmene cried out, but Heracles woke and strangled them with his bare hands.
 
-After he had driven the Minyans from Thebes and killed their king, Hera's jealousy drove him mad. He threw his own children by Megara, and two children of Iphicles, into the fire. He condemned himself to exile. Thespius purified him. At Delphi the priestess first called him Heracles, for until then he had been Alcides, and ordered him to dwell in Tiryns and serve Eurystheus for twelve years, performing the ten labours the king set him. When the tasks were done, she said, he would be immortal.
+He was taught to drive a chariot by Amphitryon, to wrestle by Autolycus, to shoot by Eurytus, to fence by Castor, and to play the lyre by Linus. In a rage he struck Linus with the lyre and killed him. Amphitryon sent him away to tend cattle. At eighteen he slew the lion of Cithaeron and wore its skin thereafter. He mutilated the heralds of Erginus who came demanding tribute from Thebes, then armed by Athena he killed Erginus and the Minyans and forced them to pay double. Amphitryon fell in that battle. Creon of Thebes gave him his daughter Megara, and they had sons.
 
-Euripides places the madness after the labours, when Heracles has already returned from the underworld.
+Hera, jealous, drove Heracles mad. He flung the children he had by Megara, and two children of Iphicles, into the fire. He exiled himself, was purified by Thespius, and went to Delphi. The priestess named him Heracles, for until then he had been called Alcides, and told him to dwell in Tiryns and serve Eurystheus for twelve years, performing the ten labours that king set him. When they were done he would be immortal. Euripides places the madness after the labours are finished.
 
-## The Nemean lion
+## The first labours
 
-Eurystheus ordered him first to bring the skin of the Nemean lion, an invulnerable beast begotten by Typhon. Heracles tracked it to a cave with two mouths. He blocked one entrance, entered the other, and choked the lion in his arms. He carried the skin to Mycenae. Eurystheus, terrified, forbade him the city and ordered that future trophies be shown outside the gates.
+Eurystheus forbade Heracles the city and received his trophies outside the gates, speaking through the herald Copreus. First he ordered the skin of the Nemean lion, an invulnerable beast born of Typhon. Heracles stayed with Molorchus at Cleonae and bade him wait thirty days: if he returned, sacrifice to Zeus Saviour; if not, to him as a hero. He tracked the lion, found his arrows useless, blocked one mouth of its cave and strangled it. He brought the pelt to Mycenae. Eurystheus hid in a bronze jar.
 
-## The Lernaean hydra
+The second labour was to kill the Lernaean hydra, a swamp creature with nine heads, eight mortal and one immortal. Heracles forced it out with fiery arrows. When he cut a head two grew. A crab bit his foot; he crushed it. His nephew Iolaus seared the necks with brands so that no heads returned. Heracles buried the immortal head under a rock and dipped his arrows in the hydra’s gall. Eurystheus refused to count the labour because Iolaus had helped.
 
-As a second labour he was ordered to kill the Lernaean hydra, a swamp creature with nine heads, eight mortal and one immortal. Heracles, with his nephew Iolaus, drove it from its lair. As he cut the heads, Iolaus burned the stumps so that new ones could not grow. A crab came to the hydra's aid; Heracles crushed it. He buried the immortal head under a rock and dipped his arrows in the poison. Eurystheus would not count the labour, because Iolaus had helped.
+Third he must bring the Cerynitian hind alive to Mycenae. It had golden horns and was sacred to Artemis. He hunted it a whole year without killing or wounding it. At last, as it crossed the river Ladon, he shot it, caught it, and carried it on his shoulders through Arcadia. Artemis and Apollo met him; he said Eurystheus had commanded it, and she let him pass. He delivered the hind alive.
 
-## The Ceryneian hind
+Fourth he was to bring the Erymanthian boar alive. It ravaged Psophis from Mount Erymanthus. On the way the centaur Pholus entertained him and opened a jar of wine. The scent drew the other centaurs; Heracles drove them with brands. He wounded Chiron, whose wound would not heal; Chiron later gave his immortality to Prometheus and died. Heracles drove the boar into deep snow, trapped it, and brought it to Mycenae. Pholus died when he dropped a poisoned arrow on his foot.
 
-Third, he was to bring the Ceryneian hind alive to Mycenae. It had golden horns and was sacred to Artemis. Heracles hunted it a whole year without wounding it. When it fled to the river Ladon he caught it. Artemis and Apollo confronted him; he appeased them by blaming Eurystheus, and carried the beast alive to the city.
+## The middle labours
 
-## The Erymanthian boar
+The fifth labour was to clean the cattle-yard of Augeas in a single day. The stalls had not been cleared for years. Heracles promised Augeas a tenth of the cattle if he succeeded. He breached the walls and turned the rivers Alpheus and Peneus through the yard so that the flood carried the dung away. Augeas refused to pay. Eurystheus would not count the labour, saying it had been done for hire.
 
-Fourth, he was ordered to bring the Erymanthian boar alive. Passing through Pholoe he was entertained by the centaur Pholus. When Heracles opened a jar of wine the other centaurs smelled it and attacked. He drove them off, and in the fight an arrow struck Chiron. The wound could not be healed, and Chiron gave up his immortality. Heracles trapped the boar in deep snow and brought it to Mycenae.
+Sixth he must drive away the Stymphalian birds. These carnivorous birds filled the lake of Stymphalus in Arcadia. Athena gave Heracles brazen castanets made by Hephaestus. He climbed a mountain and clashed them. The birds rose in fear and he shot them as they flew.
 
-## The stables of Augeas
+The seventh labour was to bring the Cretan bull. Some say it was the bull that carried Europa for Zeus; others that Poseidon sent it from the sea for Minos to sacrifice, and that Minos spared it for its beauty so that the god made it savage. Minos told Heracles to catch it himself. He did, showed it to Eurystheus, and let it go. The bull wandered through the mainland and later came to Marathon.
 
-The fifth labour was to clean the stables of Augeas, king of Elis, in a single day. Augeas had great herds whose dung had not been cleared for years. Heracles agreed for a tenth of the cattle, then diverted the rivers Alpheus and Peneus through the yards and washed them clean. Augeas refused the payment. Eurystheus would not count the labour, because Heracles had been promised a wage.
+Eighth he was ordered to fetch the man-eating mares of Diomedes, king of the Bistones in Thrace and son of Ares. Heracles sailed with volunteers, overpowered the grooms and drove the mares to the sea. He left them with Abderus, who was killed by them. Heracles fought the Bistones, killed Diomedes and fed him to the mares, founded the city of Abdera over Abderus’s grave, and delivered the mares. Eurystheus set them free; wild beasts destroyed them on Olympus.
 
-## The Stymphalian birds
+## The far labours
 
-Sixth, he was to drive away the birds of the Stymphalian lake. Athena gave him bronze castanets made by Hephaestus. He clashed them from a mountain; the birds rose in fear and he shot them down.
+The ninth labour was to bring the belt of Hippolyte, queen of the Amazons. Admete, daughter of Eurystheus, desired it. The Amazons lived by the river Thermodon; they raised only girls and removed the right breast so that it would not hinder the javelin. Heracles sailed with volunteers. At Paros the sons of Minos killed two of his men; he killed them in turn and took the sons of Androgeus as hostages. He helped Lycus against the Bebryces and slew their king Mygdon. Hippolyte came out and promised the belt, but Hera, in the shape of an Amazon, told the others that the strangers meant to seize the queen. The Amazons charged. Heracles, thinking he had been betrayed, killed Hippolyte, took the belt and fought free. On the way home he stopped at Troy, where a sea-monster threatened Hesione. He saved her on condition that Laomedon give him the mares Zeus had given for Ganymede. Laomedon refused, and Heracles threatened war.
 
-## The Cretan bull
+Tenth he must fetch the cattle of Geryon from the island Erythia near the edge of Ocean. Geryon had three bodies joined at the waist. His cattle were red, herded by Eurytion and guarded by the two-headed dog Orthus. Heracles crossed Europe and Libya, set up pillars at the boundary of Europe and Libya, and when the heat of the sun oppressed him he aimed his bow at the god. The sun, admiring his boldness, gave him a golden cup in which he crossed the ocean. On Erythia he killed Orthus and Eurytion, then shot Geryon by the river Anthemus. He sailed back in the cup, returned it to the sun, and drove the cattle toward Mycenae. Hera sent a gadfly that scattered them. Heracles filled the river Strymon with stones so that it could no longer be crossed by boat, gathered the cattle and delivered them. Eurystheus sacrificed them to Hera.
 
-Seventh, he was ordered to bring the Cretan bull. Poseidon had sent it to Minos, who failed to sacrifice it; the god made it savage. Heracles caught it, brought it to Mycenae, and released it. It later ravaged Marathon.
+## The last labours
 
-## The mares of Diomedes
+Eurystheus would not count the hydra or the stables, so he set two more. The eleventh was to fetch the golden apples of the Hesperides. Earth had given them to Zeus and Hera at their wedding. They grew on Mount Atlas among the Hyperboreans, guarded by a hundred-headed dragon and by the nymphs Aegle, Erytheia, Hesperia and Arethusa. Heracles seized the shape-shifting Nereus and forced him to show the way. In Libya he wrestled Antaeus, who grew stronger when he touched the earth, and lifted him clear and broke him. In Egypt he killed Busiris, who sacrificed strangers on the altar of Zeus. He freed Prometheus by shooting the eagle that tore his liver, and offered Chiron in his place. Prometheus advised him not to take the apples himself but to send Atlas. Heracles took the sky on his own shoulders. Atlas fetched three apples, then refused to resume the burden. Heracles asked him to hold the sky a moment while he padded his head with the lion-skin; Atlas took the sky again and Heracles walked away with the apples. Some say he killed the dragon and plucked them himself. He brought the apples to Eurystheus, who gave them back; Athena returned them to the garden, for they might not be set down anywhere else.
 
-Eighth, he was to bring the man-eating mares of Diomedes, king of the Bistones. Heracles overpowered the grooms and drove the mares to the sea. He left them with Abderus, who was killed by them. Heracles killed Diomedes and fed him to the mares, then founded the city of Abdera over the grave. He brought the mares to Eurystheus, who set them free; wild beasts later destroyed them on Olympus.
+The twelfth labour was to bring Cerberus from Hades. The dog had three heads, a dragon’s tail and snakes along its back. Heracles first went to Eleusis and was initiated, after purification, as the adoptive son of Pylius. He descended by the mouth at Taenarum. The shades fled from him except Meleager and the phantom of Medusa. He raised Theseus, who had been bound, but when he tried to raise Pirithous the earth shook and he let go. He wrestled Menoetes, herdsman of Hades, and broke his ribs; Persephone asked that he be spared. Pluto said he might take Cerberus if he mastered him without weapons. Heracles gripped the heads, endured the bites of the tail, and carried the dog up by the way of Troezen. He showed it to Eurystheus and returned it to Hades.
 
-## The belt of Hippolyte
-
-Ninth, he was ordered to fetch the belt of Hippolyte, queen of the Amazons, for Eurystheus' daughter. The Amazons lived by the river Thermodon and raised only girls. Heracles sailed with volunteers. Hera stirred the Amazons to battle; Heracles killed Hippolyte and took the belt. On the way home he killed the sons of Minos on Paros, aided the Trojans against a sea-monster for the horses of Laomedon, and was cheated of his reward.
-
-## The cattle of Geryon
-
-Tenth, he was to bring the red cattle of Geryon, a three-bodied giant who lived on the island of Erytheia. Heracles crossed the ocean in the cup of the Sun. He killed the herdsman Eurytion and the two-headed dog Orthus, then shot Geryon. Driving the cattle home he fought robbers, and Hera sent a gadfly that scattered the herd. He delivered them to Eurystheus, who sacrificed them to Hera.
-
-## The apples of the Hesperides
-
-Because the hydra and the stables were not counted, Eurystheus set two more labours. The eleventh was to fetch the golden apples of the Hesperides, which Earth had given to Hera at her marriage. They grew on Atlas' mountain among the Hyperboreans, guarded by a dragon. Heracles seized the shape-shifting Nereus to learn the way. He killed Antaeus, who drew strength from the earth, by lifting him, and Busiris, who sacrificed strangers. He shot the eagle that fed on Prometheus' liver and freed the Titan. Prometheus advised him to send Atlas for the apples. Heracles took the sky on his shoulders; Atlas fetched the apples, then refused to take the sky back. Heracles tricked him into holding it while he adjusted a pad, and walked away with the fruit. Athena later returned the apples.
-
-## Cerberus
-
-The twelfth labour was to bring Cerberus from Hades. The dog had three heads, a dragon's tail, and snakes along its back. Heracles was initiated at Eleusis, then descended by Taenarum. He freed Theseus, who had been bound there, but could not free Pirithous. He wrestled Menoetes, the herdsman of Hades, and broke his ribs. Entering without weapons he seized Cerberus until the beast yielded, then carried it up to Eurystheus and back again.
-
-When the labours were finished Heracles was free of his service, though other wars and wanderings still lay before him.
+When the labours were finished Heracles had paid the price the oracle set. The arrows dipped in the hydra’s blood remained with him, and the lion-skin he wore until the end.
