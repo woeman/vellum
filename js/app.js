@@ -162,13 +162,13 @@
       <p class="lede">How the great scriptures are built: their parts, languages and ages. Described as each tradition and scholars describe them, without taking sides.</p>
       <div class="collection-search"></div>
       <div class="collection-body">
-      <div class="availability-note"><strong>Guides and overviews</strong>These pages explain the texts and traditions. Full scriptures and chapter reading are not yet available in Vellum.</div>
+      <div class="availability-note"><strong>Guides and readers</strong>Eleven of these can be read here in a public-domain English translation, chapter by chapter. Each page says which translation it is and what is not here yet.</div>
       ${TEXTS.map(t => `
         <a class="card link" href="#/texts/${t.id}">
           <div class="sigil">${t.sigil}</div>
           <div class="title">${esc(t.name)}</div>
           <div class="meta">${esc(t.readers)}</div>
-          <span class="availability-label">${t.id === "vodou" ? "Tradition guide" : "Overview and structure"}</span>
+          <span class="availability-label">${window.VellumReader && VellumReader.has(t.id) ? "Guide and reader" : t.id === "vodou" ? "Tradition guide" : "Overview and structure"}</span>
           <div class="clear"></div>
         </a>`).join("")}
       <h3>When they took shape</h3>
@@ -184,7 +184,10 @@
     collectionSearch("texts", { placeholder: "Search the text guides", label: "Search sacred texts", listLabel: "All texts" });
   }
 
-  function structureHTML(t) {
+  // L (from VellumReader.linker) turns books, bars and dots that can be read into links
+  function structureHTML(t, L) {
+    L = L || (window.VellumReader && VellumReader.has(t.id) ? VellumReader.linker(t.id) : null);
+    const bookLink = b => L && L.book(b);
     if (t.shape === "shelves") {
       return t.shelves.map(sh => {
         const total = sh.groups.reduce((a, g) => a + g.books.length, 0);
@@ -194,11 +197,11 @@
           <div class="shelf-row">
             ${sh.groups.map(g => `<div class="group" style="--n:${Math.max(g.books.length, 1.6)}">
               ${g.name ? `<div class="group-name">${esc(g.name)}</div>` : ""}
-              <div class="spines">${g.books.map(() => `<span class="spine"></span>`).join("")}</div>
+              <div class="spines">${g.books.map(b => bookLink(b) ? `<a class="spine" href="${bookLink(b)}" title="${esc(b)}" aria-label="Read ${esc(b)}"></a>` : `<span class="spine"></span>`).join("")}</div>
             </div>`).join("")}
           </div>
           <details class="booklist"><summary>${t.id === "bible" || t.id === "tanakh" ? "List the " + total + " books" : "What's inside"}</summary>
-            <ul>${sh.groups.map(g => (g.name ? `<li class="gname">${esc(g.name)}</li>` : "") + g.books.map(b => `<li>${esc(b)}</li>`).join("")).join("")}</ul>
+            <ul>${sh.groups.map(g => (g.name ? `<li class="gname">${esc(g.name)}</li>` : "") + g.books.map(b => `<li>${bookLink(b) ? `<a href="${bookLink(b)}">${esc(b)}</a>` : esc(b)}</li>`).join("")).join("")}</ul>
           </details>
         </div>`;
       }).join("");
@@ -213,14 +216,16 @@
     if (t.shape === "bars") {
       const mx = Math.max(...t.bars);
       return `<div class="bars" role="img" aria-label="${esc(t.barLabel)}">
-          ${t.bars.map((v, i) => `<div class="bar${t.barMarks[i + 1] ? " mark" : ""}" style="height:${(v / mx * 100).toFixed(1)}%" title="${i + 1}: ${v} verses"></div>`).join("")}
+          ${t.bars.map((v, i) => L && L.chapter(i + 1)
+            ? `<a class="bar${t.barMarks[i + 1] ? " mark" : ""}" href="${L.chapter(i + 1)}" style="height:${(v / mx * 100).toFixed(1)}%" title="${i + 1}: ${v} verses" aria-label="Read ${i + 1}"></a>`
+            : `<div class="bar${t.barMarks[i + 1] ? " mark" : ""}" style="height:${(v / mx * 100).toFixed(1)}%" title="${i + 1}: ${v} verses"></div>`).join("")}
         </div>
         <div class="bar-legend">${esc(t.barLabel)}</div>
-        <ul class="bar-marks">${Object.entries(t.barMarks).map(([k, v]) => `<li><b>${k}</b> ${esc(v)} (${t.bars[k - 1]} verses)</li>`).join("")}</ul>`;
+        <ul class="bar-marks">${Object.entries(t.barMarks).map(([k, v]) => `<li>${L && L.chapter(+k) ? `<a href="${L.chapter(+k)}"><b>${k}</b> ${esc(v)}</a>` : `<b>${k}</b> ${esc(v)}`} (${t.bars[k - 1]} verses)</li>`).join("")}</ul>`;
     }
     if (t.shape === "grid") {
       const g = t.grid; let dots = "";
-      for (let i = 1; i <= g.total; i++) dots += `<div class="dot${i > g.split ? " b" : ""}">${i}</div>`;
+      for (let i = 1; i <= g.total; i++) dots += L && L.chapter(i) ? `<a class="dot${i > g.split ? " b" : ""}" href="${L.chapter(i)}" aria-label="Chapter ${i}">${i}</a>` : `<div class="dot${i > g.split ? " b" : ""}">${i}</div>`;
       return `<div class="dotgrid">${dots}</div>
         <div class="bar-legend"><span style="color:var(--ink-soft)">●</span> ${esc(g.a)} &nbsp; <span style="color:var(--oxblood)">●</span> ${esc(g.b)}</div>`;
     }
@@ -253,19 +258,22 @@
     const t = TEXTS.find(x => x.id === id);
     if (!t) return viewTexts();
     const item = { key: "text:" + t.id, kind: t.id === "vodou" ? "Tradition guide" : "Text guide", title: t.name, sub: "Sacred texts", href: "#/texts/" + t.id };
+    const readable = !!(window.VellumReader && VellumReader.has(t.id));
     $view.innerHTML = `
       ${R ? R.backLink("#/texts", "All texts") : `<a class="back" href="#/texts">‹ All texts</a>`}
       ${art("art/texts/" + t.id + ".webp", "hero")}
       <h2>${esc(t.name)}</h2>
+      ${readable ? VellumReader.tabs(t.id, "overview") : ""}
       ${R ? R.bar(item) : ""}
       <p class="lede">${esc(t.oneLine)}</p>
-      <div class="availability-note"><strong>${t.id === "vodou" ? "Tradition guide" : "Overview only"}</strong>${t.id === "vodou" ? "Explore this living tradition below. It has no single canonical book; the groups and names are a guide, not a scripture index." : "Explore its background and structure below. Full-text reading is not yet available; the book and chapter labels describe the contents."}</div>
+      ${readable ? VellumReader.overviewNote(t.id) : `<div class="availability-note"><strong>${t.id === "vodou" ? "Tradition guide" : "Overview only"}</strong>${t.id === "vodou" ? "Explore this living tradition below. It has no single canonical book; the groups and names are a guide, not a scripture index." : "Explore its background and structure below. Full-text reading is not yet available; the book and chapter labels describe the contents."}</div>`}
       <dl class="facts-dl">
         <dt>Read by</dt><dd>${esc(t.readers)}</dd>
         <dt>Language</dt><dd>${esc(t.language)}</dd>
         <dt>When</dt><dd>${esc(t.when)}</dd>
       </dl>
       <h3>How it is built</h3>
+      ${readable ? `<p class="small">Tap a part to read it, or see the <a href="#/texts/${t.id}/contents">contents</a>.</p>` : ""}
       ${structureHTML(t)}
       <h3>Worth knowing</h3>
       <ul class="facts">${t.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
@@ -694,7 +702,9 @@
     });
     if (window.Globe) Globe.mount(null);
     document.body.classList.remove("is-cover");
-    if (a === "texts") b ? viewText(b) : viewTexts();
+    const parts = h.split("/");
+    if (a === "texts" && parts.length > 2 && typeof VellumReader !== "undefined" && VellumReader.route($view, parts, structureHTML)) {}
+    else if (a === "texts") b ? viewText(b) : viewTexts();
     else if (a === "myths") b ? viewRegion(b) : viewMyths();
     else if (a === "read") viewReader(b);
     else if (a === "prose") viewProse(b);
