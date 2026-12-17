@@ -46,13 +46,23 @@ fine). After the merge GitHub crops and resizes it, converts it to WebP and move
 | Echoes pictures | `incoming/echo-art/<echo-id>.png` | 1200×675 landscape | ChatGPT, Gemini |
 | Continent tiles | `incoming/continent-art/<continent-id>.png` | 1024×1024 square | ChatGPT, Gemini |
 | Sacred text headers | `incoming/text-art/<text-id>.png` | 1200×900 (4:3) | ChatGPT, Gemini |
+| Prometheus comic panels | `incoming/comic-art/prometheus-<01 to 08>.png` | 1200×900 (4:3), no words or speech bubbles | ChatGPT, Gemini |
 | Constellation pictures | `incoming/constellation-art/<constellation-id>.png` | 1024×1024 square | ChatGPT, Gemini |
 | Star chart drawings | `incoming/constellation-drawing/<constellation-id>.png` | 1024×1024, **transparent background, PNG** | ChatGPT |
 | Star sign drawings | `incoming/zodiac-drawing/<sign-id>.png` | 1024×1024, **transparent background, PNG** | ChatGPT |
 | Story retellings | `dropins/stories/<story-id>.md` | Markdown, 350 to 3,000 words | Grok |
+| Longer retellings (replace a short one) | `dropins/longer/<story-id>.md` | Markdown, 500 to 3,000 words | Grok |
+| Echoes essays | `dropins/echoes/<echo-id>.md` | Markdown, 450 to 800 words | Grok |
 
 A retelling saved as `dropins/stories/<story-id>.md` turns that story's "Soon" label into a "Read" link the
 moment it is merged. A story that already has text keeps its own.
+
+A story whose text is short (the names under "Longer retellings" in WANTED.md) can be replaced: save the fuller
+retelling as `dropins/longer/<story-id>.md` and the app reads it instead of the short one. An Echoes page with no
+essay (names under "Echoes essays") takes one from `dropins/echoes/<echo-id>.md`, written like a retelling: the
+shared story told across cultures, one culture after another, with what they share and where they differ.
+
+The full set of ready prompts for the current gaps is in `docs/prompts/fill-2026-12-17.md`.
 
 Files up to 12 MB for pictures and 60 KB for a retelling.
 

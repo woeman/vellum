@@ -8,24 +8,24 @@ const COMICS = {
     region: "greek",
     sources: "Hesiod, Theogony and Works and Days; Aeschylus, Prometheus Bound",
     md: "stories/greek/prometheus.md",
-    // art: false until the panels are in art/myths/prometheus/. Then delete this line and put ready: true back on the story in REGIONS.
+    // art: false until the panels are in art/myths/prometheus/ (drop-in slot "comic-panel"). The app switches the comic on by itself once all 8 are there.
     art: false,
     panels: [
-      { art: "art/myths/prometheus/panel-01.png", scene: "The potter Titan",
+      { art: "art/myths/prometheus/panel-01.webp", scene: "The potter Titan",
         caption: "Before there was fire on earth, the Titan Prometheus, whose name means Forethought, shaped the first people out of clay and river water." },
-      { art: "art/myths/prometheus/panel-02.png", scene: "The trick at Mekone",
+      { art: "art/myths/prometheus/panel-02.webp", scene: "The trick at Mekone",
         caption: "When gods and mortals met to divide a sacrifice, Prometheus wrapped the bones in shining fat and hid the meat inside an ox's stomach. Zeus chose the fat. Ever since, people burn the bones for the gods and keep the meat." },
-      { art: "art/myths/prometheus/panel-03.png", scene: "Zeus withholds fire",
+      { art: "art/myths/prometheus/panel-03.webp", scene: "Zeus withholds fire",
         caption: "Zeus saw the trick and was furious. 'Let them eat their meat raw,' he said, and he hid fire from mankind." },
-      { art: "art/myths/prometheus/panel-04.png", scene: "The fennel stalk",
+      { art: "art/myths/prometheus/panel-04.webp", scene: "The fennel stalk",
         caption: "Prometheus climbed to the hearth of the gods and carried off a glowing ember, hidden inside a hollow stalk of giant fennel." },
-      { art: "art/myths/prometheus/panel-05.png", scene: "Fire among mortals",
+      { art: "art/myths/prometheus/panel-05.webp", scene: "Fire among mortals",
         caption: "Down below, the ember became a hearth. People cooked, worked bronze, and sat up past dark. Aeschylus has Prometheus say he taught them every art." },
-      { art: "art/myths/prometheus/panel-06.png", scene: "Pandora's jar",
+      { art: "art/myths/prometheus/panel-06.webp", scene: "Pandora's jar",
         caption: "Zeus answered with a gift: Pandora, shaped by Hephaestus and given to Prometheus's brother Epimetheus, Afterthought. She opened her jar, and sorrows flew out. Only Hope stayed inside." },
-      { art: "art/myths/prometheus/panel-07.png", scene: "Chained in the Caucasus",
+      { art: "art/myths/prometheus/panel-07.webp", scene: "Chained in the Caucasus",
         caption: "Prometheus was chained to a crag at the edge of the world. Each day an eagle tore at his liver, and each night it grew back." },
-      { art: "art/myths/prometheus/panel-08.png", scene: "Heracles' arrow",
+      { art: "art/myths/prometheus/panel-08.webp", scene: "Heracles' arrow",
         caption: "Generations later, the hero Heracles passed that way, shot the eagle, and broke the chains. Fire stayed with us." }
     ]
   }

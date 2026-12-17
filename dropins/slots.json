@@ -59,6 +59,101 @@
       "what": "A prose retelling in Markdown: # title, blank line, *source line in italics*, then paragraphs. Grok writes these."
     },
     {
+      "id": "story-longer",
+      "title": "Longer retellings (replace a short one)",
+      "kind": "markdown",
+      "dir": "dropins/longer",
+      "ext": [
+        "md"
+      ],
+      "maxKB": 60,
+      "list": true,
+      "ids": {
+        "list": [
+          "ladon",
+          "enuma",
+          "simurgh",
+          "rostam",
+          "rostam-rakhsh",
+          "kaveh",
+          "vritra",
+          "orochi",
+          "koschei",
+          "frog-princess",
+          "dobrynya",
+          "dragon-prince",
+          "leshy",
+          "domovoi",
+          "rusalka",
+          "twelve-months",
+          "mawu-lisa",
+          "coyolxauhqui",
+          "tenochtitlan",
+          "tollan",
+          "calendar",
+          "hero-twins",
+          "maize-people",
+          "popol-creation",
+          "ixchel",
+          "dangun",
+          "sun-moon",
+          "heungbu-nolbu",
+          "kongjwi-patjwi",
+          "woodcutter-fairy",
+          "princess-bari",
+          "jumong",
+          "cheoyong",
+          "tiger-persimmon",
+          "green-frog",
+          "nights-frame",
+          "sinbad-whale",
+          "sinbad-roc",
+          "ali-baba",
+          "city-of-brass",
+          "hatim-tai"
+        ]
+      },
+      "rules": {
+        "title": true,
+        "sourceLine": true,
+        "minWords": 500,
+        "maxWords": 3000,
+        "only": true
+      },
+      "what": "A fuller retelling that replaces a story's short text (under 350 words today). Same Markdown as story retellings, at least 500 words. Grok writes these."
+    },
+    {
+      "id": "echo-text",
+      "title": "Echoes essays",
+      "kind": "markdown",
+      "dir": "dropins/echoes",
+      "ext": [
+        "md"
+      ],
+      "maxKB": 60,
+      "list": true,
+      "ids": {
+        "script": {
+          "file": "js/data-myths.js",
+          "expr": "ECHOES.map(e => e.id)"
+        }
+      },
+      "done": {
+        "script": {
+          "file": "js/data-myths.js",
+          "expr": "ECHOES.filter(e => e.md).map(e => e.id)"
+        }
+      },
+      "rules": {
+        "title": true,
+        "sourceLine": true,
+        "minWords": 350,
+        "maxWords": 1500,
+        "only": true
+      },
+      "what": "The essay under an Echoes page: the shared story told across cultures, side by side. Markdown like a retelling, 450 to 800 words. Grok writes these."
+    },
+    {
       "id": "region-art",
       "title": "Region tiles",
       "kind": "image",
@@ -137,6 +232,37 @@
         }
       },
       "what": "4:3. A respectful still life or manuscript scene for the text. No holy figures' faces."
+    },
+    {
+      "id": "comic-panel",
+      "title": "Prometheus comic panels",
+      "kind": "image",
+      "from": "incoming/comic-art",
+      "to": "art/myths/prometheus",
+      "format": "webp",
+      "size": [
+        1200,
+        900
+      ],
+      "fit": "cover",
+      "list": true,
+      "outName": {
+        "match": "^prometheus-(\\d\\d)$",
+        "path": "art/myths/prometheus/panel-$1"
+      },
+      "ids": {
+        "list": [
+          "prometheus-01",
+          "prometheus-02",
+          "prometheus-03",
+          "prometheus-04",
+          "prometheus-05",
+          "prometheus-06",
+          "prometheus-07",
+          "prometheus-08"
+        ]
+      },
+      "what": "4:3. One panel of the Prometheus comic, numbered in story order (the scene for each number is in docs/prompts/fill-2026-12-17.md). Painted, no words or speech bubbles in the picture: the app prints the caption underneath."
     },
     {
       "id": "constellation-art",

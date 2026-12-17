@@ -724,9 +724,26 @@
     DROPINS.list("story-text").forEach(it => REGIONS.forEach(r => r.stories.forEach(s => {
       if (s.id === it.name && !s.md && !s.ready) { s.md = DROPINS.url(it); added++; }
     })));
+    // A fuller retelling saved as dropins/longer/<story-id>.md replaces that story's short built-in text.
+    DROPINS.list("story-longer").forEach(it => REGIONS.forEach(r => r.stories.forEach(s => {
+      if (s.id === it.name) { s.md = DROPINS.url(it); added++; }
+    })));
+    // An essay saved as dropins/echoes/<echo-id>.md fills an Echoes page that has none.
+    DROPINS.list("echo-text").forEach(it => ECHOES.forEach(e => {
+      if (e.id === it.name && !e.md) { e.md = DROPINS.url(it); added++; }
+    }));
+    // Comic panels saved through incoming/comic-art/ turn the Prometheus comic on once every panel is there.
+    const panels = DROPINS.list("comic-panel");
+    Object.keys(COMICS).forEach(id => {
+      const c = COMICS[id];
+      if (c.art !== false || !c.panels.every(p => panels.some(it => it.path === p.art))) return;
+      c.panels.forEach(p => { p.art = DROPINS.url(p.art); });
+      delete c.art;
+      REGIONS.forEach(r => r.stories.forEach(s => { if (s.id === id) { s.ready = true; added++; } }));
+    });
     if (added) {
       POOL = buildPool();
-      if (/^#\/?$|^#\/?(?:myths(?:\/|$)|tale\/|traditions|saved)/.test(location.hash) || !location.hash) route();
+      if (/^#\/?$|^#\/?(?:myths(?:\/|$)|tale\/|traditions|saved|echoes\/|read\/)/.test(location.hash) || !location.hash) route();
     }
   });
 })();

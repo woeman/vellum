@@ -1,6 +1,9 @@
 {
  "about": "Made by tools/dropins.mjs build. Do not edit by hand; it is rebuilt after every merge.",
  "slots": {
-  "story-text": []
+  "story-text": [],
+  "story-longer": [],
+  "echo-text": [],
+  "comic-panel": []
  }
 }
