@@ -683,7 +683,7 @@
   /* ---------- router ---------- */
   function route() {
     if (disposeHeavensDrawings) { disposeHeavensDrawings(); disposeHeavensDrawings = null; }
-    if (R) R.dispose();
+    if (typeof R !== "undefined" && R) R.dispose();
     const h = location.hash.replace(/^#\/?/, "");
     const [a, b] = h.split("/");
     const tab = { "": "today", texts: "texts", myths: "myths", read: "myths", prose: "myths", echoes: "myths", tale: "myths", traditions: "myths", heavens: "heavens" }[a] || "today";
