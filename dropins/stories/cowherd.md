@@ -2,64 +2,36 @@
 
 *Chinese. Retold from Richard Wilhelm’s “The Herd Boy and the Weaving Maiden,” in The Chinese Fairy Book, translated by F. H. Martens.*
 
-The Herd Boy was the child of poor people. When he was twelve years old he took service with a farmer and herded the farmer’s cow. After a few years the cow had grown large and fat, and her hair shone like yellow gold. She was a cow of the gods.
+The herd boy’s parents had almost nothing. When he was twelve, a farmer hired him to mind one cow. He walked her out each day. As the years passed she grew heavy, and her coat turned the colour of gold. He began to wonder whether she belonged among ordinary cattle at all.
 
-## The sea in heaven
+## The golden cow
 
-One day, while he had her out at pasture in the mountains, she spoke to him in a human voice.
+They were high in the mountains when she spoke to him. She used a human voice. She told him the seventh day had come. On that day the nine daughters of the White Jade Ruler bathed in the Sea of Heaven. The seventh daughter, she said, was fairer and wiser than her sisters. She spun the silk of clouds for the King and Queen of Heaven, and she watched the weaving that girls did on earth. That was why she was called the Weaving Maiden. If he took her clothes while she was bathing, he might marry her and live as an immortal.
 
-This is the seventh day, she said. The White Jade Ruler has nine daughters, and they bathe this day in the Sea of Heaven. The seventh daughter is beautiful and wise beyond all measure. She spins the cloud-silk for the King and Queen of Heaven, and she watches over the weaving that maidens do on earth. For that reason she is called the Weaving Maiden. If you go and take away her clothes while she bathes, you may become her husband and gain immortality.
+He asked how a boy from the fields could climb to heaven. The cow said she would carry him. He got onto her back. Clouds poured out from under her hooves, and the ground fell away. The air whistled past him. They moved faster than lightning. Then she stopped and told him they were there.
 
-But she is up in heaven, said the Herd Boy, and how can I get there?
+He stood among groves of green stone. The trees were jade. The grass was jasper, and the flowers were coral. A square sea lay in the middle of that country. Its waves were green. Golden fish moved under them, and strange birds flew over the water singing. Far across the sea he saw nine girls bathing. Their clothes lay on the shore.
 
-I will carry you there, said the yellow cow.
-
-The Herd Boy climbed onto the cow’s back. In a moment clouds streamed from her hooves, and she rose into the air. About his ears there was a whistling like wind. They flew as swiftly as lightning. Suddenly the cow stopped.
-
-Now we are here, she said.
-
-The Herd Boy saw forests of chrysoprase and trees of jade. The grass was jasper. The flowers were coral. In the middle of that splendour lay a great four-square sea, covering some five hundred acres. Its green waves rose and fell. Fish with golden scales swam in it. Magic birds flew above it and sang. Even from a distance he could see the nine maidens in the water. They had laid their clothes on the shore.
-
-Take the red clothes, quickly, said the cow, and hide with them in the forest. Though she ask you for them never so sweetly, do not give them back until she has promised to become your wife.
-
-The Herd Boy got down from the cow’s back, seized the red clothes, and ran. At the same moment the nine maidens saw him and were frightened.
-
-O youth, they cried, where do you come from, that you dare to take our clothes? Put them down again quickly.
-
-The Herd Boy did not let their words trouble him. He crouched behind one of the jade trees. Eight of the maidens came ashore and put on their clothes.
-
-Our seventh sister, they said, whom heaven has destined to be yours, has come to you. We will leave her alone with you.
+The cow told him to take the red clothes at once, hide in the forest, and hold them until the maiden promised to marry him, no matter how gently she begged. He slid down, caught up the red clothes, and ran. The nine girls saw him and cried out. They asked who he was, and they ordered him to put the clothes back. He dropped behind a jade tree and stayed silent. Eight of them came out, dressed, and said heaven had meant their seventh sister for him. Then they left her.
 
 ## The willow
 
-The Weaving Maiden was still crouching in the water. The Herd Boy stood before her and laughed.
+The Weaving Maiden stayed down in the water. The boy stood on the bank and laughed. He offered her the clothes if she would promise to be his wife.
 
-If you will promise to be my wife, he said, then I will give you your clothes.
+She refused. She was a daughter of the Ruler of the Gods, and she could not marry unless her father commanded it. She told him to give the clothes back, or her father would punish him.
 
-That did not suit the Weaving Maiden.
+The golden cow answered for him. Fate had joined the two of them, she said. She would arrange the marriage, and the Ruler of the Gods would not object.
 
-I am a daughter of the Ruler of the Gods, she said, and I may not marry without his command. Give back my clothes quickly, or my father will punish you.
+The maiden said a cow had no sense, and no cow could arrange a marriage. The cow pointed to an old willow on the shore. If the tree spoke, she said, then heaven wanted the match.
 
-The yellow cow said, You have been destined for each other by fate. I will be glad to arrange your marriage, and your father, the Ruler of the Gods, will make no objection. Of that I am sure.
+The maiden asked the willow.
 
-The Weaving Maiden said, You are an unreasoning animal. How could you arrange our marriage?
-
-The cow said, Do you see that old willow tree there on the shore? Ask it. If the willow tree speaks, then heaven wishes your union.
-
-The Weaving Maiden asked the willow.
-
-The willow answered in a human voice.
-
-This is the seventh day. The Herd Boy his court to the Weaver doth pay.
-
-The Weaving Maiden was satisfied. The Herd Boy laid down her clothes and went on ahead. She put them on and followed him. They became husband and wife.
+The willow spoke with a human voice. It said the seventh day had come, and the herd boy had come to court the weaver. The maiden accepted what the tree said. The boy set her clothes on the shore and walked ahead. She dressed and followed. They became husband and wife.
 
 ## The Silver River
 
-After seven days she took leave of him.
+Seven days later she said she had to leave. The Ruler of Heaven had ordered her back to her weaving. If she stayed longer, she feared his punishment. She told the boy they would meet again.
 
-The Ruler of Heaven has ordered me to look after my weaving, she said. If I delay too long I fear that he will punish me. Although we have to part now, we will meet again in spite of it.
+She left. He ran after her. When he had almost caught her, she drew a long pin from her hair and marked a line across the sky. The line became a river of silver. They stood on opposite banks and looked for each other.
 
-She went away. The Herd Boy ran after her. When he was quite near, she took one of the long needles from her hair and drew a line across the sky. The line became the Silver River. They stood on either side, separated by the river, and watched for each other.
-
-Since that time they meet once every year, on the eve of the seventh day. When that time comes, all the crows in the world of men fly up and form a bridge, and the Weaving Maiden crosses the Silver River. On that day no crow is seen in the trees from morning to night. A fine rain often falls on the evening of the seventh day. Women and grandmothers say to one another that those are the tears the Herd Boy and the Weaving Maiden shed at parting. For that reason the seventh day is a rain festival.
+From that year they meet once, on the eve of the seventh day. The crows of the human world fly up and make a bridge, and she crosses the Silver River on it. All that day no crow sits in a tree. A fine rain often falls that evening. Women and grandmothers say the rain is the tears of the herd boy and the weaving girl as they part. The seventh day is kept as a rain festival.
