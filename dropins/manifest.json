@@ -3,8 +3,36 @@
  "slots": {
   "story-text": [
    {
+    "name": "aeneas",
+    "path": "dropins/stories/aeneas.md"
+   },
+   {
     "name": "argonauts",
     "path": "dropins/stories/argonauts.md"
+   },
+   {
+    "name": "baldr",
+    "path": "dropins/stories/baldr.md"
+   },
+   {
+    "name": "churning",
+    "path": "dropins/stories/churning.md"
+   },
+   {
+    "name": "cowherd",
+    "path": "dropins/stories/cowherd.md"
+   },
+   {
+    "name": "ganesha",
+    "path": "dropins/stories/ganesha.md"
+   },
+   {
+    "name": "ganga",
+    "path": "dropins/stories/ganga.md"
+   },
+   {
+    "name": "gilgamesh",
+    "path": "dropins/stories/gilgamesh.md"
    },
    {
     "name": "heracles",
@@ -15,12 +43,36 @@
     "path": "dropins/stories/icarus.md"
    },
    {
+    "name": "jamshid",
+    "path": "dropins/stories/jamshid.md"
+   },
+   {
     "name": "janus",
     "path": "dropins/stories/janus.md"
    },
    {
+    "name": "numa",
+    "path": "dropins/stories/numa.md"
+   },
+   {
+    "name": "nun",
+    "path": "dropins/stories/nun.md"
+   },
+   {
+    "name": "nuwa",
+    "path": "dropins/stories/nuwa.md"
+   },
+   {
+    "name": "odin-runes",
+    "path": "dropins/stories/odin-runes.md"
+   },
+   {
     "name": "orpheus",
     "path": "dropins/stories/orpheus.md"
+   },
+   {
+    "name": "osiris",
+    "path": "dropins/stories/osiris.md"
    },
    {
     "name": "persephone",
@@ -35,8 +87,32 @@
     "path": "dropins/stories/pyramus.md"
    },
    {
+    "name": "ra-night",
+    "path": "dropins/stories/ra-night.md"
+   },
+   {
+    "name": "rabbit-moon",
+    "path": "dropins/stories/rabbit-moon.md"
+   },
+   {
+    "name": "ragnarok",
+    "path": "dropins/stories/ragnarok.md"
+   },
+   {
     "name": "romulus",
     "path": "dropins/stories/romulus.md"
+   },
+   {
+    "name": "savitri",
+    "path": "dropins/stories/savitri.md"
+   },
+   {
+    "name": "scheherazade",
+    "path": "dropins/stories/scheherazade.md"
+   },
+   {
+    "name": "sinbad",
+    "path": "dropins/stories/sinbad.md"
    },
    {
     "name": "theseus",
@@ -45,6 +121,22 @@
    {
     "name": "troy",
     "path": "dropins/stories/troy.md"
+   },
+   {
+    "name": "utgard",
+    "path": "dropins/stories/utgard.md"
+   },
+   {
+    "name": "weighing",
+    "path": "dropins/stories/weighing.md"
+   },
+   {
+    "name": "yggdrasil",
+    "path": "dropins/stories/yggdrasil.md"
+   },
+   {
+    "name": "ymir",
+    "path": "dropins/stories/ymir.md"
    }
   ],
   "story-longer": [],
