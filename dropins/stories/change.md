@@ -2,42 +2,48 @@
 
 *Chinese. Retold from the Huainanzi, Benjing, as translated by Mori Masako in Asian Ethnology 54 (1995) and in the Chinese Text Project English rendering; the Lanming account of Yi and Chang'e in Mori’s translation; Mori’s account of the monsters; and Gan Bao’s Soushenji, no. 351, in the East Asia Student translation.*
 
-In the reign of Yao the ten suns came up at the same time. They stood together in the sky, and their heat fell on the fields all at once. The grain scorched where it stood. The grasses died beside it. People went out in the morning to look for food and came back with empty hands. They searched the fields again, and the fields gave them nothing. There was no harvest left to gather, and no grass left for the animals. Heat stood over the roads from morning until the light should have failed, and the light did not fail, because every sun was still in the sky. People sat in the shade of walls that gave no cool. The rivers ran low. Dust lifted when anyone walked.
+In the reign of Yao the ten suns appeared at the same time. They scorched the grain, and they scorched the grasses. The people had nothing to eat.
 
-The heat was not the only harm. Yayu struck at the people. Zaochi struck at them. Jiuying struck at them. The great wind struck at them. The boar Fengxi struck at them. The long serpent struck at them. Fengxi was a wild boar, greedy without limit, and he ate the crops that the suns had left. People who had gone looking for food met these harms on the roads and at the water.
+The ten suns were not the only harm in that reign. Yayu, Zaochi, Jiuying, the great wind, Fengxi, and the long serpent all caused harm to the people. Yayu was a monster with nine human faces. Jiuying was a monster of fire and water. Fengxi had the nature of a wild boar. His greed had no limit, and his desire had no limit. He was a beast that ate the crops in the fields, and the people who had nothing to eat had those crops taken from them as well.
 
 ## The campaign
 
-Yao sent Yi against these harms. Yi took his bow and went out to the places where the harms were.
+Yao sent Yi against these harms. Yi was a master archer. His skill with the bow was known even in the distant country of Yue.
 
-He came to the plain of Chouhua. Zaochi was on that plain. Yi met him there and destroyed him.
+Yi destroyed Zaochi on the plain of Chouhua.
 
-Then he came to the Xiongshui river. Jiuying was in that water. Yi went down to the bank and killed Jiuying in the Xiongshui.
+Yi killed Jiuying in the water of the Xiongshui river.
 
-At the marsh of Qingqiu the great wind was loose over the water and the reeds. Yi bound the great wind at Qingqiu and held it there.
+Yi bound the great wind at the marsh of Qingqiu.
 
-He lifted his bow to the sky. The ten suns were still burning what remained of the crops. He shot the suns above. When he looked down, Yayu was on the ground below, and he killed Yayu there.
+Yi shot the ten suns above, and he killed Yayu below.
 
-At Dongting the long serpent was in the water. Yi killed the long serpent at Dongting.
+Yi slew the long serpent at Dongting.
 
-In the mulberry forest he met Fengxi, the boar that had been eating the crops. Yi did not kill him there. He took Fengxi prisoner.
+In the mulberry forest Yi took Fengxi prisoner.
 
-The people rejoiced. They set Yao over them as their ruler. After that, for the first time, people measured the roads. They marked how far one place lay from another, whether the ground between them was rough or easy, and whether a journey was near or far. A traveller could know the length of a road, and whether it ran over hard ground or level ground.
+The people rejoiced, and they placed Yao over them as their ruler. At that time, for the first time, the distances between wide regions and narrow regions were measured, and so were perilous ground and easy ground, and places that were far and places that were near. Those distances were measured as roads.
 
 ## The drug
 
-Later Yi went to the Queen Mother of the West and asked her for the drug that keeps a person from dying. She gave him the drug, and he brought it home. Chang'e stole the drug from him. The drug was no longer in Yi's keeping.
+Later Yi made a difficult journey westward and came to a rocky mountain. That mountain was Kunlun, at the western end of the earth. It faced northwest. The emperor’s palace stood there. The hill was eight hundred miles square and ten thousand feet high. Its walls had nine faces, and each face had a gate. A Kaiming beast guarded each gate. A hundred gods gathered on that rocky mountain, which had eight corners and stood on the Red River. No one except Yi had been able to climb that rocky peak.
+
+To the north of the Kaiming stood the miraculous food, the Zhu tree, and the Wenyu tree. To the east of the Kaiming, witches held the drug that keeps a person from dying, and they guarded it against death.
+
+Yi climbed Kunlun to obtain that drug. To the west of Kunlun stood the Zhu tree, the Yu tree, the Xuan tree, and the tree that keeps a person from dying. To the east stood the Shatang tree and the Langgan tree. To the south stood the Jiang tree. To the north stood the Bi tree and the Yao tree. The Dan River flowed there, and one who drank its water did not die. If a person climbed the first peak, Liangfeng, that person did not die. If a person climbed farther, to the second peak, Xuanpu, that person could become a spirit and control the wind and the rain. The top of the third peak was heaven. Kunlun was the passage between earth and heaven, and a paradise where trees bore jewels.
+
+On that mountain Yi asked the Queen Mother of the West for the drug that keeps a person from dying. He obtained the drug from her. Chang'e, his wife, stole the drug.
 
 ## The divination
 
-Before Chang'e left, she asked You Huang to divine for her with pegs. She stood by while he cast them.
+When Chang'e was about to go, she asked You Huang for a peg divination.
 
-You Huang looked at what the pegs showed. The reading was good, he said. She would go quickly, like a young woman leaving for the household she was to join. She would travel west, and she would travel alone, with no companion on the road. If the sky went dark around her, she was not to fear it, and she was not to start at the dark. After that, he said, things would go well for her, and her way would prosper. He set the pegs down.
+You Huang’s reading was auspicious. Fly fast, little sister, he said. Alone you shall go to the west. If you meet dark skies, do not be afraid, and do not be startled. After that you are about to have great prosperity.
 
 ## The flight
 
-Chang'e left the earth with the drug and went towards the moon. She took the western road, and she took it alone. The sky darkened on that road. She gave her body to the moon. There she became the toad. The dark shape people see on the face of the moon is that toad. No one on the earth could call her back from that place.
+Chang'e went towards the moon with the drug she had stolen. She went west, alone. She entrusted her body to the moon, and there she became the moon toad. The people of that time saw the figure on the moon as a toad.
 
 ## Yi left behind
 
-Yi was left on the earth. The drug was gone, and Chang'e was gone. He lost heart. He made no further effort. He stayed where he was, and he did not go after her.
+Yi was left behind. He was filled with sorrow and loss. He was completely discouraged, and he forgot himself. He made no more effort, and he could not continue. He did not know the origin of the drug that keeps a person from dying.
