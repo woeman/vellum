@@ -26,4 +26,4 @@ While Ahi guarded them, the waters had been held like cows taken by a robber. Wh
 
 ## Fear after the blow
 
-After he had killed the dragon, fear took Indra’s heart. He wondered who would come to avenge the dragon. He crossed ninety-nine flowing rivers, like a hawk frightened across the sky. Even the killer of Vritra knew fear. Then he stood as king of all that moves and all that does not move, of the tame and the horned, ruling living people. The mountain was open, the cave was broken, and the Seven Rivers were running down to the sea.
+After he had killed the dragon, fear took Indra’s heart. He wondered who would come to avenge the dragon. He crossed ninety-nine flowing rivers, like a hawk frightened across the sky. Even the killer of Vritra knew fear after the blow. Then he stood as king of all that moves and all that does not move, of the tame and the horned, ruling living people. The mountain was open, the cave was broken, and the Seven Rivers were running down toward the sea.
