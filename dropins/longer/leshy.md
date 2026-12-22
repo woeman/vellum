@@ -1,31 +1,39 @@
 # The Leshy
 
-*Russian. Retold from the accounts of the Lyeshy in W. R. S. Ralston’s Songs of the Russian People, drawing on nineteenth-century Russian collections.*
+*Russian. Retold from the accounts of the Lyeshy in W. R. S. Ralston’s Songs of the Russian People.*
 
-Before a hunter entered the deep woods, he laid bread with salt, or a salted pancake, on a tree stump. He left that gift for the leshy, the master of the forest. The leshy could change his shape and his height. At one moment he stood taller than the pines. At another he was shorter than the grass. Often he looked like a peasant in a sheepskin, without a belt, the left skirt crossed over the right. He had no eyebrows and no eyelashes. Sometimes he had only one eye.
+A man walked a forest road and met another traveller. They talked as they went. Then the ground went soft under his feet. He was standing in a swamp. A laugh broke out. He looked round, and the stranger stood a little way off, grinning. The man had been chatting with the leshy, who had taken a traveller’s shape and led him off the path.
 
-## Gifts in the forest
+## Off the path
 
-In the Perm country the peasants prayed to him once a year. They gave him leaf tobacco, which he liked. In some districts a hunter left him the first animal he took, and left it in an oak wood. In the Olonets government a herdsman gave the leshy a cow each summer. If he did not, people said the whole herd would be destroyed. In the Archangel government the herdsmen pleased him, and he watched the village cattle while they pastured. In Little Russia he was said to protect the wolves. When a household did not conciliate him, he took the milk from the cows.
+When the forests were larger, the leshy was often at this work. Sometimes he moved the landmarks. Sometimes he took the likeness of a tree that neighbours used to steer by, and a walker who trusted that tree lost the road.
 
-All the birds and beasts of the forest were under his care. His favourite was the bear, and the bear was his only servant. When the leshy had drunk too much, the bear watched over him and guarded him from the water-sprites. When squirrels and field-mice moved in troops from one forest to another, the neighbours said the leshies were driving their flocks. In 1843 a great many squirrels appeared in certain districts. The neighbours said a leshy in Vyatka had gambled his squirrels away to a leshy in Vologda, and that the lost animals were on their way to the new master.
+At night a forest-keeper heard a child wailing in the trees. Another night he heard groans, as if someone lay dying. He walked straight on and did not follow the sound. A keeper who followed such a cry might step into a foaming stream where no stream had ever been.
 
-When the leshy went round his woods, the forest roared and the trees shook. At night he slept in a hut deep in the timber. A late traveller took that hut. The leshy came as a whirlwind. The door rattled and the roof heaved, and the trees roared, until the traveller left.
+A passer-by set his foot on a fresh trail. The leshy had covered his own steps with sand, or leaves, or snow, and the man who struck that trail grew bewildered. He took off his shoes and turned the linings. He turned his shirt inside out as well. Then he found his way again.
 
-## Led astray
+Before a hunter went into the deep woods, he laid a piece of bread, or a pancake, sprinkled with salt, on the stump of a tree, and left it for the leshy.
 
-He liked to play in the woods. He sprang from branch to branch and rocked as if in a cradle. In some places people called him the rocker for that reason. He clapped his hands, laughed, and imitated the neigh of a horse, the lowing of a cow, and the bark of a dog. His laugh could be heard for versts. When the wind made the woods resound, people said it was his voice. What others called an echo, they said was his call, meant to draw a hunter or a woodcutter onto dangerous ground.
+A man came home from the woods and fell ill. His friends said he had crossed the leshy’s track. He wrapped bread and salt in a clean cloth, carried them into the forest, said a prayer over the offering, and left it there.
 
-In the old days, when the forests were larger, a traveller met a man on the road and fell into talk with him. The talk went on until the traveller found himself in a swamp. A laugh sounded. The leshy stood a little way off, grinning. He had taken the form of a traveller. At other times he moved the landmarks, or took the likeness of a tree by which people steered, and the traveller lost the way. A forest-keeper at night heard a child crying. The safe course was to walk straight on and not follow the sound. If he followed, he might fall into a rushing stream where no stream had been.
+On another road a traveller felt dust blown into his eyes. His cap flew off his head. A sledge froze tight to the ground, and the driver could not start it. People said the leshy was at his tricks, and they warned one another not to go into the forest.
 
-Wherever the leshy walked, he covered his tracks with sand, leaves, or snow. A passer-by stepped on that fresh trail. He grew bewildered and could not find the path. He took off his shoes and turned the linings, and he turned his shirt inside out. Then he found the way again. The leshy also blew dust into people’s eyes, knocked their caps off, and froze a sledge to the ground. A saying warned people not to go into the forest, because the leshy played tricks there. A man came out of the woods and fell ill. The household said he had crossed the leshy’s track. To be cured, he wrapped bread and salt in a clean cloth, carried them to the forest, said a prayer over the offering, and left it.
+A man who wished to call the leshy cut young birches and laid them in a circle, tops inward. He took off his cross, stood inside the circle, and called the leshy Grandfather. The leshy came.
 
-## The woman and the merchant
+## The hut in the timber
 
-Some leshies lived alone. Some had a wife and children. The forest women were hairy. In a Little Russian story a woman found a baby leshy lying on the ground and crying. She covered it with her cloak. The mother came and rewarded her with a pot of burning coals. The coals turned into gold pieces.
+At night the leshy slept in a hut deep in the woods. A belated traveller reached that hut in the dark and went in to shelter. He had scarcely settled when the door rattled. The roof heaved. Outside, the trees bent and writhed, and a howl ran through the forest. The leshy had come as a whirlwind to turn the guest out of the hut he meant for himself.
 
-A man who wished to call a leshy cut young birches and laid them in a circle with the tops inward. He took off his cross, stood inside, and called, “Grandfather.” The leshy came at once. Another man went into the forest on St John’s Eve. He felled an aspen so that it fell toward the east. He stood on the stump, faced east, bent, and looked between his feet. He asked the leshy to appear not as a wolf, a raven, or a burning fir, but as a man like himself. The leaves whispered, and the leshy came in human shape. He offered a bargain: help, in return for the man’s soul.
+If the guest would not leave, he ran the risk of losing his way the next day, or of being swallowed in a swamp.
 
-When leshies married, the wedding was loud, and storms went with it. If the procession crossed a village, cottages were damaged. If it crossed a forest, trees fell. A peasant would not lie down to sleep on a forest path, for fear the wedding train would crush him. In the Archangel government people saw a whirlwind and said a leshy was dancing with his bride. On the second day the pair went to the bath. A person passed, and the newly married couple splashed water over him.
+## The crying baby
 
-In an Archangel story, one leshy quarrelled with two others over forest rights. They beat him, tied his hands, and left him. A travelling merchant came that way and freed him. The leshy was grateful. He sent the merchant home in a whirlwind, and afterwards he did much for him. The merchant went home through woods that were no longer closed against him.
+A woman found a baby leshy lying naked on the ground and crying. She covered it with her cloak. After a time the mother came, a forest woman, and rewarded her with a pot of burning coals. Afterwards the coals turned into golden ducats.
+
+## The bound leshy
+
+Two leshies quarrelled with a third over forest rights. They fought with trees and rock. They beat him, tied his hands so tightly that he could not move, and left him.
+
+A travelling merchant came that way and freed the bound leshy. The leshy was grateful. He sent the merchant home in a whirlwind, and afterwards he did much for him.
+
+Another man went into the forest on St John’s Eve. He felled an aspen so that it fell toward the east. He stood on the stump, faced east, bent down, and looked between his feet. He asked the leshy not to come as a wolf, a raven, or a burning fir, but in the shape of a man. The leaves of the aspen whispered, as if a light wind had crossed them, and the leshy came looking like a man. He offered help, and he asked for the man’s soul in return.
