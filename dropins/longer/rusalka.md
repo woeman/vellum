@@ -4,7 +4,7 @@
 
 On a summer evening a rusalka might sit on the bank of a lake or a river, combing and plaiting her long green hair. She was remembered as a young woman of the water: fair, pale, and anxious, dressed in leaves or in a long white shift without a belt. Sometimes she clung to a mill-wheel and turned with it in the splash. If someone came near, she slipped back into the water.
 
-Zelenin gathered the reports that name her more exactly. She was one of the dead who had not died in the ordinary way. Drowned women, and women who died by their own hand or by violence and were not given a Christian burial, were said to become rusalki. Children who died unbaptized were remembered with them. In Ukraine those children are often called mavki. Ralston also records the smaller rusalki, with the look of seven-year-old girls, whom the peasants took for the souls of stillborn children and of children who died before baptism.
+She was one of the dead who had not died in the ordinary way. Drowned women, and women who died by their own hand or by violence and were not given a Christian burial, were said to become rusalki. Children who died unbaptized were remembered with them. In Ukraine those children are often called mavki. Smaller rusalki, with the look of seven-year-old girls, were taken for the souls of stillborn children and of children who died before baptism.
 
 If her hair dried, she died. So she stayed near the water, unless she had a comb. With a comb she could draw water by passing it through her hair. In winter the rusalki disappeared. They returned when the cold was over. In Little Russia they were said to appear on the Thursday of Holy Week. The Thursday before Whitsun was called their Easter.
 
@@ -28,4 +28,4 @@ When the week ended, some villages sent the rusalki away. On the first Monday of
 
 The child who died unbaptized was remembered for seven years. Each Whitsun the soul was said to fly about and ask to be christened. If someone who heard that cry spoke the baptismal words, the child was believed to go to heaven. A service on the first Monday of Peter’s Fast was held to do the same. If neither happened in seven years, the child was counted among the rusalki.
 
-After the wreaths were undone and the straw figure had gone to the field or the stream, the green week closed, and the dead who had no ordinary funeral had been remembered.
+After the wreaths were undone and the straw figure had gone to the field or the stream, the green week closed. The rusalki went back toward the water, and the living went home.
