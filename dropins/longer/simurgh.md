@@ -6,7 +6,7 @@ Sam, the great warrior of the early kings, was given a son whose hair was white 
 
 ## Left on Alborz
 
-Sam heard the reproaches, and with a sorrowful heart he took the child up Mount Alborz and left him there, to be destroyed by beasts. Alborz was the home of the Simurgh. The great bird was out seeking food for its young when it saw the baby lying on the hard rock, crying and sucking its fingers. The Simurgh did not take the child as prey. It lifted him and carried him to its own nest.
+Sam heard the reproaches, and with a sorrowful heart he took the child up Mount Alborz and left him there, to be destroyed by beasts. Alborz was the home of the Simurgh. The great bird was out seeking food for its young when it saw the baby on the hard rock, weeping, with his fingers in his mouth. The Simurgh did not take the child as prey. It lifted him and carried him to its own nest.
 
 A voice that was not earthly spoke to the Simurgh in that nest. It told the bird that the mortal child was given into its care, protected by divine power, and that the Simurgh should nourish him with a parent’s kindness. From the child, the voice said, would come in time the champion of the world, who would bring honour to the earth and to the Simurgh’s name. The young birds were kind to the infant. For several years the Simurgh fed him and kept him, and it taught him the speech of the country and trained his understanding, far from the houses of men.
 
