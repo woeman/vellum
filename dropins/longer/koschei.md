@@ -7,7 +7,7 @@ A king had three grown sons. One day Koschei the Deathless carried their mother 
 ## The horse under the hill
 
 No horse in the stables would stand for Ivan’s hand. An old woman asked why he walked with his head down. He told her to leave him. She met him a second time, and then he said he could not find a horse. She led him to a hill and told him to dig. Under the earth he found an iron plate locked with twelve padlocks. He opened the door and went down. A horse stood there, bound in twelve chains, and it broke them. Ivan took arms, paid the old woman, asked her blessing, and rode off.
-    10|
+
 He came to a mountain that no one could climb. His two brothers were waiting at the foot. An iron rock lay there. Whoever threw that rock against the mountain would open a road. The elder brothers could not lift it. Ivan threw it, and a ladder appeared. He pricked his little finger, let the blood fall into a glass, and told his brothers that if the blood turned black they should wait no longer, for he would be near death. Then he climbed alone.
 
 ## The oak and the egg
@@ -19,7 +19,7 @@ Ivan set out to find that death. He walked until hunger had nearly finished him.
 He returned to his mother, and she hid him. Koschei came in and said he felt ill. Ivan squeezed the egg, and Koschei bent double. Ivan stepped out, held the egg up, and said that Koschei’s death was in his hand. Koschei asked to be spared and offered friendship. Ivan smashed the egg, and Koschei died.
 
 ## The cut ladder
-    20|
+
 Ivan, his mother, and the king’s daughter set off together. It was agreed that Ivan would marry the princess. At the hill she asked him to go back for a wedding robe, a diamond ring, and shoes without a seam. He let the two women go down the ladder first. His brothers cut the ladder away. They threatened the women until both promised not to tell what had been done. The king mourned Ivan as dead.
 
 Ivan found the forgotten things. He tossed the ring from one hand to the other, and twelve youths carried him down from the mountain. In his father’s city he lodged with an old woman. She told him that the eldest brother meant to marry the princess, and that the princess would not wed until her ring, her dress, and her shoes were matched. Ivan gave the old woman the true things, one after another, and told her to say that she had made them. On the wedding day he reached the church before his brothers and married the bride. The king learned of the betrayal. He banished the two elder princes and made Ivan his heir.
