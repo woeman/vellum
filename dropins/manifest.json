@@ -1,7 +1,52 @@
 {
  "about": "Made by tools/dropins.mjs build. Do not edit by hand; it is rebuilt after every merge.",
  "slots": {
-  "story-text": [],
+  "story-text": [
+   {
+    "name": "argonauts",
+    "path": "dropins/stories/argonauts.md"
+   },
+   {
+    "name": "heracles",
+    "path": "dropins/stories/heracles.md"
+   },
+   {
+    "name": "icarus",
+    "path": "dropins/stories/icarus.md"
+   },
+   {
+    "name": "janus",
+    "path": "dropins/stories/janus.md"
+   },
+   {
+    "name": "orpheus",
+    "path": "dropins/stories/orpheus.md"
+   },
+   {
+    "name": "persephone",
+    "path": "dropins/stories/persephone.md"
+   },
+   {
+    "name": "perseus",
+    "path": "dropins/stories/perseus.md"
+   },
+   {
+    "name": "pyramus",
+    "path": "dropins/stories/pyramus.md"
+   },
+   {
+    "name": "romulus",
+    "path": "dropins/stories/romulus.md"
+   },
+   {
+    "name": "theseus",
+    "path": "dropins/stories/theseus.md"
+   },
+   {
+    "name": "troy",
+    "path": "dropins/stories/troy.md"
+   }
+  ],
   "story-longer": [],
   "echo-text": [],
   "comic-panel": []
