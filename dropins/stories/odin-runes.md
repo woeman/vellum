@@ -26,4 +26,4 @@ The hanging stands near the middle of Hávamál’s teaching. Before it Odin war
 
 Snorri never retells the hanging in the same words, but his Odin is continuous with the poem’s: a god who trades an eye at Mímir’s well, who listens to the head in Hel, who sends ravens to circle the world each dawn. Each ordeal is a different angle on one obsession—to read what is coming before it arrives. The tree ordeal is the most bare of all: no helper, no bargain with a giant, only the god alone with the wind and the wound until mystery yields.
 
-Hávamál promises mastery over many rune-uses, not a grammar lesson. The windy tree ordeal is how the High One says he won them; mortal hands that carve signs afterward do so under fate the Norns have already written at the well of Urðr.
+Hávamál promises mastery over many rune-uses, not a grammar lesson. The windy tree ordeal is how the High One says he won them; mortal hands that carve signs afterward do so under fate the Norns have already written at the well of Urðr. Listeners were meant to hear the boast and the warning together: power waits for those who endure the cost, and ruin for those who scratch signs they do not understand.
