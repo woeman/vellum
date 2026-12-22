@@ -1,21 +1,33 @@
 # Theseus and the Minotaur
 
-*Retold from Plutarch, Life of Theseus, and Apollodorus, Epitome 1.*
+*Greek. Retold from Plutarch, Life of Theseus, with Apollodorus, Epitome 1.7–1.11, and Bacchylides, Dithyramb 17.*
 
-After the death of Androgeus, son of Minos king of Crete, the Athenians were required to send a tribute of seven youths and seven maidens every nine years. Most writers say they were given to the Minotaur, the creature with the body of a man and the head of a bull that Pasiphae had borne to a bull sent by Poseidon, and shut in the Labyrinth that Daedalus had built. The Labyrinth was so cunningly made, with its tangled passages, that no one who entered could find the way out again.
+After Androgeus, son of Minos of Crete, died on Athenian soil, the Cretan king exacted a toll: every nine years seven youths and seven maidens were shipped to Knossos. Most writers say they were sent into the Labyrinth to feed the Minotaur, offspring of Pasiphaë and the bull Poseidon had driven out of the sea, a creature with a man’s frame and a bull’s head that Daedalus had walled inside a house of passages so twisting that none who entered could find the way out.
 
-## The voyage
+Theseus, son of Aegeus king of Athens, had already proved himself on the road from Troezen by clearing brigands from the Isthmus. He offered to sail with the third shipment, not as victim but as slayer. Before the black-prowed ship left harbour, Aegeus fastened a black sail to the yard, the colour of mourning, and begged his son to hoist white canvas if he lived to see Attica again. The crew rowed south; on Crete the Athenian youths were paraded before the palace, and Ariadne, daughter of Minos, looked at Theseus and chose him in her heart.
 
-Theseus, son of Aegeus king of Athens, volunteered to sail with the tribute. Before he left, Aegeus gave the ship a black sail, the colour of mourning, and told his son to raise a white one if he returned alive. Most historians and poets tell that when Theseus reached Crete, Ariadne, daughter of Minos, saw him and loved him. She promised to help if he would take her to Athens and make her his wife. He swore it with oaths.
+## The offer at Knossos
 
-## The thread
+Minos received the Athenians in a hall painted with bull-leapers and dolphins. Custom demanded that the youths go first to the monster, but Theseus stepped forward before the court as Aegeus’ son, conspicuous among the victims. Ariadne, watching from the women's seats, saw in him a hope against Crete’s pride. That night she came to the guest quarters with oil for his limbs and the plan that would either save twelve lives or add one more ghost to the maze.
 
-At her request Daedalus told her the way out of the Labyrinth. She gave Theseus a ball of thread. He tied one end to the door, drew the thread after him as he went in, and followed it back when the work was done. In the innermost part he found the Minotaur and killed him by smiting him with his fists. By night he sailed with Ariadne and the young Athenians who had been saved.
+## The thread in the dark
 
-## Naxos
+She went by night to Daedalus, who alone knew which corridors doubled back and which led to the centre. She brought Theseus a ball of thread and a hidden sword. When the hostages were driven to the Labyrinth’s mouth at dusk, he tied the thread to the stone doorpost and let it pay out behind him as he descended into lamplight and stench. Plutarch imagines the court above, nobles listening for roars that might mean the monster fed, mothers of the captives straining to hear returning feet.
 
-They put in at Naxos. There Dionysus saw Ariadne, loved her, and carried her off. Theseus left her on the island and continued home. Catullus, in poem 64, shows her waking alone on the shore of Dia as the ship draws away, still not believing what she sees. Plutarch records other accounts of her fate: some say she hanged herself when abandoned; others that she lived on Naxos with a priest of Dionysus.
+The passages narrowed until his shoulders brushed stone on both sides. Somewhere ahead something snorted and scraped hoof on grit. The thread on the floor was his only map back to the door where Athenian children waited, not knowing whether they would walk out free or be driven in one by one.
 
-## The black sail
+In the innermost chamber Theseus met the Minotaur. Apollodorus and Plutarch say he killed it with his fists where the walls pressed too close for a clean blade, beating it until the bellowing stopped. He rewound the thread through the turns and climbed out at dawn with blood on his knuckles and thirteen lives saved behind him.
 
-Theseus forgot the white sail. When the ship came in sight of Athens still under the black sail, Aegeus, watching from the height of the Acropolis, believed his son dead and threw himself into the sea that still bears his name. The tribute ended. Athens was free of the burden that Minos had laid upon it. On the way home Theseus put in at Delos, where he and the youths danced a dance that imitated the circling passages of the Labyrinth, still performed by the Delians in later times.
+## Naxos and the homeward run
+
+Priests had intended the morning for a public spectacle; instead the court woke to an empty maze and a smear of blood on the lintel. That night he gathered the Athenians, took Ariadne aboard, and stole from the harbour before Minos could muster pursuit. Oars bit the water while torches on the palace terrace still searched the roads. Wind carried them to Naxos. There Dionysus, in Bacchylides’ telling, came to claim the princess; Theseus left her on the shore and weighed anchor for home. Plutarch records harsher variants: some say she hanged herself when she saw the hull recede; others that she stayed on the island with a priest of the god. Catullus, in poem 64, shows her waking on Dia’s beach, still calling to a ship that will not turn, the wake the only answer.
+
+Theseus stood at the steering oar through the last night, exhausted and exultant. He forgot the white sail. At Sunium the lookout saw Athens under a clear dawn; on the Sacred Rock old Aegeus watched the horizon and read black canvas as death. He threw himself into the sea that still bears his name. The victor stepped ashore to a city freed from tribute and a throne bought with a father’s fall.
+
+In Athens the news of the black sail spread faster than the ship. Women who had sent sons on the tribute wept before the tidings were corrected; the error was the king’s alone, but the city felt both deliverance and orphanhood at once. Theseus buried Aegeus with full rites and took up rule in a hall still hung with mourning cloth.
+
+At Delos he led the rescued youths in a dance that traced the Labyrinth’s coils, a rite the Delians kept in later times. Minos sent ships, but the open sea and a favouring wind outpaced pursuit. On board the freed youths huddled under blankets, still smelling of the maze. Ariadne kept vigil beside the steering oar until Naxos rose like a dark tooth from the dawn swell.
+
+Generations later the Athenians built Theseus a shrine and showed the sword and sandals Aegeus had hidden under a rock at Troezen, relics of a prince who became a king through monsters slain and monsters spared. Children learned the thread before they learned the alphabet, and the black sail before they learned tragedy. The tributes ended, but the image of thirteen lives walking out of stone darkness remained the civic emblem of rescue bought at a price the hero did not at first understand.
+
+Athenians told the tale as proof that their polis could break a foreign yoke, and as a warning that triumph demands small obediences: one rope left black can turn rescue into royal mourning on the very day of deliverance.
