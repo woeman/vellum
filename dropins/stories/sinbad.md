@@ -1,0 +1,27 @@
+# The Voyages of Sinbad
+
+*Arabian. Retold from Sindbad the Seaman and Sindbad the Landsman, in The Book of the Thousand Nights and a Night, Volume 6, Richard F. Burton’s translation.*
+
+In Baghdad a porter named Sindbad the Landsman rested at the gate of a rich house and complained in verse of the difference between his load and the ease inside. The master heard him, called him in, fed him, and said they shared a name. He was Sindbad the Seaman. He told the porter that the wealth in that house had come only after seven voyages, and that each voyage had a tale.
+
+## The fish, the rukh, and the giant
+
+On the first voyage Sindbad had spent his father’s fortune and gone to sea with goods. The ship stopped at an island that was a great fish. When the travellers lit fires, the fish felt the heat and sank. Sindbad caught a wooden tub and drifted to another island. Grooms of King Mihrjan found him. They tethered mares on the shore so that stallions of the sea would come up and cover them, and the foals were worth a fortune. The king made Sindbad harbour-master. One day his old ship came in. The captain thought Sindbad drowned, but the name on the bales and the marks of their talk proved him. He sold the goods, returned to Baghdad, and grew richer than before.
+
+On the second voyage the ship left him asleep on an island. He saw a white dome, which was the egg of the rukh. The bird came and covered it. Sindbad tied himself to its leg with his turban. At dawn the rukh flew and set him down in a valley of diamonds, where serpents lived. Merchants threw down slaughtered meat so that diamonds would stick to it and eagles would carry the meat up. Sindbad tied himself under a carcass. An eagle lifted him to the mountain. He filled his clothes with stones, found the merchants, and came home.
+
+On the third voyage hairy apes cut the ship’s ropes and left the crew on a shore. In a castle a black giant roasted the captain and then another man each night. Sindbad and the others heated spits, blinded the giant, and fled in a boat they had built. The giant and two others hurled rocks. Most of the men died. On the next island a serpent swallowed Sindbad’s last companions. He bound planks about himself so the serpent could not swallow him, signalled a ship, and later found the goods he had left when the second voyage’s ship sailed without him. He came home again.
+
+## The cave, the old man, and the river of gems
+
+On the fourth voyage a storm wrecked the ship. Naked cannibals fed his companions a food that stole their wits, then fattened them. Sindbad would not eat, grew thin, and was forgotten. He escaped to people who gathered pepper. Their king married him to a noble woman. Then he learned the custom of the place: when one spouse died, the other was buried alive with the dead. His wife died. He was let down into a cavern of bones with bread and water. When others were lowered he took their food. A beast showed him a crack in the rock. He came out on the sea side with jewels from the dead, and a ship took him off. He told the captain he was a wrecked merchant, and he came home.
+
+On the fifth voyage merchants broke a rukh’s egg. The parent birds dropped rocks and sank the ship. Sindbad reached an island and carried a silent old man across a stream. The old man locked his legs round Sindbad’s neck and rode him day and night. Sindbad made wine in a gourd. The old man drank, loosened his hold, and Sindbad killed him with a stone. Sailors told him the rider was the Old Man of the Sea. At the City of Apes the people slept on the water, because apes came down at night. Sindbad gathered coconuts by throwing stones at the apes, who threw nuts back. He traded the nuts, bought cloves and pearls, and returned.
+
+On the sixth voyage the ship broke on a mountain. The shore was strewn with wrecks. A stream ran with rubies and pearls, and ambergris lay on the banks. His companions died one by one. Sindbad built a raft of aloes-wood, loaded it with gems, and rode the stream into a mountain. He came out at a city. An old man sheltered him. The raft wood sold for a high price. He went on to Sarandib, told the king his story, and carried the king’s gifts back to Baghdad.
+
+## The last voyage
+
+On the seventh voyage a storm drove the ship into a sea where huge fish rose. The ship broke. Sindbad clung to a plank, reached an island, and made another raft of sandalwood. The river carried him under a mountain to a city. An old man took him in, sold the sandalwood, and married him to his daughter. Each month the men of the city grew wings and flew. Sindbad asked one to carry him. High in the air he praised God, and fire came at the flyers. They threw him onto a mountain. Two youths gave him a gold staff. He struck a serpent that had swallowed a man to the waist, and the man came free. The flyer who had dropped him agreed to carry him home if he would not praise God on the way. His wife told him those flyers were brothers of devils, and that her father had not been one of them. They sold the goods and sailed to Basra, then to Baghdad. His people had counted twenty-seven years and given him up.
+
+Sindbad told the porter that this last voyage had ended his travelling. He vowed to go no more by land or sea. The porter asked pardon for the complaint at the gate. The two remained friends. Each day the porter came back, heard the next voyage, and went home with a hundred gold pieces.
