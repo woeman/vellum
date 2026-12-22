@@ -7,17 +7,17 @@ Earth, animals, and two failed makings already stood behind the makers. Mud had 
 ## The food of Paxil
 
 Yellow maize and white maize came from Paxil and from Cayala. Four animals carried the news and showed the way: the mountain cat, the coyote, a small parrot, and the crow. The makers reached a rich country. Yellow ears and white ears grew there, with pataxte and cacao, zapotes, anonas, jocotes, and honey. Small plants and large plants gave food of every kind. Maize was chosen for the flesh of people, and from that maize their blood was made.
-    10|
+
 Xmucane ground the yellow grain and the white grain. She made nine drinks. Strength and flesh came from that food, and the makers shaped a person’s muscles with it. They spoke of the first mother and the first father. Yellow maize and white maize became flesh. Maize dough became arms and legs. Only dough of maize meal entered the bodies of the first fathers, the four men.
 
 ## Four men who could see
 
 The first man was Balam Quitze. The second was Balam Acab. The third was Mahucutah. The fourth was Iqui Balam. No woman bore them, and they had no ordinary parents. Tepeu and Gucumatz, the Creator and the Maker, formed them. They looked like men, and they were men. They spoke, saw, heard, walked, and took things in their hands. They were handsome, with the figures of men.
 
-Intelligence was given to them. A glance showed them the thing at once. They saw far, and they knew what the world held. They looked out and saw the arch of the sky and the round face of the earth. Hidden things came to them without a journey. Their sight reached forests, rocks, lakes, seas, mountains, and valleys. The makers asked what they thought of themselves, whether they saw and heard, and whether speech and walking served them. The four men gave thanks. They said they had a mouth and a face, that they spoke, heard, thought, and walked, and that they knew the far and the near. They thanked the makers, and they thanked the grandmother and the grandfather.
+Intelligence was given to them. A glance showed them the thing at once. They saw far, and they knew what the world held. They looked out and saw the curve of the sky above them and the round earth below. Hidden things came to them without a journey. Their sight reached forests, rocks, lakes, seas, mountains, and valleys. The makers asked what they thought of themselves, whether they saw and heard, and whether speech and walking served them. The four men gave thanks. They said they had a mouth and a face, that they spoke, heard, thought, and walked, and that they knew the far and the near. They thanked the makers, and they thanked the grandmother and the grandfather.
 
 ## Mist on the eyes
-    20|
+
 The makers were not glad. It was not good, they said, that creatures of their making knew the large and the small. They asked one another what to do. The men’s sight, they said, should reach only what was near, and should see only a little of the earth’s face. Were these made beings to be gods as well? Would they fail to multiply when the sun rose? The makers said they would check those desires a little. What was made should not equal the makers, who see far and know all.
 
 The Heart of Heaven breathed mist into their eyes. Sight clouded, as a mirror clouds when breath falls on it. Their eyes were covered, and they saw clearly only what stood close. The far sight and the first knowledge of the four men were taken away. In that way the Heart of Heaven and the Heart of Earth made the grandfathers of the K’iche’.
