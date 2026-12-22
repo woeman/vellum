@@ -4,19 +4,21 @@
 
 ## The windy tree
 
-Odin drove his spear into his own side and climbed into the branches of the great ash. Wind tore at him there; the wood creaked and the nights crawled past—nine of them—while he hung as his own offering on the tree whose deepest root no living being can name. Hunger gnawed him. Thirst dried his throat. No hand reached up with bread; no friend raised a drinking-horn. Through each long hour the spear-wound stayed raw and the limb took his weight.
+Odin wounded himself with the spear and hung on the windy tree nine full nights, offered to himself on the ash whose root beneath the earth none can trace. Wind scoured him; the nights passed one by one. No one brought him bread; no one held out a horn. Hunger and thirst wore on him while the spear-thrust stayed open.
 
-On the last night he bent his head, peered along the trunk into the dark under the roots, and cried out as the runes rushed into his grip. His body failed; he dropped from the rope and struck the ground.
+When the nine nights were ended he looked down from where he hung, gazed below into the depth, and shrieked as he took the runes up. At once he fell back.
 
 ## Runes, songs, and mead
 
-When he stood again, sight and judgement had sharpened. Word called to word in his mind, and deed opened into deed. Nine mighty songs reached him from Bolthorn’s son, who was Bestla’s father, and he tasted the rare mead held in the cup called Othrörir. The signs he had torn from the tree stayed with him—marks of power that gods and singers had shaped long before men learned to scratch names on bone.
+When he stood again, sight and judgement had sharpened. Word called to word in his mind, and deed opened into deed. Nine mighty songs reached him from Bolthorn’s son, who was Bestla’s father, and he tasted the rare mead held in the cup called Othrörir.
+
+The runes he had won were not mere scratches: he knew how to carve them, stain them red, read what they meant, and put them to use in asking, pledging, sending, and hallowing sacrifice—always weighing a gift so that it did not swallow the prayer.
 
 ## Suttung’s mead
 
 He spoke later of how he tricked the mead away from Suttung. Long bargaining filled the giant’s hall; he kept talking while work went on in secret, until the drill named Rati had eaten through rock and opened a hole. He slid through the hole in serpent form, with stone corridors above him and below.
 
-Gunnloth waited in the treasure chamber. She pulled forward a golden stool and shared the brewed inspiration she kept for her kin. “Drink,” she said—and he did, again and again—knowing he could not walk out of giant-country without her.
+Gunnloth waited in the treasure chamber. On a golden stool she gave him the marvellous mead to drink, and he took it from her hands again and again, knowing he could not walk out of giant-country without her help.
 
 Then he spread wings and climbed the shaft as an eagle, the stolen vessels clamped in his beak. Mead splashed on the mountain as he flew; drops of it would feed skaldship among men forever after. Gunnloth remained below, crying in the hall.
 
