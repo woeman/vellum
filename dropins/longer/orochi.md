@@ -7,7 +7,7 @@ After he was driven from the High Plain of Heaven, Susanoo came down to Torikami
 ## The old couple and their daughter
 
 Susanoo asked who they were. The old man said he was an earthly deity, a child of the deity Great-Mountain-Possessor. His name was Foot-Stroking-Elder. His wife was Hand-Stroking-Elder, and their daughter was Kushinada-hime. Asked why they cried, the old man said they had once had eight daughters. Every year the eight-forked serpent of Koshi had come and eaten one. Now it was time for the serpent to come again. That was why they wept.
-    10|
+
 Susanoo asked what the creature looked like. Its eyes were red as winter-cherry. It had one body with eight heads and eight tails. Moss grew on its back, and cypress and cedar. Its length spread over eight valleys and eight hills. If one looked at its belly, the belly was always bloody and inflamed.
 
 ## The comb in the hair
@@ -17,8 +17,8 @@ Susanoo asked whether they would give him the daughter if she was theirs. The ol
 At once Susanoo changed Kushinada-hime into a close-toothed comb and stuck the comb in his hair. He told the parents to brew eightfold refined liquor. They were to make a fence with eight gates, set eight platforms at the gates, put a vat on each platform, fill each vat with the liquor, and wait.
 
 ## The eight vats
-    20|
-They prepared everything as he had said. The fence stood with its eight gates, and a vat of liquor stood on each platform. Then the eight-forked serpent came, in the shape the old man had described. Each head dipped into a vat and drank. The liquor worked in the heads. The serpent grew drunk, and all the heads lay down and slept. Susanoo drew the ten-grasp sabre that was girded on him and cut the serpent in pieces. Blood ran from the cut body into the water. The River Hi flowed on, changed into a river of blood.
+
+They prepared everything as he had said. The fence stood with its eight gates, and a vat of liquor stood on each platform. Then the eight-forked serpent came, in the shape the old man had described. Each head dipped into a vat and drank. The liquor worked in the heads. The serpent grew drunk, and all the heads lay down and slept. Susanoo drew the ten-grasp sabre that was girded on him and cut the serpent in pieces. Blood ran from the cut body into the water. The River Hi kept flowing, and the water ran red with the serpent’s blood.
 
 When he cut the middle tail, the edge of his sword broke. Thinking this strange, he thrust into the flesh with the point and looked. A great sword lay within. He took it. Thinking it a strange thing, he told Amaterasu of the find. The sword was the one later called Kusanagi.
 
