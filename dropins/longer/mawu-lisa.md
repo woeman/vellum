@@ -52,4 +52,4 @@ The teachers stayed through three or four such ceremonies, then returned to the 
 
 The woman bore a son, then a daughter. Each child came with a small wand in the hand, and the wand grew as the child grew. The children carried the wands everywhere and never lost them. Seven years after the births, the parents went back to the sky. Each child in turn taught what the parents had taught, and the teaching spread.
 
-When the first couple came down, a chameleon came with them. It walked ahead of them the way a dog walks ahead of its master. Lisa had sent it, because some people would refuse the teaching and plot against the pair. With the chameleon in front, they saw an attacker reflected in its smooth skin and turned in time.
+When the first couple came down, a chameleon came with them. It walked ahead of them the way a dog walks ahead of its master. Lisa had sent it, because some people would refuse the teaching and plot against the pair. With the chameleon in front, they could see an attacker reflected in its smooth skin and be on guard.
