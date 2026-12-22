@@ -7,7 +7,7 @@ Before heaven had a name, and before the earth had a name, there were only the f
 ## The noise of the young gods
 
 The young gods moved and made a clamour. Apsu could not rest by day or sleep by night. He called his minister Mummu, and the two of them went before Tiamat. Apsu said he would destroy the ways of the children, so that the noise would end and sleep would return. Tiamat raged at first. Then she asked what they should do. Mummu urged destruction. Apsu heard him, and his face grew bright.
-    10|
+
 Ea, who knew what was hidden, saw the plot. He made a spell and poured sleep over Apsu. He stripped Apsu of crown and radiance and killed him. He bound Mummu, and he built his dwelling on the body of Apsu. There, in the deep, Ea and Damkina lived. There Marduk was born, perfect in limb, clothed in terror, with four eyes and four ears, and fire in his glance.
 
 ## Tiamat’s host
@@ -17,17 +17,17 @@ Tiamat was stirred. The older gods went to her and said that Apsu had been kille
 Ea heard of the muster and sat in sorrow. He went to Anshar and told him everything. Anshar sent Anu to face Tiamat, but Anu turned back. Ea was afraid as well. Then Marduk came before Anshar and offered to be their champion, on one condition. If he conquered Tiamat, the gods should meet and make his fate supreme, so that his word would decree destiny in their place. Anshar sent Gaga to Lahmu and Lahamu. The great gods gathered. They ate bread and mixed wine, and in the feast they decreed Marduk’s fate. They gave him sceptre, throne, and ring, and a weapon that could not be withstood. They set a garment among them. He spoke, and it vanished. He spoke again, and it returned. They cried that Marduk was king.
 
 ## The battle
-    20|
+
 Marduk made ready the bow, the club, and the spear. He set lightning before him and filled his body with flame. He made a net to enclose Tiamat, and he stationed the four winds so that nothing of her could escape. He created the evil wind, the tempest, the hurricane, the fourfold wind and the sevenfold wind, the whirlwind, and the wind that had no equal. He mounted the storm-chariot and yoked four horses, destructive and swift. Crowned with overwhelming brightness, he set his face toward raging Tiamat.
 
-Kingu faltered when he saw him. Tiamat did not turn aside. She spoke rebellious words. Marduk accused her of raising Kingu as her spouse, of hating the gods his fathers, and of calling for battle. Tiamat lost her reason, cried out, and recited her spell. The two drew near. Marduk spread the net and caught her. As she opened her mouth to its full width, he drove the evil wind into her so that she could not close her lips. The winds filled her belly. He seized the spear, tore her inward parts, pierced her heart, and ended her life. He threw down her body and stood upon it.
+Kingu faltered when he saw him. Tiamat did not turn aside. She spoke rebellious words. Marduk accused her of raising Kingu as her spouse, of hating the gods his fathers, and of calling for battle. Tiamat lost her reason, cried out, and recited her spell. The two drew near. Marduk spread the net and caught her. When she opened her mouth wide, he drove the evil wind into her, and she could not shut her lips. The winds filled her belly. He took the spear, tore her inward parts, pierced her heart, and ended her life. He threw her body down and stood on it.
 
 Her host scattered. Marduk took the helpers captive, broke their weapons, and held them in the net. He trampled the eleven monsters. He overcame Kingu, took from him the Tablet of Destinies that was not rightly his, sealed it, and laid it on his own breast. Then he went back to Tiamat. He smashed her skull with his club, cut the channels of her blood, and made the north wind carry the blood away to hidden places. His fathers rejoiced and brought him gifts.
 
 ## Heaven, earth, and the stations
 
-Marduk rested, looking on the dead body, and made a plan. He split her like a flat fish into two halves. One half he raised as a covering for heaven. He set a bolt and stationed a watch, and he ordered that her waters should not come forth. He passed through the heavens, surveyed their regions, and set the dwelling of Ea over against the Deep. He founded Esharra, a mansion like the Deep, and he caused Anu, Enlil, and Ea to live in their districts.
-    30|
+Marduk rested, looking on the dead body, and made a plan. He cut Tiamat in two, the way a fish is split flat for drying. One half he raised as a covering for heaven. He set a bolt and stationed a watch, and he ordered that her waters should not come forth. He passed through the heavens, surveyed their regions, and set the dwelling of Ea over against the Deep. He founded Esharra, a mansion like the Deep, and he caused Anu, Enlil, and Ea to live in their districts.
+
 Then he made stations for the great gods and fixed the stars as the signs of the year. He ordained the year, divided it into twelve months, and set three stars for each. He founded the station of Nibiru so that none of the stars might wander from its course. He made the moon shine and entrusted the night to him. He appointed the horns, the half-crown, and the full facing of the sun and the moon, so that the days might be measured.
 
 ## Humankind and the names
