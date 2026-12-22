@@ -14,9 +14,11 @@ He flew or walked as the terrain demanded, the sandals carrying him over rivers 
 
 Ovid tells how Medusa had been ravished in Athena’s temple by Poseidon, and how the goddess turned her hair to snakes; Apollodorus keeps the journey and the killing, but both agree that the head remained deadly even after death—any living thing that met its eyes turned to stone.
 
-## Ethiopia
+## Libya and Ethiopia
 
-The sandals carried him across desert heat and unfamiliar kingdoms. Flying south over Libya Perseus saw Andromeda chained naked to a sea-cliff, prey for the monster sent when her mother Cassiopeia boasted that the girl outshone the Nereids. The coast had been wasted until Cepheus, king of Ethiopia, exposed his daughter to appease Poseidon’s beast. Her parents wept on the shore; the crowd on the heights watched a stranger descend from the sky with divine gear on his feet and terror in a leather bag. Perseus asked her hand as price of rescue; parents and suitor terms were struck before the creature rose from the flood, and he killed it with the sickle when it reared from the surf, showering the cliff with brine and broken chains.
+Flying west with the Gorgon’s head in the wallet, he came to Libya, where Atlas the Titan stood bearing the sky on his shoulders. When Atlas threatened him, Perseus turned the deadly face toward the giant and fixed him as a stony mountain.
+
+The sandals carried him on to Ethiopia. King Cepheus had chained his daughter Andromeda to a sea-cliff as prey for the monster sent when Cassiopeia boasted that the girl outshone the Nereids. Her parents wept on the shore while Perseus bargained for her hand, then killed the beast with the sickle when it rose from the flood.
 
 They feasted in the palace. Phineus, Andromeda’s uncle and former betrothed, burst into the hall with armed followers, demanding the girl. Tables overturned; women screamed as bronze filled the doorway. Perseus tried argument first, holding the bag closed; when spears came toward him he lifted the wallet, unveiled Medusa’s face, and Phineus and his men stiffened where they stood, become stone with fury still carved on their brows—Ovid dwells on the tableau of the wedding turned to a gallery of statues.
 
