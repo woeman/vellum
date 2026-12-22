@@ -20,4 +20,4 @@ He knew a grave on the river bank was unwise. He buried her there all the same, 
 
 ## Rain on the bank
 
-After the burial he went often to the grave. When rain came he kept watch, and he asked that the river stay low. He feared the water would carry the grave away. In the summer the heavy rains arrived. The river climbed and climbed. It broke over the banks and carried his mother’s grave off with it. The green frog sat on the bank in the driving rain and wept for her, again and again.
+After the burial he went often to the grave. When rain came he kept watch, and he asked that the river stay low. He feared the water would carry the grave away. In the summer the heavy rains arrived. The river climbed and climbed. It broke over the banks and carried his mother’s grave off with it. The green frog sat on the bank in the driving rain and wept for his mother, again and again, because the grave he had made beside the river was gone.
