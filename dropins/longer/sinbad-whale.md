@@ -16,7 +16,7 @@ All that day he floated, beaten this way and that. At night he thought he would 
 
 ## King Mihrage
 
-In a great plain he saw a horse tethered and heard voices that seemed to come from under the ground. A man appeared and asked how he had come there. Sindbad told him. The man said he was one of the grooms of Mihrage, king of the island, and that each year the grooms came to that plain to feed the king’s horses. He took Sindbad to a cave where the other grooms were gathered. They fed him and said he was lucky to have met them, because they were returning to the king the next day, and without them he would never have found the inhabited part of the island.
+In a great plain he saw a horse tethered and heard voices that seemed to come from under the ground. A man appeared and asked how he had come there. Sindbad told him. The man said he served Mihrage, king of the island, as a groom, and that the grooms came to that plain once a year to pasture the king’s horses. He took Sindbad to a cave where the other grooms were gathered. They fed him and said he was lucky to have met them, because they were returning to the king the next day, and without them he would never have found the inhabited part of the island.
 
 King Mihrage received him kindly and ordered that he be cared for. Sindbad sought out merchants, hoping for news of Bagdad and a way home, for the capital stood on the shore and ships came from many countries. While he waited he visited a little island called Cassel, said to be the haunt of a spirit named Deggial. Sailors said that timbals were heard there at night. Sindbad saw nothing strange, only huge fish, some as long as two hundred cubits, which fled if a board was struck, and smaller fish with heads like owls.
 
