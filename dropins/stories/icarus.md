@@ -2,18 +2,12 @@
 
 *Greek. Retold from Ovid, Metamorphoses 8.183–235, with Apollodorus, Epitome 1.12–1.13.*
 
-Daedalus of Athens, maker of statues that seemed to breathe, fled kin-murder and entered Minos’ service in Crete. He devised the hollow cow for Pasiphaë, the dance-gear that fooled the eye, and the Labyrinth whose paths folded so the Minotaur could not find the way out. When he instructed Ariadne how to lead Theseus inward with thread, Minos locked him away—Apollodorus inside the maze itself, Ovid in a tower facing the open sea. Harbour chains and beach guards made earth and water hopeless; only the sky remained.
+Daedalus built the Labyrinth for Minos and helped Ariadne guide Theseus through it with thread. The king imprisoned him for that treachery—Apollodorus sets the cell within the maze itself; Ovid locks father and son in a tower that looks out over the sea. Watchmen held every harbour and road; escape by land or water was cut off.
 
-## Wings at the window
+Daedalus studied the gulls that rode the cliff wind. He gathered feathers in graded lengths, bound them with flax thread, and sealed the joins with yellow wax. While he worked, his son played with the scraps and wax, and the old man had to steady small hands that thought flight a game. When the great wings lay ready, Daedalus fitted them to his own shoulders and showed how to balance—light on the upstroke, firm when the wind pressed down. He told Icarus to hold the middle path: fly neither so low that spray soaks the wings nor so high that the sun softens the wax, and keep beside him across the open sea.
 
-Daedalus studied gulls banking on wind. He gathered feathers large and small, stitched them with flax, sealed each rank with yellow wax the Cretan sun kept soft. Icarus, a boy with wax on his fingers, thought it play until the day harnesses locked on his shoulders. Night after night the father trimmed quills and tested lift alone above the courtyard while sentries below shouted at shadows.
+Guards brought torches to the ramparts when the two men climbed the wall at last, spread their arms, and leaped into the dark. Crete shrank beneath them; fishermen below thought two gods had crossed the stars. The constellations wheeled around their shoulders while the island torches dwindled to sparks.
 
-When both pairs held, Daedalus beat upward once and hovered. He told Icarus the rule in plain words: fly between wave and sun—spray will sog the lift, heat will melt the bond. Ovid adds constellations not to chase; follow me, not Bootes’ ox-team or Orion’s naked blade.
+## Noon over the Aegean
 
-Palace torches rimmed the wall at take-off. Father and son sprang; wind slapped their faces; Crete shrank to a rope of shore, then to nothing. Icarus laughed when gusts bore him; Daedalus signed him back to the middle air. Below, boats were toys; above, the sun climbed toward noon.
-
-## Melt and burial
-
-Heat hazed the horizon. Daedalus dipped toward foam to cool his wings and shouted for the boy to do the same. Icarus climbed instead, drunk on height, until wax ran and feathers peeled away. His arms grabbed empty wind; one cry; the splash. Daedalus circled the spreading ring, then lifted the body when surf cast it up, buried Icarus on the island men would call Icaria, and named the waters.
-
-He flew on to Sicily and King Cocalus while Minos hunted the craftsman who had stolen heaven’s road. Apollodorus and Ovid agree on burial and onward flight; both leave the father with slack wings in his lap and wax still on his hands—the maze had been escaped, the son had not.
+Through the morning they beat westward on beating wings, island after island sliding under their shadows. Daedalus called Icarus lower as the heat climbed and the wax grew soft along the ribs; the boy thrilled to height, laughed, and climbed again, leaving his father’s path. Near noon the wax ran; feathers peeled away in shreds; Icarus flailed, cried his father’s name once, and dropped into the sea. Daedalus circled, found only foam, and carried the body ashore on a headland men later called Icaria. He buried the boy, closed the mound, and named the sea for his fall before he would fly again. From the air he crossed the straits Minos watched in vain with fleets and spies; on Sicily he sought King Cocalus, who hid the maker of wings while Minos probed every harbour with his question: where had Daedalus gone? The king on Crete never caught him; the father who had taught a child to fly finished his life in exile, the wax still under his nails.
