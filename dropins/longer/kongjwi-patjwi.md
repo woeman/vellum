@@ -14,7 +14,7 @@ On another day the stepmother and Patjwi went to a banquet at the stepmother’s
 
 ## The lost shoe
 
-Kongjwi went to the banquet in the dress and shoes the fairy had given her. On the way she lost one of the shoes. The magistrate found the shoe on the road. He sought the girl who had lost it, and he went from house to house until the shoe was matched. He returned it to Kongjwi, and he married her. The shoe was how he knew her again.
+Kongjwi went to the banquet in the dress and shoes the fairy had given her. On the way she lost one of the shoes. The magistrate found the shoe on the road. He sought the girl who had lost it, and he asked after the owner until the shoe was returned to Kongjwi. He married her. The shoe was how he knew her again. Kongjwi left her father’s house and went to live in the magistrate’s house as his wife.
 
 The marriage did not end the old jealousy. Patjwi came to the magistrate’s house and spoke kindly to Kongjwi. She asked her to walk with her to a pond. At the water’s edge Patjwi pushed her in. Kongjwi drowned. Patjwi took her clothes and her place, and she passed as the magistrate’s wife. Kongjwi did not stay gone. She came back as a flower in the house. The flower troubled Patjwi. She pulled it up, threw it into the kitchen hearth, and burned it.
     20|
