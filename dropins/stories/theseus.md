@@ -1,6 +1,6 @@
 # Theseus and the Minotaur
 
-*Greek. Retold from Plutarch, Life of Theseus, with Apollodorus, Epitome 1.7–1.11.*
+*Greek. Retold from Plutarch, Life of Theseus, with Apollodorus, Epitome 1.7–1.11, Bacchylides, Dithyramb 17, and Pausanias, Description of Greece 1.17.*
 
 When Androgeus, son of King Minos of Crete, died in Attica—whether murdered in an ambush or beaten in games at Athens, as the sources dispute—the Cretans imposed a grim levy. Every nine years Athens must send seven youths and seven maidens, fourteen in all, chosen by lot, to Knossos. There the captives were driven into the Labyrinth for the Minotaur, the offspring of Pasiphaë and the bull Poseidon sent from the sea: a creature with a man’s body and a bull’s head that Daedalus had built into a maze so intricate that none who entered without a guide ever walked out.
 
@@ -10,11 +10,11 @@ When the third tribute was due and the lots had named seven boys and seven girls
 
 ## Knossos and the maze
 
-Minos received them amid horns and frescoed dolphins. The palace smelled of oil and smoke from the bull-cult; Cretan nobles stared at the Athenian youths as at cattle already earmarked for slaughter. The fourteen stood bound for the procession toward the bronze door. Mothers in Athens had dressed their children for the last time knowing the ship’s direction; now those children waited in a foreign courtyard for the latch to close. Theseus faced the king without shackles and declared his name. Ariadne, daughter of Minos, saw him from the gallery and desired him. Apollodorus tells how Minos taunted Theseus, doubting he was Poseidon’s son; Theseus leaped into the harbour, dived for a ring the king threw in, and rose with golden hair and rings from the god’s favour. That night Ariadne went to Daedalus and learned the thread of corridors that led inward.
+Minos received them amid horns and frescoed dolphins. The palace smelled of oil and smoke from the bull-cult; Cretan nobles stared at the Athenian youths as at cattle already earmarked for slaughter. The fourteen stood bound for the procession toward the bronze door. Mothers in Athens had dressed their children for the last time knowing the ship’s direction; now those children waited in a foreign courtyard for the latch to close. Theseus faced the king without shackles and declared his name. Ariadne, daughter of Minos, saw him from the gallery and desired him. Bacchylides and Pausanias tell how Minos taunted Theseus, doubting he was Poseidon’s son; Theseus leaped into the harbour, dived for a ring the king threw in, and rose with golden hair and gifts from the sea god’s favour. That night Ariadne went to Daedalus and learned the thread of corridors that led inward.
 
 She brought Theseus a sword and a ball of wool, promising to sail with him if he returned. At dusk guards herded the Athenians to the Labyrinth entrance. Theseus tied the wool to the lintel and paid it out step by step while cold air thickened and the beast’s stink grew rank. Stone scraped his shoulders; the thread lay slack behind him, a thin promise that the world of torchlight still existed. Hooves ground grit ahead; breath came in bursts like forge-bellows. The fourteen at the entrance could not hear him fight; they heard only distant roars and prayed to the gods they had thought abandoned them.
 
-Apollodorus adds that Daedalus and Icarus were shut up because the king blamed the craftsman for the escape route; Theseus did not know that the man who had drawn the maze would soon try the sky. In the central court he met the Minotaur. Where the passage allowed barely room to swing, Plutarch says, he beat it dead with his fists. He rewound the wool, gathered the fourteen waiting by the door, and led them into torchlight while Crete slept off its wine.
+Apollodorus adds that Daedalus and Icarus were shut up because the king blamed the craftsman for the escape route; Theseus did not know that the man who had drawn the maze would soon try the sky. In the central court he met the Minotaur. Where the passage allowed barely room to swing, Apollodorus says he killed it with his fists. He rewound the wool, gathered the fourteen waiting by the door, and led them into torchlight while Crete slept off its wine.
 
 ## Naxos and the black sail
 
