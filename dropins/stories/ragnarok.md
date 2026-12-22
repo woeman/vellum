@@ -4,7 +4,7 @@
 
 Once the Æsir sat in warm halls matching pieces on golden boards. Then women walked out of Jötunheim and the first great war began; the peace of those games ended there.
 
-Snow followed snow until three savage winters chained together and no gentle summer broke between them. Men grew harsh. Two brothers met over an inheritance, drew knives, and left shields splintered on the road. Harsh winds howled in the age of the wolf and the age of the spear.
+Snow followed snow until three savage winters chained together and no gentle summer broke between them. Brothers struck brothers for gain, and shields splintered in the wind-age and the wolf-age while harsh weather ran over the world.
 
 East in Ironwood a giantess nursed wolf-cubs meant to hunt the sky-lamps. Skoll ran down the sun and Hati chased the moon until both were gone and the heavens turned colourless.
 
