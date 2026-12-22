@@ -38,4 +38,4 @@ January frowned and swung the club over his head. The sky darkened, the fire bur
 
 Her mother waited at the window and then at the door. She put on her fur coat and went to look. Maruša cooked the dinner and saw to the cow. The room grew dark, and still they did not come. She looked out. The ground glittered, and no one was on the road. She shut the window and prayed for her sister and her mother. In the morning she waited with breakfast, and she waited with dinner. Neither of them came back. They had frozen in the forest.
 
-Maruša inherited the cottage, a piece of ploughland, and the cow. She married a kind husband, and they lived well.
+The cottage came to Maruša, and with it a strip of ploughland and the cow. She married a kind husband, and they lived well.
