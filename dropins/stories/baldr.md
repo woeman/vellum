@@ -2,28 +2,32 @@
 
 *Norse. Retold from the Poetic Edda (Baldrs draumar) and Snorri Sturluson, Prose Edda (Gylfaginning).*
 
-Baldr son of Odin and Frigg shone among the Æsir until dreams troubled him—visions of his own end. Odin rode Sleipnir down the road toward the dead and woke a völva on her mound. She foretold the slaying and the vengeance that must follow, then would speak no more once she knew who had called her from the grave.
+Night after night Baldr woke shouting. He told the hall he saw himself struck down, though nothing in waking life had touched him. Odin said little, bridled Sleipnir, and rode the road toward the burial mounds. There he roused a völva from her grave-mound and pressed her for truth.
 
-Frigg took another path. She went to fire and water, iron and every kind of metal, stones and earth, trees and sicknesses, beasts, birds, and poisons, and wrung from each an oath that none would hurt Baldr. All swore. She passed the young mistletoe growing west of Valhalla and asked nothing of it, thinking it too weak to matter.
+“Name the one who will slay him,” he demanded. She spoke of blade and burning, and of a brother’s hand in the deed, and of vengeance born in a single night. Then she lifted her head, stared at the horse with eight legs, and shut her mouth. “You are not what you seem,” she said. “Go home, Allfather.”
 
-When the oaths held, the gods made sport in the assembly. Spears, stones, and blades flew at Baldr and fell away while he stood untouched, and laughter ran round the ring. Höðr, Baldr’s blind brother, stood outside the game without a weapon.
+Frigg would not wait on riddles. She crossed to fire and asked it to spare her son; she crossed to water, iron, every metal, stone and soil, each tree, sickness, beast, bird and poison, and took a spoken oath from each that none would harm Baldr. One after another they agreed. West of Valhalla she saw mistletoe, still soft and green, and walked on without asking, sure it was too slight to wound.
 
-Loki watched. He went to Frigg in the shape of an old woman, learned of the one plant that had not sworn, hurried west, pulled up mistletoe, and trimmed a wand from it—the only thing left that could pierce the shining god. He put the wand in Höðr’s hand, aimed his arm, and the shot struck home. Baldr fell dead. No one could avenge the blow in that holy circle.
+In the Thing the Æsir tested the oaths. They flung axes and stones at Baldr; weapons bounced away while he laughed in the ring. Höðr stood apart, blind, empty-handed, listening to the sport he could not join.
+
+Loki changed shape and visited Frigg as a crone. “Has everything sworn?” he asked. She admitted the mistletoe had not. He went west at once, broke off a sprig, and shaved it into a small wand—the last thing in the nine worlds that could cut the shining god. Returning, he set the wand in Höðr’s palm, turned the blind man toward the crowd, and helped him throw. The stick flew true. Baldr crumpled. The circle stood frozen; no one could strike back within that holy ground.
 
 ## Hringhorni burns
 
-They carried him to the sea. His ship Hringhorni was the greatest ever launched, yet it would not budge from the strand until the giantess Hyrrokkin came riding a wolf with serpent reins and thrust so hard that rollers burst into flame and the land shook. Thor gripped Mjölnir to strike her down; the Æsir begged him hold. Nanna saw her husband on the bier, her heart broke, and she died; they laid her beside him.
+They bore Baldr to the shore where Hringhorni lay, the greatest ship ever built, yet the hull would not slide on the rollers until Hyrrokkin arrived. She came from Jötunheim riding a wolf, reins made of writhing snakes, and pushed so hard the rollers burst into fire and the beach trembled. Thor raised Mjölnir to stop her; the other gods caught his arm and begged him wait.
 
-Thor hallowed the pyre with Mjölnir. Odin set the gold ring Draupnir on the body, from which eight equal rings drip every ninth night. Baldr’s horse was led aboard with its tack. Ravens, valkyries, Freyr in his boar-chariot, Freyja with her cats, and frost-giants from the hills crowded the smoke while the ship slid burning into the water.
+Nanna looked once at her husband on the bier and fell dead of grief; they placed her body beside his. Thor struck the pyre with Mjölnir and spoke the rites over the flames. Odin laid the ring Draupnir on Baldr’s breast—eight matching rings drip from it every ninth night—and led Baldr’s horse up the gangway still in harness. Ravens wheeled; valkyries came; Freyr drove his boar, Freyja her cats; frost-giants looked on from the hills. The burning ship slipped into the sea with all of them wailing in the smoke.
 
-Frigg asked who would ride to Hel for love of her son. Hermóðr the Bold mounted Sleipnir and sped nine nights through black valleys. At Gjöll’s bridge Móðguðr said living armies had not shaken the span as his hooves did. He vaulted Hel’s gate, found Baldr honoured in the high seat, and spent one night in the hall.
+“Who will ride to Hel for my boy?” Frigg asked. Hermóðr the Bold said he would go. He mounted Sleipnir and plunged down dark valleys for nine nights. At Gjöll’s bridge the watchwoman Móðguðr blocked him. “You are alive,” she said. “No army of the living has shaken this bridge as your horse does now.” He leaped the gate into Hel’s realm, found Baldr seated in honour, and stayed one night as a guest in the underworld hall.
 
-In the morning Hel named her price: if every creature wept, Baldr could ride home. Baldr sent Draupnir back to Odin by Hermóðr; Nanna sent linen to Frigg and a ring to Fulla. Hermóðr rode back upward with the answer.
+At dawn Hel spoke from her high seat: if everything in the world would weep for Baldr, she would release him. Baldr pressed Draupnir into Hermóðr’s hand for Odin; Nanna sent fold-wrapped linen to Frigg and a finger-ring to Fulla. Hermóðr rode upward again to Asgard with the errand.
 
-Men wept, beasts wept, stones and trees wept, and the gods wept with them. In a cave the giantess Þökk alone refused: let Hel keep what she holds. She was Loki in disguise, and Baldr stayed below.
+Gods, men, animals, even stones and trees shed tears—until one figure alone refused. In a cave a giantess called Þökk snarled, “Let Hel keep her guest. I cared nothing for Baldr alive or dead.” She was Loki beneath the disguise, and Baldr remained below.
 
 ## Vengeance and the salmon
 
-Odin lay with Rindr; their son Váli, only one night old, killed Höðr in vengeance. The gods hunted Loki to a house with four doors; he slipped into the waterfall at Franangr in the shape of a salmon. Odin saw from Hliðskjálf; from the hearth-ash Kvasir’s wit read the pattern of a net. They wove the mesh after it. Thor waded the pool; the salmon leaped the cords; Thor caught the tail and would not let go. They drew Loki from the river.
+Odin went to Rindr; on the night their son Váli was born, still only hours old, the boy drove a blade into Höðr and paid the killing back.
 
-They bound him in a cave. Another of Loki’s sons became a wolf and tore Narfi apart. Narfi’s entrails became iron fetters on three stones. Skadi hung a serpent so venom drips on Loki’s face; Sigyn holds a basin beneath it, and when she turns to pour the bowl away the poison strikes, and the earth trembles with his writhing until the gods’ doom.
+The Æsir tracked Loki to a farmhouse with a door on each wall. He darted out the back, dove the falls at Franangr, and swam as a salmon. From Hliðskjálf Odin watched the river; at the hearth the gods traced a net through the ash left by wise Kvasir and knotted rope to match. Thor waded the pool while others held the mesh. The salmon vaulted the cords; Thor clamped his fingers on the tail and hauled until Loki’s true shape broke the surface.
+
+They dragged him into a cavern. One of his sons, turned into a wolf, ripped another son, Narfi, apart; Narfi’s gut-cords were hardened into chains and fixed to three rocks around Loki. Skadi hung a dripping serpent so venom spat onto his face. Sigyn kneels with a bowl beneath the fangs; when the bowl fills she carries it away, and each time the poison hits his skin he jerks against the chains until the ground itself shakes.
