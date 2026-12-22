@@ -2,7 +2,7 @@
 
 *Norse. Retold from the Poetic Edda (Hávamál).*
 
-The High One spoke as guest and host do at a threshold: look long before you step inside, for a foe may already sit in the seats. Hail the giver; let the stranger have a place. Give fire to the man whose knees are frozen from the road, water and towels and a courteous word if he is to be greeted again. Sit silent and watch with your ears when meat is on the board; boast nothing of your wit, for ale steals the mastery of the mind. A better burden on unknown ways than silver is wisdom, and worse food for the journey than ale drunk to drowning. Thus he taught before he told what he himself had risked.
+The High One spoke as guest and host do at a threshold: look long before you step inside, for a foe may already sit in the seats. Hail the giver; let the stranger have a place. Give fire to the man whose knees are frozen from the road, water and towels and a courteous word if he is to be greeted again. Sit silent and watch with your ears when meat is on the board; boast nothing of your wit, for ale steals the mastery of the mind. A better burden on unknown ways than silver is wisdom, and worse food for the journey than ale drunk to drowning. He warned that the friend who is fully trusted must still be sought on the road, for grass grows on the path no feet wear. At home a man may be merry with guests, yet the one who hunts wide wisdom must weigh each word before he speaks, lest silence be mistaken for witlessness.
 
 ## Suttung’s hall
 
