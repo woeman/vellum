@@ -1,31 +1,55 @@
 # Mawu-Lisa and the Rainbow Serpent
 
-*Fon. Retold from Melville J. Herskovits, Dahomey, An Ancient West African Kingdom, volume 1, and from the entry “Aido Hwedo” in the Standard Dictionary of Folklore, Mythology and Legend, which summarises the Dahomean account.*
+*Fon. Retold from Melville J. Herskovits, Dahomey, volumes 1 and 2, and from the account of Aido Hwedo in the Standard Dictionary of Folklore, Mythology and Legend.*
 
-Among the Fon, the great gods of the sky are Mawu and Lisa. Mawu is the creator. Lisa is the sun. Aido Hwedo is the rainbow serpent.
+Mawu went about the unfinished world in the mouth of Aido Hwedo. The serpent carried her from place to place while she made what the world still lacked. Each night they stopped. Each morning, where they had slept, a mountain stood. Those mountains were what the serpent had left behind.
 
 ## The carrying
 
-Aido Hwedo carried Mawu from place to place while she went about creating the universe. Each morning, in the place where they had spent the night, mountains stood. Those mountains were the piles the serpent had left behind. The work went on until the world was finished.
+The work went on. Mawu shaped the ground. Aido Hwedo bore her onward. When they rested, another mountain rose on the spot.
 
-When it was finished, too many things were too big. The earth was too heavy, and it was going to topple. Mawu asked Aido Hwedo to coil himself and lie beneath the earth, and to bear its weight. The serpent cannot bear the heat. Mawu caused the sea to lie around him, so that the sea would be his dwelling. He lies there, coiled under the earth, holding it up.
+At last the making was finished. Mawu looked at what stood on the earth. The mountains were many. The trees were many. The great animals were many. The earth could not carry that weight, and it was going to fall.
 
-If he grows uncomfortable and shifts a little, the earth shakes. Under the sea his food is iron. Red monkeys forge the bars that he eats. When the iron fails, he will eat his own tail, and the earth will fall into the sea. The land itself was called by his name, and a chief was likened to the one who works the iron the serpent eats.
+She asked Aido Hwedo to coil himself, tail in mouth, and lie under the earth like the pad a person sets on the head before lifting a load. The serpent did as she asked. He took his own tail in his mouth and lay beneath the world, holding it.
 
-## The sky and the tools
+Aido Hwedo cannot bear heat. Mawu laid the sea around him so that the water would be his dwelling. He stayed there, coiled under the earth, in the cool of the sea.
 
-After the sky god had divided the universe among her children, people were already on the earth, and they lived a poor life. That sky god was Mawu. She sent Gu, the god of metal and stone, to give tools to people, so that they might deal better with the world around them. Lisa, the sun, was sent with Gu. Gu and Lisa came to earth, and they showed the way toward an ordered life. They are regarded as the first founders of family lines.
+If he grows uneasy and shifts even a little, the ground shakes. Under the sea his food is iron. Red monkeys forge the bars he eats. When that iron runs out, he will begin to eat his own tail, and the earth will fall into the sea.
 
-The earth was still thinly peopled when the sons of Fate came from the sky. They taught the teaching of Destiny, and they foretold that beings would appear and found families. Those beings did appear. Some sprang from rivers. Some came out of great holes in the earth. Some split a mountainside, some fell with the rain, and some climbed down the loko tree. Each joined with a woman, and from those unions came the founders of the family lines.
+## Tools for the people
 
-## The well and the temples
+After the sky had been divided among her children, people were already living on the earth, and their life was poor. Mawu sent Gu, the god of metal and stone, down to them. Some say Lisa, the sun, went with him. They brought tools, so that people could meet the world with something in their hands. Gu and Lisa stayed, took wives, and showed the way people might live together.
 
-A man named Cheyi was digging a well when he came upon a road under the earth. He was brought into the house of Sagbata, the earth. He was told to close the hole and build a temple for Sagbata over it. Nearby he was to raise another temple for Mawu and Lisa, the gods of the sky, and to teach his people to honour those three. Sagbata eats the male goat, Lisa the female goat, and Mawu the ram. When the first offerings were made, a heavy rain fell and thunder was heard, and the animals disappeared. The goat for Sagbata was swallowed when the earth opened.
+The earth was still thinly peopled when the sons of Fate came down from the sky. They taught the teaching of Destiny. They said beings would come and found families. The beings came. Some rose out of rivers. Some walked out of great holes in the ground. Some split a mountainside. Some fell with the rain. Some climbed down the loko tree. Each one joined with a woman, and from those unions the family lines began.
 
-Teachers of Mawu and Lisa also came down from the sky. Rain fell for many days. On the seventh day of rain a man and a woman came down wearing white beads, still called the beads of Lisa. They taught the honour due to Mawu and Lisa. The first temple they raised still stands in Adja. On the day of sacrifice it rained again. Other beings came from the sky to help, and they went back when the ceremony was over. Temples were made for Mawu, for Lisa, for Gu, and for Age. A ram was given to Mawu, a white goat and a white chicken to Lisa, a white cock to Gu, and a dog to Age. The same animals have been given since, because those teachers taught the people. The honour of the sky gods spread, because the teaching was good.
+## Cheyi at the well
 
-When the first couple came down, a chameleon went with them, walking ahead as a dog walks with its master. Lisa sent the chameleon to protect them, because some would refuse the teaching and conspire against them. With the chameleon in front, they could see an attacker reflected in its smooth skin. The body of the chameleon, like the body of Lisa, is as smooth as a mirror.
+In the quarter founded by Agblo, the people had buried their first parents in the hole from which those parents had come. After that they had no gods.
 
-## The sea
+A man named Cheyi was digging a well. At twelve or fourteen metres down he broke into a wide road, and many people were walking on it. He started along the road. A woman met him.
 
-Agbe is the son of Mawu and Lisa. He has the whole sea for his dwelling. When he wishes to speak with his mother, he goes to the place where sea and sky meet. The round sun at rising and at setting is called the eyes of Agbe, because the sun is seen to rise from the sea and to sink into it. Agbe was not shown how to send rain. He must send water up from the sea to his mother, and she causes it to fall from the sky as rain. Lightning that strikes a ship at sea is Agbe’s stroke. Lightning on the earth is sent by Mawu. Under the earth, in the cool of the sea, Aido Hwedo still lies coiled, holding up the world.
+“Why have you come here?” she asked.
+
+“I was digging a well,” Cheyi said. “I opened this road by chance.”
+
+She told him the place belonged to the Earth, and that he must be brought before its ruler. They took him into a temple. He saw no one, but a voice spoke.
+
+“You are in the house of Sagbata,” the voice said. “It was Sagbata who led you to dig where you dug, so that you would come here, learn how the Earth is honoured, and carry that knowledge home.”
+
+The voice told him to go back, close the hole, and build a temple for Sagbata over it. Nearby he was to raise another temple for Mawu and Lisa, the gods of the sky. He was to tell his people to honour those three. Sagbata takes the male goat. Lisa takes the female goat. Mawu takes the ram.
+
+Cheyi came up out of the earth. He closed the hole, built the temples, and called the village together. He told them what he had seen and heard. At the first offering, rain fell hard and thunder sounded, and the animals were gone in an instant. When the goat for Sagbata was set in the temple, the earth opened and swallowed it.
+
+Cheyi had been told which animals to bring. He had not been told the rest of the worship. After a time a man named Agamu came out of an opening in the earth and stayed sixteen days. He showed Cheyi how to set the gods in place and how to sprinkle the altars with the blood of the animals. When Cheyi was old, the earth opened, and he disappeared.
+
+## The teachers and the chameleon
+
+A man and a woman came down from the sky into Some, in Adja. They were the first family founded on the earth. They carried a long wand, wore long blouses, and held a calabash. Rain fell on the day they came, and it kept falling. For seventeen days they spoke only the name of the one who had sent them.
+
+On the seventh day of rain another man and woman came down. They wore white beads, the beads people still call the beads of Lisa. Those two began to teach the honour due to Mawu and Lisa. The first temple they raised for that teaching still stands in Adja. On the day they made the offering, rain fell again, and more beings came down to help. When the ceremony ended, the helpers went back to the sky.
+
+The teachers stayed through three or four such ceremonies, then returned to the sky and left the beads behind. Before they went, they left a daughter with the first pair. Temples were raised for Mawu, for Lisa, for Gu, and for Age. A ram was given to Mawu, a white goat and a white chicken to Lisa, a white cock to Gu, and a dog to Age.
+
+The woman bore a son, then a daughter. Each child came with a small wand in the hand, and the wand grew as the child grew. The children carried the wands everywhere and never lost them. Seven years after the births, the parents went back to the sky. Each child in turn taught what the parents had taught, and the teaching spread.
+
+When the first couple came down, a chameleon came with them. It walked ahead of them the way a dog walks ahead of its master. Lisa had sent it, because some people would refuse the teaching and plot against the pair. With the chameleon in front, they saw an attacker reflected in its smooth skin and turned in time.
