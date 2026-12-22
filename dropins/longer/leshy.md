@@ -8,7 +8,7 @@ Mud closed over a man’s shoes. He had been on a forest road a moment before, w
 
 A traveller reached a hut far in among the trees after dark and went in to wait for light. A howl ran from tree to tree. Then a whirlwind struck. The roof rose and fell. Trunks outside leaned and twisted. The door shook on its hinges. The leshy wanted that shelter for the night, and he drove the wind against the walls to force the guest into the open.
 
-The man would not go. At dawn he left the hut and walked. No path showed. He kept on until the earth softened and he sank, and the swamp took him.
+A guest who stayed through that noise might lose the woodland path the next day, or go down into a swamp.
 
 ## The child under the cloak
 
@@ -18,13 +18,13 @@ Later the mother arrived. She lived in those woods. For the warmth the traveller
 
 ## Hands tied in the timber
 
-A merchant on the road found a figure lying in the forest with both hands bound. The cords were drawn so tight that the figure could not stir them. The merchant cut the bonds and helped him up.
+A merchant on the road found a figure lying in the forest with both hands bound. The binding held, and he lay there with no way to free his wrists. The merchant cut the bonds.
 
 The one he had freed was a leshy. Two others of his kind had fought him over a claim to forest. They had struck with uprooted trees and with rock, beaten him, and gone off, leaving the cords on. Grateful, the leshy raised a whirlwind. The merchant was carried home in that wind. In the time that followed the leshy did him much good.
 
 ## The aspen on St John’s Eve
 
-On St John’s Eve a man went into the woods to call the leshy. He felled an aspen and made sure the crown dropped towards the east. He called out that he wanted no grey wolf, no black raven, and no fir ready for burning. He asked for the leshy looking like an ordinary man. Then he stood on the stump, faced east, bent down, and looked out between his feet.
+On St John’s Eve a man went into the woods to call the leshy. He cut an aspen and watched that the trunk came down with its head to the sunrise. He called out that he wanted no grey wolf, no black raven, and no fir ready for burning. He asked for the leshy looking like an ordinary man. Already facing the sunrise, he bent over the stump and called, eyes on the ground between his feet.
 
 The cut aspen’s leaves stirred, lightly, the way leaves move in a small air. The leshy came looking like a man. He said he would help. The price he named was the man’s soul.
 
