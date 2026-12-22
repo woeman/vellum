@@ -1,6 +1,6 @@
 # Ix Chel, Goddess of the Moon and Medicine
 
-*Maya. Retold from the Mopan telling of the moon recorded by J. Eric Thompson at San Antonio in 1930, from Diego de Landa on the image set under the bed at a birth, and from Diego de Contreras Duran’s relación of 1579 on the oracle at Cozumel. The Spanish books name Ix Chel at the birth and on the island. They do not call the moon Ix Chel. The Mopan tellers call the moon X’t’actani.*
+*Maya. Retold from the Mopan telling of the moon recorded by J. Eric Thompson at San Antonio in 1930, from Diego de Landa on the image set under the bed at a birth, and from Diego de Contreras Duran’s relación of 1579 on the oracle at Cozumel.*
 
 A girl lived with her grandfather, T’actani. She was X’t’actani, and she spun cotton and wove it.
 
