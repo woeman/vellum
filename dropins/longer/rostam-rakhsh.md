@@ -8,7 +8,7 @@ When the king Garshasp was still young and the land leaned on Zal for counsel, A
 
 Zal trained him in the exercises of war, and the boy’s skill soon seemed greater than his father’s. Rostam asked for a mace that matched his strength. He saw the huge weapon that the great Sam had carried, took it up, and found that it suited him. Then he asked for a horse of equal power, so that the club could be used with more force. Zal showed him every horse he owned. Rostam tried many, and not one could bear him.
 
-At last he saw a mare followed by a foal of great promise. The foal’s glossy skin was dappled like rose blossoms on a saffron field. Rostam readied his noose. The groom told him to take that foal. It was the offspring of Abresh, born of a demon mare, and it was called Rakhsh. The dam had killed several people who tried to seize her young.
+At last he saw a mare, and behind her walked a foal that looked worth the taking. The foal’s glossy coat was dappled, rose colour scattered over a saffron ground. Rostam readied his noose. The groom told him to take that foal. It was the offspring of Abresh, born of a demon mare, and it was called Rakhsh. The dam had killed several people who tried to seize her young.
 
 ## The choosing
 
