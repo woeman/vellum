@@ -14,10 +14,10 @@ From a hall beside that well come Urðr, Verðandi, and Skuld. Every morning the
 
 In the high branches an eagle watches with knowledge; between his eyes perches the hawk Vedrfölnir. Ratatoskr scurries the trunk, bearing sharp words from the crown to Niðhöggr at the gnawed root and back again, so hatred never rests. Four harts—Dáinn, Dvalinn, Duneyrr, Dýrathrórr—run the limbs with necks bent back and strip the topmost twigs; more worms than wit can count writhe with Niðhöggr at Hvergelmir, and names beyond counting bite the stock. The ash suffers all at once: stag above, rot along the side, dragon below—hurt and tended in the same age.
 
-The völva remembered nine worlds within that tree when giants of old fed her. She knew an ash sprinkled with holy clay; from it the dews fall into the dales, and it stays green above Urðr’s well. Men call the drip honey-dew, and bees live on it; the dew falls from the tree into the dales.
+The völva remembered nine worlds within that tree when giants of old fed her. She knew an ash sprinkled with holy clay, standing ever green above Urðr’s well; men call the drip honey-dew, and bees live on it—the dew falls from the tree.
 
 ## Peace broken, tree shaken
 
-She sang of a time when the mighty gods met at Iðavöllr, raised temples and smithies, and in quiet dwellings played board games with golden pieces—until three giant-maids walked out of Jötunheim and the first great feud began. That was long before the watchman’s buried horn and the one-eyed bargain at Mímir’s spring, but the ash stood through it all.
+She sang of a time when the mighty gods met at Iðavöllr, raised temples and smithies, and in quiet dwellings played board games with golden pieces—until three giant-maids walked out of Jötunheim and the first great feud began.
 
 When the völva came to the end of days, she said Yggdrasil would shake and the ancient limbs quiver on high; the ettin would break loose, Odin would heed Mímir’s head, and Surtr’s kin would close on the Allfather. Heaven and earth would know fear; the tree would reel with them.
