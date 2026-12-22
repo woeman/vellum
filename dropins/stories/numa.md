@@ -1,0 +1,27 @@
+# Numa and the Nymph Egeria
+
+*Roman. Retold from Livy, Ab Urbe Condita 1.18–21, with Ovid, Fasti 3.153–178 and Plutarch, Life of Numa.*
+
+When Romulus vanished, Rome went a year without a king. Senators in red-bordered togas quarrelled over who should succeed him; the people grew angry at a city led only by factions. Envoys from both Romans and Sabines went together to the Sabine town of Cures and asked Numa Pompilius to take the crown. He was already famous for justice, for peaceable customs, and for wisdom that later Romans linked with Pythagoras, though Livy treats that link with caution. Numa refused at first, saying another would rule better. The envoys from Rome would not leave his threshold; they described riots in the streets, rival senators arming clients, the risk that the city without a head would invite neighbours to carve it up. Only then did he consent, walking toward Rome without a guard of his own spearmen, trusting the crowd to accept a king who came as peacemaker.
+
+In Rome the centuries hailed him king without a sword raised against him, Sabine and Latin alike. Livy counts forty-three years of his reign, almost the whole of it free from foreign war, as if the closed doors of Janus had pinned that peace firmly in place.
+
+## Taming a warlike city
+
+Livy says Numa understood that a new people forged in raids would not obey law until religion taught them awe. He multiplied altars and holidays, fixed which days might see courts sit and which must rest, and set priests under the Pontifex to guard ritual detail Romans would one day treat as their ancient inheritance. He built the temple of Janus at the foot of the Argiletum with a doorway that could stand open or shut: open meant the state was at war, shut that peace ruled the frontiers. He made treaties with neighbours and, for the first time since Romulus, ordered the doors closed. Citizens who had known only booty from raids grumbled until grain from restored trade filled the storehouses; then the closed doors became a symbol they repeated at weddings and elections.
+
+In the Forum he addressed the centuries without armour, explaining each new feast-day as a brick in civic order. Romans told the story for centuries as proof that their city was not born only to conquer.
+
+He instituted Vestals to keep Vesta’s undying fire, flamines for forgotten gods, and the Salii to carry the sacred shields. Livy records the legend that bronze shields fell from heaven and that Numa ordered eleven copies made so thieves could never tell which was the true ancile; a smith Mamurius Veturius forged them and was honoured in song at the March festivals. Such tales mixed with real administrative change: a calendar tied to the moon, a week divided for market and worship, punishments for failure in public cult.
+
+## The grove and Egeria
+
+Numa walked to that grove before daylight, leaving guards at a distance, dressed simply so that no witness could say the king had come to perform show rather than duty. Plutarch imagines him seated on a stone bench while mist still clung to the grass, waiting until light touched the spring. Egeria’s voice, in Ovid’s telling, instructed him on the Salii’s dance, on the meaning of the closed Janus, on expiation after bloodshed. Whether mortal woman clothed as nymph or goddess in local disguise, the meetings gave him answers he carried back to the Forum before crowds who mistrusted peace as weakness.
+
+Outside the walls, in a valley where a spring rose under ilex trees, later Romans placed the grove of Egeria. Plutarch and Ovid say the nymph met Numa there in the grey before dawn, a voice and shape instructing him in rites that had no precedent in Romulus’ warlike reign. Some accounts made her his wife in all but name; others his oracle in sacred law. Livy does not name her in the earliest book of histories, yet the tradition hardened that from those conversations came the outline of Roman worship as Numa framed it: not spectacle alone, but duty that bound family, clan and city.
+
+When the king aged, he trained successors in the same calm. His death, in Livy’s sober account, ended a long reign of peace. He was buried in a stone chamber near the Via Appia; legend later claimed ritual books were interred with him and dug up in a crisis centuries afterward, only to be burned when the Senate doubted their authenticity. Ovid gives Egeria’s grief: nymphs led her through the hills, and her weeping made a fountain.
+
+Romans remembered Numa as the king who showed that law and ritual could tame arms, and that a ruler might listen in a quiet wood for guidance older than the forum’s shouting. Janus’ doors he shut remained a civic dream each time war opened them again. Livy notes that they stayed closed through almost the whole of Numa’s long reign, and that later ages measured every general’s ambition against that rare stillness. The name Egeria became a word for any counsel whispered in private that steered the state in public.
+
+When poets sang of Rome’s origins they set Numa opposite Romulus: one the founder of arms, the other the founder of the calendar that made arms pause. Tourists in the empire still visited the spring and heard guides repeat that a king had once learned law there before he taught it to a city that would one day rule the Mediterranean.
