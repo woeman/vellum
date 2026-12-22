@@ -1,31 +1,67 @@
 # Kongjwi and Patjwi
 
-*Korean. Retold from the oral tale and the Joseon novel Kongjwi Patjwi-jeon, as summarised in the Encyclopedia of Korean Folk Culture.*
+*Korean. Retold from a longer English telling of Kongjwi Patjwi-jeon that begins with Choe Man-soo and Jo Si near Jeonju.*
 
-Kongjwi’s mother died, and a stepmother came into the house. With the stepmother came her own daughter, whose name was Patjwi. The stepmother was harsh to Kongjwi. She set Kongjwi hard work to do. Kongjwi’s mother was gone, and the stepmother and Patjwi lived in the house with her. The difficult chores fell to Kongjwi. The stepmother treated Kongjwi badly, and the chores she gave Kongjwi were hard.
+Near Jeonju, Choe Man-soo and his wife Jo Si bore a daughter, Kongjwi. Jo Si died soon after the hundred-day feast. Neighbours nursed the baby, and Kongjwi grew up keeping house.
 
-## The hoe of wood
+When Kongjwi was fourteen, Choe married Bae Si, who brought a daughter, Patjwi. Bae Si and Patjwi disliked Kongjwi. When Bae Si accused her of a fault he had not seen, Choe scolded her until she wept for her mother.
 
-One day the stepmother put a wooden hoe into Kongjwi’s hands. Patjwi received a metal hoe. The stepmother sent both girls out to clear the weeds from the field. Patjwi had a metal hoe, and she was finished early, and she went back to the house. Kongjwi had a wooden hoe. That hoe broke while she worked. Kongjwi cried. She could not finish the weeding with the broken wooden hoe.
+## The hillside field
 
-A black ox came down out of the sky. The ox brought Kongjwi a hoe of metal. The ox cleared the weeds from the field for her. The wooden hoe had broken, Kongjwi had cried, and the black ox had come down with a metal hoe and done the weeding for her.
+Bae Si sent Patjwi to the garden with an iron hoe, and sent Kongjwi to the stony hillside with a wooden one. Kongjwi had no lunch. Before she had cleared a furrow, the handle broke. She wept on the grass. An unfinished field would mean no supper, and perhaps a beating.
 
-## The jar with a crack
+A black cow came down from the sky. Kongjwi told the trouble. The cow sent her to wash at the mountain stream, then gave her an iron hoe and a heap of fruit, and vanished.
 
-On another day the stepmother went away with Patjwi. They were going to a feast at the home of the stepmother’s parents. Before she left, the stepmother told Kongjwi that Kongjwi might go as well. First Kongjwi had to finish several tasks. She had to fill a water jar, and the jar was cracked. She had to pound the rice. She had to spin hemp, and she had to weave the hemp. The stepmother and Patjwi left for the feast, and Kongjwi stayed behind with those tasks.
+Kongjwi weeded the field and came home at dusk with the fruit in her apron. The door was locked. Bae Si and Patjwi were eating inside. Kongjwi offered the fruit if Patjwi would open the door. Patjwi stayed seated until every piece had been pushed through a hole. Kongjwi had meant to share the fruit at the hearth. She had not tasted it.
 
-Kongjwi sat down and wept over the tasks. The jar was cracked, the rice was not pounded, and the hemp was not yet spun or woven. A toad came. The toad stopped the hole in the cracked jar, so the jar could be filled. Birds flew in and pounded the rice. The black ox did the spinning of the hemp. A fairy came down and wove that hemp. The fairy also brought Kongjwi a dress, and shoes for the feast.
+Patjwi laid the fruit before her mother. Bae Si said Kongjwi had idled all day and got the fruit from a monk. She and Patjwi ate it all. Kongjwi went without supper.
 
-## The shoe on the road
+## The jar and the feast
 
-As Kongjwi went toward the feast, she lost one shoe. A magistrate found that shoe. He gave the shoe back to Kongjwi. While the shoe was found and given back, Kongjwi and the magistrate were married. Kongjwi had lost the shoe on the way, and the magistrate had found it and returned it to her.
+Later Bae Si told Kongjwi to fill a great kitchen jar. Kongjwi carried water from the well, and the jar stayed empty. A huge toad crept up and said the water ran out through a hole. If she tipped the jar, the toad would seal the hole with its back.
 
-Patjwi was jealous of this. She drew Kongjwi out to a pond. At the pond Patjwi pushed Kongjwi into the water. Kongjwi died. Patjwi then took Kongjwi’s place and passed herself off as Kongjwi. Patjwi had killed Kongjwi, and then she pretended to be Kongjwi.
+Kongjwi refused at first. She would rather wear herself out than hurt the toad. The toad said her modesty deserved help. She tipped the jar and filled it. Bae Si saw the full jar and looked harder for faults.
 
-Kongjwi returned in the form of a flower. The flower troubled Patjwi. She carried the flower to the kitchen hearth, threw it in, and burned it. The flower was gone from the house after Patjwi burned it in the hearth.
+Months later Kongjwi was invited to a feast at the house of her uncle, her mother’s brother. Bae Si took Patjwi and went, though she had not been asked. She told Kongjwi she might follow only after weaving sixty yards of cotton and polishing three bags of rice.
 
-## The marble in the ashes
+Kongjwi spread the rice and sat at the loom. Birds pecked the grain, and she could not drive them off. A lady finished the sixty yards and gave her silk clothes, a hair ribbon, and flowered slippers. She said she was the Weaving Maid, sent by the heavenly king, and she rode a coloured cloud away.
 
-An old woman who lived nearby came to that hearth to borrow fire. In the hearth she found a marble. She took that marble away with her. The marble became Kongjwi. Kongjwi made known to the magistrate that the woman in his house was Patjwi.
+The birds had hulled the rice. Kongjwi stored it and set out across the valley.
 
-The magistrate dug Kongjwi’s body up from where she had died and restored Kongjwi to life. He put Patjwi to death. He sent the dead body to Patjwi’s mother. The stepmother saw her daughter dead, and the shock killed her.
+## The slipper in the stream
+
+The governor’s procession came along the road. Heralds cried that everyone should stand aside. Kongjwi ran, and one slipper slid off and floated down the stream. The governor, travelling from Seoul to take office in Jeonju, saw a light over the water and sent a servant for the slipper and its owner.
+
+Kongjwi reached her uncle’s house with one bare foot. Bae Si pinched her until she bled and said a lover must have given her the dress. Kongjwi told her of the Weaving Maid and the birds. Bae Si began to plan a trap.
+
+A messenger called through the feast for the owner of the slipper. Patjwi said it was hers. Her foot would not go in. An older woman pointed to Kongjwi. The slipper fitted. Kongjwi told the governor how it was lost. He obtained Choe Man-soo’s consent and married her.
+
+## The lotus pond
+
+Patjwi came and apologised. Kongjwi forgave her and walked with her to the lotus pond. Patjwi asked her to bathe. Kongjwi said snakes might bite. Patjwi pressed her until she agreed.
+
+They hung their clothes on a willow and swam. In the middle of the pond Patjwi pushed Kongjwi under. Patjwi dressed in Kongjwi’s clothes and waited in the garden bower.
+
+The governor took her hand. When he turned her face he asked what had happened. She said the midday sun had scorched her, and that she had fallen on a mat of hard beans. He believed her.
+
+Later he saw a great lotus nod to him from the pond. He picked it and set it in his wife’s room, and said it looked like Kongjwi’s face before she was hurt. When he was away, the flower seemed to stare at Patjwi. She threw it into the kitchen fire.
+
+## The chopsticks
+
+An old woman nearby, a friend of the governor’s wife, came for live coals. In the fireplace she found shining beads and took them home. A voice called her grandmother. She opened the cabinet and found Kongjwi sitting there.
+
+Kongjwi told her who she was, and what Patjwi had done at the pond. She whispered a plan, and the old woman agreed.
+
+The next day the old woman invited the governor, saying it was her birthday. He took up the chopsticks. One stick was long and one was short. He asked the old woman what she meant by it.
+
+A voice from behind a screen said he could tell a wrong pair of chopsticks and could not tell a mismatched wife. He rose to leave.
+
+Kongjwi came from behind the screen. She told him her body lay in the lotus pond, and that heaven had given her a new birth. She had come to say farewell. Then she wept.
+
+The governor called Patjwi to a public trial and ordered the pond drained. They found Kongjwi on a bed of lotus leaves, her face turned up. After the funeral they were about to lay her in a casket when she drew a breath and lived. The Kongjwi in the old woman’s house vanished.
+
+Patjwi confessed. Seoul confirmed the death sentence. She was tied to four ox-carts, and the oxen were driven apart. What remained was sealed in a jar and sent to her mother, with a letter saying that a woman who taught her daughter such evil should eat that meat.
+
+Bae Si had left Choe Man-soo for another man. She thought the jar was a gift from Patjwi. She opened it, understood, and fell down dead.
+
+The governor asked Kongjwi’s pardon and rewarded the old woman. They lived happily, and they helped the poor.
