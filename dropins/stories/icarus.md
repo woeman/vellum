@@ -2,7 +2,7 @@
 
 *Greek. Retold from Ovid, Metamorphoses 8.183–235, with Apollodorus, Epitome 1.12–1.13.*
 
-Daedalus was an Athenian master of craft who fled his homeland after killing a kinsman in envy and made his name at the court of Minos in Crete. He built the Labyrinth to hold the Minotaur and, when he taught Ariadne how to thread the maze for Theseus, Minos locked him up to punish the betrayal. Ovid sets father and son in a tower above the sea with guards on every harbour; Apollodorus names the Labyrinth itself as their cell—the poems disagree on the prison, but both agree only the air remained open.
+Daedalus was an Athenian master of craft who fled his homeland after killing a kinsman in envy and made his name at the court of Minos in Crete. He built the Labyrinth to hold the Minotaur and, when he taught Ariadne how to thread the maze for Theseus, Minos imprisoned him with Icarus in a tower above the sea, guards on every harbour. Apollodorus sets the cell inside the Labyrinth instead. Only the sky remained open.
 
 ## Building the wings
 
