@@ -18,6 +18,6 @@ Hermóðr returned with the answer. Men wept, beasts wept, stones and trees wept
 
 ## Vengeance and the salmon
 
-Odin lay with Rindr; Váli was born one night old and killed Höðr with the shot. The gods hunted Loki to a house with four doors; he slipped into the waterfall at Franangr in the shape of a salmon. Odin saw from Hliðskjálf; from the hearth-ash Kvasir’s wit read the pattern of a net. They wove the mesh after it. Thor waded the pool; the salmon leaped the cords; Thor caught the tail and would not let go. They drew Loki from the river.
+Odin lay with Rindr; their son Váli, only one night old, killed Höðr in vengeance. The gods hunted Loki to a house with four doors; he slipped into the waterfall at Franangr in the shape of a salmon. Odin saw from Hliðskjálf; from the hearth-ash Kvasir’s wit read the pattern of a net. They wove the mesh after it. Thor waded the pool; the salmon leaped the cords; Thor caught the tail and would not let go. They drew Loki from the river.
 
-They bound him in a cave. Loki’s son Narfi was torn apart by another son, Vali turned into a wolf—not Odin’s avenger Váli, but Loki’s own child. Narfi’s entrails became iron fetters on three stones. Skadi hung a serpent so venom drips on Loki’s face; Sigyn holds a basin beneath it, and when she turns to pour the bowl away the poison strikes, and the earth trembles with his writhing until the gods’ doom.
+They bound him in a cave. Another of Loki’s sons became a wolf and tore Narfi apart. Narfi’s entrails became iron fetters on three stones. Skadi hung a serpent so venom drips on Loki’s face; Sigyn holds a basin beneath it, and when she turns to pour the bowl away the poison strikes, and the earth trembles with his writhing until the gods’ doom.

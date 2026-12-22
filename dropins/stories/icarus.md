@@ -1,17 +1,19 @@
 # Daedalus and Icarus
 
-*Greek. Retold from Ovid, Metamorphoses 8.183–235, with Apollodorus, Epitome 1.12–1.13.*
+*Retold from Ovid, Metamorphoses 8.183 to 235, with Apollodorus, Epitome 1.*
 
-Daedalus was an Athenian master of craft who fled his homeland after killing a kinsman in envy and made his name at the court of Minos in Crete. He built the Labyrinth to hold the Minotaur and, when he taught Ariadne how to thread the maze for Theseus, Minos imprisoned him with Icarus in a tower above the sea, guards on every harbour. Apollodorus sets the cell inside the Labyrinth instead. Only the sky remained open.
+Daedalus, the craftsman who had built the Labyrinth for Minos, was held on Crete. Apollodorus says that after he showed Ariadne how Theseus might escape the maze, Minos shut Daedalus and his son Icarus inside the very Labyrinth he had made.
 
-## Building the wings
+## The wings
 
-Daedalus studied the gulls that rode the cliff wind. He gathered feathers in graded lengths, bound them with flax thread, and sealed each row with yellow wax softened in the sun. Icarus chased loose down across the floor and pressed warm wax to his fingers, not yet grasping that his father was stitching a road through the sky. Night after night Daedalus tested the frames until his feet left the paving on trial beats. He told Icarus they must fly between sea-spray and the sun’s heat: too low and the waves would sog the plumage; too high and heat would loosen the wax that held each shaft. Ovid warns the boy not to steer by Bootes or the Wain but to follow the course his father held.
+Daedalus hated the long exile and longed for his own country. Minos controlled the land and the sea, but the sky was open. He set his mind to an art never tried before. He laid feathers in order, beginning with the smallest and following with longer ones, bound the middles with thread and the ends with wax, and bent them into the gentle curve of a bird's wing. Icarus stood beside him, unaware of the danger, catching the feathers the wind lifted and softening the yellow wax with his thumb.
 
-Daedalus harnessed wings on Icarus, kissed him once, and sprang from the high wall. Torches on the palace ramparts dwindled to sparks behind them while Crete fell away beneath the night wind.
+## The warning
 
-## Toward noon
+When the work was finished Daedalus fitted the wings to his son and to himself. He warned the boy to keep a middle course: too low and the damp of the sea would weigh the feathers down; too high and the fire of the sun would melt the wax. "Fly between," he said. "Do not look toward Bootes or Helice or the drawn sword of Orion. Follow the way I show you." His hands trembled as he kissed his son. He rose first and looked back often, like a bird that has led its young from a high nest into the air.
 
-All night they beat westward; through the morning islands slid under their shadows and fishermen below never knew human shapes had crossed their sky. Daedalus called Icarus lower whenever the boy drifted wide or climbed for delight. The sun rose toward noon; wax at the father’s own joints softened, and he skimmed nearer the brine to cool the bindings before signing his son down to the same level.
+## The fall
 
-Icarus laughed at the lift in a gust and climbed again, leaving the safer lane. Heat ran along his shoulders; feathers loosened and spun away. Daedalus shouted; wind tore the words. The boy’s cry came once; the body struck the Icarian sea before his father could close the gap. Daedalus circled the spreading ring until hope thinned, then carried the corpse to shore, buried it on the coast men named for the boy, and flew on alone toward Sicily while Minos hunted the craftsman who had escaped through the open sky.
+At first they flew together over the sea. Then Icarus, delighted by the open sky, left the path his father had shown and climbed higher. The heat of the sun softened the wax. The feathers came loose. He fell, calling his father's name, into the sea that was named Icarian for him. Daedalus called and called. He saw the feathers floating on the water, cursed the skill that had made them, and buried his son on the shore of the island that still bears the boy's name.
+
+Daedalus flew on and came safely to Sicily.

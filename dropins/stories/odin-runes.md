@@ -2,14 +2,16 @@
 
 *Norse. Retold from the Poetic Edda (Hávamál).*
 
-The High One spoke as guest and host do at a threshold: look long before you step inside, for a foe may already sit in the seats. Hail the giver; let the stranger have a place. Give fire to the man whose knees are frozen from the road, water and towels and a courteous word if he is to be greeted again. Sit silent and watch with your ears when meat is on the board; boast nothing of your wit, for ale steals the mastery of the mind. A better burden on unknown ways than silver is wisdom, and worse food for the journey than ale drunk to drowning. He warned that the friend who is fully trusted must still be sought on the road, for grass grows on the path no feet wear. At home a man may be merry with guests, yet the one who hunts wide wisdom must weigh each word before he speaks, lest silence be mistaken for witlessness.
-
-## Suttung’s hall
-
-He found the old giant Suttung, who kept the marvellous mead, and fared back with small gain from holding his tongue: many words he spoke in that hall to win his will. The auger Rati gnawed stone until its mouth made passage; above and below lay the giants’ paths, and rashly he set his head in the bore and went through like a serpent. Gunnloth, Suttung’s daughter, set him on a golden stool and gave a drink of the mead. He enjoyed the well-won beauty; then Othrörir was borne up among men—some of the precious draught spilled from his mouth as he fled in eagle’s shape, and that is how earth first tasted it. He thought he would scarcely have reached home from giant-land had not Gunnloth helped, the good maiden whose arms had been round him. On the day that followed, frost-giants came asking word of the High One whether Bolverk was back among the gods or slain in Suttung’s dwelling. On his ring Odin had sworn; who should trust his troth now? With drink he had sought Suttung’s betrayal, and left Gunnloth in grief.
+A guest should look about the hall before he steps in, and ale steals the wits of a man who boasts too soon.
 
 ## The windy tree
 
-At last he told how he hung on the windy tree nine full nights, wounded with a spear and offered to Odin, himself to himself; on that tree none knows what root runs beneath. None brought him bread or lifted a horn. Looking down, he took up the runes, shrieking as he seized them, and fell back from the branches.
+Odin hung on the windy tree nine whole nights, wounded with a spear and given to himself as an offering to himself—no one brought bread, no one raised a horn to him. The ash that men call Yggdrasil held him; no living soul knows what root runs beneath that stem, only that the wind tore at his cloak and the branch bit his weight. Night after night he swung between earth and sky while hunger gnawed and the wound in his side stiffened in the cold. He peered down through the dark and saw what moved below without naming it. On the ninth dawn, when his grip had almost failed, he bent his head and cried out; he seized the runes in that cry, and the marks stayed in his mind when he fell. Strength left him all at once, and he fell backward from the noose, sprawling on the roots with the new knowledge shaking in his bones.
 
-He had also received nine strong songs from the son of Bolthorn, Bestla’s father, and drunk his share of the good mead that was poured from Othrörir.
+Afterward he prospered and wisdom grew in him; one word led to the next, one deed opened another. He learned nine strong songs from the son of Bolthorn, Bestla’s father, and tasted the good mead that was poured from Othrörir.
+
+Runes came to him from the wood: stained signs, mighty signs, coloured by the king of singers and shaped by the gods. He found how to blunt a foeman’s blade, how to break bonds, how to ask, offer, send, and sacrifice without bringing a gift too large for the gift received. Runes were carved for Æsir, elves, dwarfs, giants, and men—and some he cut himself.
+
+## Suttung’s mead
+
+Later he told a shorter tale of the giant Suttung’s hall: many words won little until the auger Rati bit through the stone; he went in like a serpent while giant-roads ran above and below his head. Gunnloth gave him drink on a golden stool; he fled as an eagle with the mead, spilled part to men below, and left Gunnloth grieving when frost-giants asked after Bolverk and Odin’s ring-oaths turned sour.
