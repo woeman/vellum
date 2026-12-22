@@ -2,16 +2,22 @@
 
 *Norse. Retold from the Poetic Edda (Hávamál).*
 
-Watch the hall before you enter, and do not let ale drown your wit.
-
 ## The windy tree
 
-Odin hung on the windy tree while nine nights passed. He had opened his side with a spear and given himself to himself as offering, himself to himself, on the tree whose root under the earth no one can name. Hunger and thirst went unanswered: no loaf came to his hand and no horn was lifted to his mouth. He hung until the nights were done, looked down from the rope, stared into the depth below, shouted as the runes came into his grasp, and toppled backward when he had them.
+Odin took his spear and opened his side with it, then hung himself on the windy tree as an offering to himself, himself to himself, on the ash whose root beneath the earth no one can tell. Night followed night—nine of them—while wind scored the bark and the sky turned overhead. No one brought him a loaf; no one lifted a horn to his mouth. The wound ached open and the branch bore his weight through every empty hour.
 
-Strength and wit returned; word followed word and deed followed deed. Nine powerful songs reached him from the son of Bolthorn, Bestla’s father, and he drank from the precious mead kept in Othrörir.
+When the nine nights were ended he looked down from where he hung, stared into the depth below, and seized the runes in a screaming cry. Strength left him at once and he fell backward.
 
-He could find runes and fate-signs, strong and holy, coloured by the king of singers and made by the gods. Marks cut for the Æsir, for elves, dwarfs, giants and humankind included rows he had written with his own hand. He understood how to carve and read them, stain them and test them, how to ask with them and pledge with them, send them and hallow sacrifice with them, and how to give without giving so much that the gift devours the prayer.
+## Runes, songs, and mead
+
+Wisdom and well-being grew in him afterward; each word led to another word and each deed to another deed. Nine powerful songs came to him from the son of Bolthorn, Bestla’s father, and he drank his portion of the precious mead from the vessel Othrörir.
+
+He learned runes and fate-marked signs, strong and holy, tinted by the king of singers and shaped by the mighty gods. He knew which hand had cut them for which folk—for the Æsir, for the elves, for the dwarfs, for giants and for all humankind—and he set his own knife to some rows himself. He knew how to carve them and read them, how to stain them and test them, how to ask with them and pledge with them, how to send them and mark sacrifice with them, and he knew that offering too much can ruin the prayer and that a gift must be measured to what may be gained.
 
 ## Suttung’s mead
 
-In Suttung’s hall he spoke many words and gained little by silence until the auger Rati had gnawed a path through the rock. He slipped through like a serpent with giant-roads above and below his head. Gunnlóth welcomed him to a golden stool and shared the marvellous mead, and he would not have won home from giant-land without her help. He left in eagle-shape with the vessels at his lips, spilling draughts that mortal poets would sing of afterward. Gunnlóth wept in the hall. On the morning that followed, frost-giants asked Odin whether Bolverk had come back among the gods or fallen to Suttung’s wrath, and the ring-oath he had sworn sat ill on his conscience.
+Later he told how he won the giant’s mead. He traded on words in Suttung’s hall, speaking at length where silence would have won him nothing, until the auger called Rati had gnawed through the stone and its mouth opened a passage. Odin slipped through like a serpent with giant-roads above his head and below it.
+
+Gunnloth met him inside. She set him on a golden stool and let him drink of the marvellous mead she guarded; without her help he would not have crossed giant-land alive. When the vessels were at his lips he rose in eagle-shape and beat his way up toward the world of men. Some of the mead spilled below on the path of flight, draughts that mortal poets would sing of afterward. Gunnloth stayed in the hall weeping.
+
+In the morning frost-giants came asking whether Bolverk had come back among the gods or had fallen to Suttung’s wrath. Odin had sworn on his ring; the oath sat ill on him now that he had what he came for and she was left behind in grief.
