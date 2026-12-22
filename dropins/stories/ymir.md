@@ -1,0 +1,25 @@
+# The Body of Ymir
+
+*Norse. Retold from the Poetic Edda and Snorri Sturluson, Prose Edda (Gylfaginning), with Vafþrúðnismál and Grímnismál.*
+
+In the beginning there was no earth, no sea, no sky, only Ginnungagap, the yawning void. South of it lay Muspell, a world of flame; north of it Niflheim, a world of ice and poisonous rime. Where warmth met cold, the rime melted and quickened into life. Drops gathered and became a creature: Ymir, the first being, a giant without father or mother. While he slept, sweat formed under his left arm, and from it a man and a woman grew; one of his legs begot a son with the other. Those were the race of frost giants, and Ymir fed them all on the milk of the cow Auðumbla, who had also risen from the melting ice and licked salty stones until a hair appeared, then a head, then Búri, grandfather of the gods.
+
+Búri’s son was Borr; Borr took Bestla, daughter of the giant Bolthorn, and they had three sons: Odin, Vili, and Vé. When the brothers were grown, they rose against Ymir. Snorri says they killed him, and so much blood ran from his wounds that almost all the frost giants drowned in it; only Bergelmir and his wife escaped in a boat or on a lunkr, a hollowed trough, and repeopled the giant kind. The Poetic Edda names the same slaughter in the grim question-and-answer of Vafþrúðnismál and in Grímnismál, where Odin speaks of the world made from the slain giant’s flesh.
+
+## Building the world
+
+From Ymir’s body the brothers fashioned Middle-earth. His flesh they spread as land; from his blood the sea, the lakes, and the waters; from his bones the mountains; from his teeth the cliffs and stones; from his shattered skull the dome of heaven, set over the earth with four sides and propped by four dwarfs at the corners, whose names are North, East, South, and West. From his brains they threw the clouds into the sky. Of his eyebrows they walled a burg for mankind against the giants, and that stronghold was Miðgarðr, the middle enclosure. Snorri adds that they took sparks and embers that had flown from Muspell and set them in the sky as sun and moon; later servants of the gods ran those lights in chariots, and to explain why one outruns the other he tells how a wolf pursues the moon and another the sun until the end of days.
+
+The land was empty of people who till and build. Walking the shore, the sons of Borr found two stocks of wood, driftwood shaped like a man and a woman. They gave them breath, mind, hue, speech, and hearing. The man was Ask and the woman Embla, and from them the families of mankind were marked for Middle-earth. The gods gave them Miðgarðr as a dwelling, though outside the wall the giants still remembered Ymir and hated the slayers of their forefather.
+
+## Sun, moon, and order
+
+Day and night and the turning year came from the tracks of sun and moon across the sky that Ymir’s skull held up. The gods set order against the chaos that Ginnungagap had held. They made roads for the heavenly bodies and divided time into seasons so that harvest and frost might alternate. In Völuspá’s opening vision the seeress remembers when the high ones met at the well of fate and laid out the lives of men and the fates of gods; the making of the world from Ymir belongs to that same deep past, before gold was ground on the mill of the dwarfs and before the first war in heaven.
+
+Grímnismál echoes the catalogue: out of Ymir’s flesh the earth was made, out of his blood the brimming sea, out of his hair the trees, out of his skull the soaring sky, out of his lashes Miðgarðr. The poem does not soften the violence. The world we walk is literally the body of the first giant, killed so that others might live in it. Ash and Embla stand on his hidden bones; the sea that ships cross is his blood; the clouds are what was once thought. That is the Norse answer to the question of where the ground beneath our feet came from: not a gentle creation from clay and breath alone, but a killing and a carving, a settlement won from frost and giantkind.
+
+## What remains
+
+The frost giants were not destroyed utterly. They live at the edges of the map, in Jötunheim, and their chiefs still come to Ásgarðr to feast or to quarrel until Ragnarök. Ymir himself is gone, yet his body is the whole theatre of human life—the fields, the fells, the firths, the sky under which farmers and poets work. When Snorri told this to young Icelandic listeners, he was teaching them that their cold northern landscape was sacred wreckage, structured and named by Odin and his brothers long before kings claimed Norwegian fjords or Icelandic valleys.
+
+The story leaves no room for a separate earth-spirit untouched by strife. To live in Miðgarðr is to live inside a slain enemy of the gods, protected by a wall made from his brow. That is why the giants are always returning to the tales: they are the kin of the world’s first owner, and the gods are the heirs who took it by force. Creation and conflict are one breath in the Norse beginning, and the blood that drowned Bergelmir’s cousins is still the sea that storms against the cliffs when winter tightens its grip on the north.
