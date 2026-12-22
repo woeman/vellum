@@ -1,0 +1,29 @@
+# Creation from the Waters of Nun
+
+*Egyptian. Retold from Pyramid Texts, Utterances 527, 587 and 600, Leonard H. Lesko’s translation of Utterance 600, Coffin Texts 77 and 78, Book of the Dead 17, the Book of the Overthrowing of Apophis, and Wim van den Dungen’s translations of the Pyramid Texts that name Nun.*
+
+Before sky or earth had a shape, there was Nun: dark water without a shore, inert and without end. The Pyramid Texts speak of that water as the place where the king is conceived and born, and as the cavern and the gate that must be opened. Utterance 486 has the king say that he was born in Nun before the sky existed, before the earth existed, and before fear existed. Nun is not yet a country. It is the water in which nothing stands.
+
+Book of the Dead 17 puts the question in the mouth of the creator. He says he is Atum when he was alone in Nun, and Re at his dawning when he began to rule what he had made. Asked what that means, the text answers that Re began to dawn in the kingdom he had created, before Shu had lifted Nut, when he was on the hill in Hermopolis. Another answer says the great god who came into being by himself is water: Nun, the father of the gods. Another says it is Re, who created the names of the parts of his body and so brought into being the gods of his retinue.
+
+## The hill and the first god
+
+Atum came into being of himself. Utterance 587 hails him as Atum and as Kheprer, who brought himself into being, high in the name of High One. He found nowhere to stand. The Heliopolitan telling has him raise a hill in the water. On that hill he stood. Utterance 600 addresses Atum-Kheprer: he came to be high on the hill, and he arose on the Benben stone in the mansion of the Benu in Heliopolis. The ben bird, later taken for the phoenix, is bound to that stone. In the temple the gilded tip of the stone caught the morning sun.
+
+The Book of the Overthrowing of Apophis lets the Lord of All speak after he came into being. He says he came into being as Khepri. When he came into being, being came into being, and all beings came after him. Many beings came forth from his mouth before heaven, earth, ground, and creeping things were made. He raised some creatures in Nun as inert things, when he had not yet found a place to stand. He found it good in his heart and conceived with his sight. He made all forms, alone, before he had spat out Shu and spurted out Tefnut, and before anyone could act with him. He conceived in his heart, and a vast number of divine forms came into being, children and the forms of their children.
+
+## Shu and Tefnut
+
+Atum had no consort. The texts give more than one way in which the first pair came from his body. Utterance 527 says Atum created by his own act in On: he took his phallus in his fist and aroused desire, and the twins Shu and Tefnut were born. Utterance 600 says he spat out Shu and expectorated Tefnut, then put his two arms around them as the arms of a ka, so that his ka might be in them. Coffin Text 77 has Shu say he is the soul of Shu in the flame that Atum kindled with his own hand, when Atum spat him out together with Tefnut, who came forth after him. The Book of Overthrowing agrees: Atum aroused desire with his fist and joined with his hand, spat Shu from his mouth, and spurted Tefnut. His father Nun brought the pair up, with Atum’s Eye following them while they were still far from him.
+
+After Atum had come into being as the only god, there were three gods beside him: Nun, Shu, and Tefnut. Shu and Tefnut rejoiced in the waters of Nun. They brought Atum’s Eye back to him. When he had reunited his members he wept over them, and humankind came into being from the tears of the Eye. The Eye was angry, because it returned and found that he had set another in its place, the Glorious Eye, the sun. He advanced it to his brow as the uraeus, where it held sway over the whole land, and its wrath fell away.
+
+## Earth, sky, and the Ennead
+
+Coffin Text 78 has Shu say that Nut was placed above him and Geb beneath his feet, and that he stood between them. Shu is the air that holds the sky off the earth. The Book of Overthrowing says Shu and Tefnut brought forth Geb and Nut, and that Geb and Nut brought forth Osiris, Horus, Seth, Isis, and Nephthys from the womb, one after the other, and their multitudes in the land. Utterance 600 names the Great Ennead in Heliopolis: Atum, Shu, Tefnut, Geb, Nut, Osiris, Isis, Seth, and Nephthys, children of Atum, whom he begot with his heart spread wide in joy.
+
+The same book says that after the first pair, Atum came forth among the roots of new growth and created creeping things and all that exists among them. The gods who came from his body were ordered to destroy his enemies by the charms of their speech. He sent them out against Apophis. Apophis falls into the flames with a knife on his head. His name is not to remain in the land. Re is to journey in the evening ship and cross the two heavens, above and below the earth, in peace.
+
+Hermopolis told the beginning differently. There the primeval waters were four pairs: darkness, water, hiddenness, and endlessness, eight gods who existed before the world. Memphis set Ptah at the start, who made the mound and then made with heart and tongue. Thebes named Amun-Re, who created himself before other matter. The Heliopolitan story keeps Nun as the water, Atum as the one who stands on the hill, and the Ennead as the family that fills the world after the first pair.
+
+King Wenis, in the oldest of the inscribed pyramids, still speaks of those waters. He was conceived in Nun and born in Nun. He asks the gate of Nun to open. He asks Nun to hear that he is a great one, the son of a great one. The creation is not finished in a single morning. Each dawn the hill, the bird, and the sun do the first rising again.
