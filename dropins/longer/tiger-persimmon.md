@@ -2,46 +2,48 @@
 
 *Korean. Retold from Heinz Insu Fenkl’s translation of Horangi wa gotgam, with the cow thief and the bear from the longer ending in the Encyclopedia of Korean Folk Culture.*
 
-A small village lay deep in the mountains. On the mountain behind it lived a huge tiger. His roar could set every creature for miles trembling. One snowy winter evening he was hungry, and he crept down among the houses.
+Snow lay on a small mountain village. A great tiger kept the high ridge behind the roofs. When it called, the sound travelled far, and beasts nearby froze where they stood. Hunger drove it down one winter evening. It slipped between the houses looking for meat.
 
-## Outside the crying child
+## At the paper window
 
-He came to a house and stopped at the window. Inside, a baby was crying. The child sounded worn out, as if the crying had gone on a long while, and still the noise did not pause.
+It stopped beside a house. From inside came a baby’s cry, thin and tired, and the cry did not stop.
 
-The tiger thought the noise a nuisance. He meant to eat the child and end it. He looked into the room and was about to leap in when the mother spoke.
+The tiger decided the noise was a nuisance and the child would make a meal. It looked through the window and gathered itself to spring. Then a woman’s voice cut across the crying.
 
-She told the baby to look: a fox was there. If the crying went on, the fox would hear and come to eat it.
+She told the baby a fox was near. If the crying went on, the fox would hear and come in.
 
-The baby scarcely paused, and the cry stayed as loud as before. The mother tried comfort, then coaxing. Nothing worked. She tried again. She told the child a bear was there, jaws open, ready to eat it.
+The noise from the child did not drop at all. The mother tried soft words first. When that failed, she said a bear stood ready, jaws wide.
 
-The baby showed no fear. The crying ran on without the smallest break.
+The baby did not flinch. The crying held without a break.
 
-Crouched under the window, the tiger wondered what sort of child feared neither fox nor bear. He decided the baby must be brave, and he admired that. Then his empty belly reminded him why he had come down, and he made ready to spring.
+Outside, the tiger crouched and listened. A child that ignored a fox and a bear seemed a strange, bold thing, and the tiger felt a kind of respect. Hunger pulled it back to the reason it had left the ridge. It set its feet to jump.
 
-The mother cried out that the big tiger from the mountain was just outside the window.
+The mother named the beast that lived above the village and said it stood outside.
 
-The tiger held still. He wanted to see the fright before he ate. He looked in again, ready to enjoy it. The baby kept crying, with no sign of fear at all.
+The tiger held back. First it meant to enjoy the fright. It looked in. The baby kept crying. No fear showed.
 
-In all his years the tiger had never met a person or an animal unafraid of him. The woods themselves went still at his coming. This child treated a tiger as nothing. The question troubled him. Still he was a tiger, and he settled the matter by deciding to eat the child.
+All its life, the tiger had seen people and beasts give way before it. Even the woods seemed to hush when it passed. This child treated a tiger as nothing. The thought unsettled it. Hunger and habit won. It made up its mind to kill the child and be done.
 
-Before he could spring, the mother told the child to look: a persimmon.
+The mother held up a dried persimmon and told the baby to look.
 
-The baby stopped in the middle of a cry. The room went quiet at once.
+The noise from the child ended.
 
-## What the tiger made of the word
+## A word the tiger had never heard
 
-In that sudden quiet a dreadful idea came to him. A persimmon, he thought, frightened this child more than a fox, more than a bear, and more than a tiger. What a monster it must be. He glanced left and right, heart pounding. If the persimmon saw him, he was finished.
+The sudden hush frightened the tiger more than the crying had. It had never heard the word persimmon. The child had ignored a fox, a bear, and a tiger, then fallen silent at that word. The tiger took the persimmon for a creature stronger than any of those. It turned its head from side to side. If that creature caught sight of it, the tiger believed it would not escape.
 
-A thief had come that night to steal a cow. In the dark he took the tiger for the cow, and he leaped onto its back.
+A thief was in the yard that same night, after livestock. He could not see clearly. He found a large shape by the house, believed it was the animal he wanted, and swung himself up.
 
-The tiger felt the weight and took the rider for the persimmon he now feared. He ran as fast as he could, away from the village and into the dark.
+The tiger felt the weight and was sure the persimmon had come for it. It bolted from the yard and ran into the dark.
 
-The thief understood that he was riding a tiger. He clung on as hard as he could. If he fell, he was sure the tiger would eat him. The tiger kept running, and the thief stayed on his back, until the night wore thin.
+The thief found himself on a tiger. He locked his arms around its neck. Letting go, he feared, would leave him on the ground with the beast free to turn. The tiger ran on through the night with the man still clinging there.
 
-## Morning, and the old tree
+## Daylight by the old tree
 
-When morning came, the thief jumped down and ran to hide behind an old tree. The tiger ran the other way and sighed with relief.
+Light showed the thief what he rode. He dropped off and ran. An old tree stood near the path, and he put the trunk between himself and the tiger.
 
-Then he met a bear. The bear told him the persimmon was likely only a man, and said they should go and catch him. The tiger went with the bear to the old tree.
+The tiger felt the weight leave its back. It drew a long breath and fled the other way, glad to be free of the thing it feared.
 
-The bear set on the thief. The thief caught the bear by the testicles, and the bear died of it. The tiger saw the bear fall and ran away again.
+Later it met a bear. The bear heard the story and laughed the fear off as a man who had fooled the tiger. The bear said it would come along and seize that man. They went back towards the old tree.
+
+The bear rushed the thief. The thief seized the bear between the hind legs and would not let go. The bear died of that hurt. The tiger saw the bear drop and ran off again, still sure the persimmon was hunting it.
