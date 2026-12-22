@@ -18,7 +18,7 @@ Kaveh left the court with his children. The nobles asked why a blacksmith should
 
 Kaveh went out and told the people what wrongs they suffered. Crowds gathered and called for justice. He fixed his leather apron on the point of his spear, lifted it as a banner, and called the people to vengeance. Wherever the apron was seen, crowds followed, tired of the tyranny. He cried that they should unite with Feridun and be free of Zahhak. High and low obeyed. He did not know where Feridun was hidden, but he searched.
 
-When he found the youth, he knew him at once and thanked heaven. The leather banner was then adorned with gold and jewels and called the flag of Kaveh.
+When he found the youth, he knew him at once and thanked heaven. Gold and jewels were set on the leather banner, and from then on people called it Kaveh’s flag.
 
 ## The cow-headed mace
 
