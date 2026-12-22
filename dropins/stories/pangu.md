@@ -2,7 +2,7 @@
 
 *Chinese. Retold from Xu Zheng’s Sanwu liji, Chengguan’s Tang citation, the Wuyun linianji, and Ren Fang’s Shuyi ji, as translated by Gábor Kósa in Oriental Archive 77 (2009).*
 
-At the start there was no open sky and no firm earth. The two lay mixed in one dark mass, closed on itself as an egg is closed, and inside that mass Pangu was born.
+At the start there was no open sky and no firm earth. The two lay mixed in one dark mass, closed on itself as an egg is closed, and inside that mass Pangu was born and lived until the sky and the earth came apart.
 
 ## The waking
 
