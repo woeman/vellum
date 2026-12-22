@@ -2,7 +2,7 @@
 
 *Persian setting, from Antoine Galland. Retold from the English of Galland’s tale in Fairy Tales from the Arabian Nights, Parts 1 and 2 (Wikisource).*
 
-In a town in Persia there lived two brothers, Cassim and Ali Baba. Their father left them little, and he divided it equally, but their fortunes did not stay equal. Cassim married a widow who soon inherited a shop full of rich goods, and he became a wealthy merchant. Ali Baba married a woman as poor as himself. He cut wood in a forest near the town and carried it to market on three asses.
+Cassim and Ali Baba were brothers, living in a town in Persia. Their father left only a small estate, and he shared it equally between them, yet their lives did not stay the same. Cassim married a widow who soon came into a shop stocked with costly goods, and he lived as a rich merchant. Ali Baba’s wife was as poor as he was. To keep his household he cut wood in a forest near the town and brought the loads in to sell on three asses.
 
 One day, while he was cutting wood, he saw a cloud of dust and then a troop of horsemen. He climbed a thick tree at the foot of a high rock and watched. Forty armed men dismounted, fed their horses, and took down heavy saddle-bags. Their captain stood under the tree and said, “Open, Sesame.” A door opened in the rock. The men went in, and the door shut. After a time they came out, the captain said, “Shut, Sesame,” and they rode away.
 
