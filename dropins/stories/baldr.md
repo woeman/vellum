@@ -2,22 +2,18 @@
 
 *Norse. Retold from the Poetic Edda (Baldrs draumar) and Snorri Sturluson, Prose Edda (Gylfaginning).*
 
-Baldr son of Odin and Frigg shone among the Æsir until dreams troubled him—visions of his own end. Odin rode Sleipnir down the road toward the dead and woke a völva on her mound; she foretold the slaying and the vengeance that must follow, then would speak no more once she knew who had called her from the grave. Frigg took another path. She went to fire and water, iron and every kind of metal, stones and earth, trees and sicknesses, beasts, birds, and poisons, and wrung from each an oath that none would hurt Baldr. All swore. She passed the young mistletoe growing west of Valhalla and asked nothing of it, thinking it too weak to matter.
+Baldr dreamed of his own death. Odin rode Sleipnir to a raised mound and woke a dead völva, who told of the killing and the vengeance to come, then fell silent when she knew her questioner. Frigg went through the world and took oaths from fire and water, metal and stone, earth and trees, beasts, birds, poisons and sicknesses that none would harm her son. She did not ask the young mistletoe west of Valhalla to swear.
 
-When the oaths held, the gods made sport in the assembly: spears, stones, and blades flew at Baldr and fell away while he stood untouched, and laughter ran round the ring. Loki watched. He went to Frigg in the shape of an old woman, learned of the one plant that had not sworn, hurried west, pulled up mistletoe, and trimmed a wand from it—the only thing left that could pierce the shining god.
+In the Thing the gods threw weapons at Baldr; spears and stones turned aside while he stood laughing. Loki went to Frigg dressed as an old woman, learned that mistletoe had not sworn, pulled up a sprig, and shaped it into a wand. Höðr stood outside the ring, blind and without a weapon. Loki guided his hand; the shot killed Baldr, and no one could strike back in that holy place.
 
-Höðr, Baldr’s blind brother, stood outside the game. Loki put the wand in his hand, aimed his arm, and the shot struck home. Baldr fell dead. No one could avenge the blow in that holy circle.
+## Hringhorni
 
-## Hringhorni burns
+They brought Baldr down to the sea. Hringhorni, his great ship, would not move from the shore until Hyrrokkin came on a wolf with viper reins and pushed so hard that rollers burst into flame. Thor lifted Mjölnir to strike her; the others pulled him away. Nanna died of grief when she saw the body and was laid on the pyre. Thor hallowed the fire with Mjölnir. Odin placed Draupnir on the corpse; Nanna’s husband’s horse went aboard with its harness. The ship burned and slid out with gods, valkyries, and giants in the smoke.
 
-They carried him to the sea. His ship Hringhorni was the greatest ever launched, yet it would not budge from the strand until the giantess Hyrrokkin came riding a wolf with serpent reins and thrust so hard that rollers burst into flame and the land shook. Thor gripped Mjölnir to strike her down; the Æsir begged him hold. Nanna saw her husband on the bier, her heart broke, and she died; they laid her beside him. Thor hallowed the pyre with Mjölnir. Odin set the gold ring Draupnir on the body, from which eight equal rings drip every ninth night. Baldr’s horse was led aboard with its tack. Ravens, valkyries, Freyr in his boar-chariot, Freyja with her cats, and frost-giants from the hills crowded the smoke while the ship slid burning into the water.
+Frigg sent Hermóðr on Sleipnir to Hel. He crossed Gjöll’s bridge, where Móðguðr marvelled at the living rider’s weight, vaulted the gate, and found Baldr in honour. Hel said Baldr could return if everything wept. Baldr sent Draupnir back to Odin by Hermóðr; Nanna sent linen to Frigg and a ring to Fulla.
 
-Frigg asked who would ride to Hel for love of her son. Hermóðr the Bold mounted Sleipnir and sped nine nights through black valleys. At Gjöll’s bridge Móðguðr said living armies had not shaken the span as his hooves did. He vaulted Hel’s gate, found Baldr honoured in the high seat, and spent one night in the hall. In the morning Hel named her price: if every creature wept, Baldr could ride home. Baldr sent Draupnir back to Odin by Hermóðr; Nanna sent linen to Frigg and a ring to Fulla.
+Hermóðr rode home with the errand. Living things wept; only Þökk in a cave refused and said Hel should keep him. She was Loki.
 
-Hermóðr returned with the answer. Men wept, beasts wept, stones and trees wept, and the gods wept with them. In a cave the giantess Þökk alone refused: let Hel keep what she holds. She was Loki in disguise, and Baldr stayed below.
+## Binding
 
-## Vengeance and the salmon
-
-Odin lay with Rindr; their son Váli, only one night old, killed Höðr in vengeance. The gods hunted Loki to a house with four doors; he slipped into the waterfall at Franangr in the shape of a salmon. Odin saw from Hliðskjálf; from the hearth-ash Kvasir’s wit read the pattern of a net. They wove the mesh after it. Thor waded the pool; the salmon leaped the cords; Thor caught the tail and would not let go. They drew Loki from the river.
-
-They bound him in a cave. Another of Loki’s sons became a wolf and tore Narfi apart. Narfi’s entrails became iron fetters on three stones. Skadi hung a serpent so venom drips on Loki’s face; Sigyn holds a basin beneath it, and when she turns to pour the bowl away the poison strikes, and the earth trembles with his writhing until the gods’ doom.
+Odin lay with Rindr, and their son Váli, only one night old, killed Höðr in vengeance. The gods chased Loki to a house with four doors; he swam the falls at Franangr as a salmon. They took a net from the pattern drawn in hearth-ash. Thor caught the fish by the tail and held him. Another of Loki’s sons became a wolf and tore Narfi apart; Narfi’s entrails bound Loki to the rock. Skadi hung a serpent above him. Sigyn catches the venom in a bowl, and when she empties it the drops strike his face while he writhes.
