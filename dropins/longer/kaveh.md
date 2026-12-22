@@ -18,7 +18,7 @@ Kaveh left the court with his children. The nobles asked why a blacksmith should
 
 Kaveh went out and told the people what wrongs they suffered. Crowds gathered and called for justice. He fixed his leather apron on the point of his spear, lifted it as a banner, and called the people to vengeance. Wherever the apron was seen, crowds followed, tired of the tyranny. He cried that they should unite with Feridun and be free of Zahhak. High and low obeyed. He did not know where Feridun was hidden, but he searched.
 
-When he found the youth, he knew him at once and thanked heaven. The leather banner was then adorned with gold and jewels and called the flag of Kaveh. From that time it was a sacred sign. Every later king, on taking the throne, honoured that banner as the mark of royalty.
+When he found the youth, he knew him at once and thanked heaven. The leather banner was then adorned with gold and jewels and called the flag of Kaveh.
 
 ## The cow-headed mace
 
@@ -29,5 +29,3 @@ Kaveh led the march toward the Tigris, near Baghdad. The ferryman would not answ
 ## The cave on the mountain
 
 The keeper of the talisman fled and told Zahhak that a young warrior had seized the throne, broken the spells, and freed the women. Zahhak dressed himself in rich clothes and tried to look cheerful before his army, but the soldiers and the people turned against him. Alone he came by night to the camp, climbed to a high place, and meant to kill Feridun. Feridun heard him, rose, and struck him on the temples with the cow-headed mace. The bone was crushed. As he lifted the mace for a second blow, a voice told him not to slay Zahhak then. His time had not come, and the punishment should be prolonged. They bound him in heavy chains and carried him to a deep dark cave on the mountain, and left him there with no one to ease him.
-
-The banner Kaveh had raised on his spear stayed the sacred standard. In the wars that followed, the flag of Kaveh streamed over the Persian army, and the smith’s sons Karun and Kobad rode among the chiefs.
