@@ -14,13 +14,13 @@ Yi came to the Xiongshui. Jiuying was in the water, a monster of water and fire.
 
 The great wind was the wind lord. It broke the houses of the people. Yi came to the marsh of Qingqiu and bound the great wind.
 
-The ten suns were still together. Yi shot at them. Nine of the ten suns came down. The Benjing says that he shot the ten suns above. On the ground below was Yayu. Yayu was a beast with a head like a dragon’s. Another telling says he was like a wild cat, swift on his feet, and he ate people. Yi went against Yayu and killed him.
+The ten suns were still together. Yi shot at them. Nine of the ten suns came down. Another telling says that he shot the ten suns above. On the ground below was Yayu. Yayu was a beast with a head like a dragon’s. Another telling says he was like a wild cat, swift on his feet, and he ate people. Yi went against Yayu and killed him.
 
 Yi came to Dongting. The long serpent was there, a great snake. It could swallow an elephant, and after three years it put out the bones. Yi went against the long serpent and cut it down.
 
-Yi came to the mulberry forest. Fengxi was in the fields, eating the crops. He was a wild boar. His greed had no limit. His desire had no limit. Yi shot him. He offered the meat and the oil to the Heavenly Emperor. The offering displeased the emperor. The Benjing says that Yi took Fengxi prisoner there.
+Yi came to the mulberry forest. Fengxi was in the fields, eating the crops. He was a wild boar. His greed had no limit. His desire had no limit. Yi shot him with a bow that had shining buckles. He offered the meat and the oil to the Heavenly Emperor. The offering displeased the emperor. Another telling says that Yi took Fengxi prisoner there.
 
-The people rejoiced. They set Yao over them as the ruler of the land. For the first time, people went out and measured the roads of the country. They measured where the country was wide and where it was narrow. They measured where the ground was perilous and where it was easy. They measured which places were far from them and which were near.
+The people rejoiced. They set Yao over them as the ruler of the land. For the first time, people went out and measured the roads of the country, where the country was wide and where it was narrow, where the ground was perilous and where it was easy, and which places were far from them and which were near.
 
 ## The journey west
 
