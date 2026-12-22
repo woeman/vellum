@@ -24,13 +24,13 @@ The tiger held back. First it meant to enjoy the fright. It looked in. The baby 
 
 All its life, the tiger had seen people and beasts give way before it. Even the woods seemed to hush when it passed. This child treated a tiger as nothing. The thought unsettled it. Hunger and habit won. It made up its mind to kill the child and be done.
 
-The mother held up a dried persimmon and told the baby to look.
+Just as the tiger gathered to spring, the mother cried out the name of a dried persimmon.
 
-The noise from the child ended.
+The crying stopped in the middle of a breath.
 
-## A word the tiger had never heard
+## The name that stopped the crying
 
-The sudden hush frightened the tiger more than the crying had. It had never heard the word persimmon. The child had ignored a fox, a bear, and a tiger, then fallen silent at that word. The tiger took the persimmon for a creature stronger than any of those. It turned its head from side to side. If that creature caught sight of it, the tiger believed it would not escape.
+The sudden hush frightened the tiger more than the crying had. The child had ignored a fox, a bear, and a tiger, then fallen silent at that name. The tiger took the persimmon for a creature stronger than any of those. It turned its head from side to side. If that creature caught sight of it, the tiger believed it would not escape.
 
 A thief was in the yard that same night, after livestock. He could not see clearly. He found a large shape by the house, believed it was the animal he wanted, and swung himself up.
 
@@ -46,4 +46,4 @@ The tiger felt the weight leave its back. It drew a long breath and fled the oth
 
 Later it met a bear. The bear heard the story and laughed the fear off as a man who had fooled the tiger. The bear said it would come along and seize that man. They went back towards the old tree.
 
-The bear rushed the thief. The thief seized the bear between the hind legs and would not let go. The bear died of that hurt. The tiger saw the bear drop and ran off again, still sure the persimmon was hunting it.
+The bear rushed the thief. The thief seized the bear between the hind legs and would not let go. The bear died of that hurt. The tiger saw the bear drop and ran away again.
