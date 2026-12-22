@@ -18,7 +18,13 @@ Kumbhakarna said he would go out and tread the host underfoot. He fought with ma
 
 ## Indrajit
 
-Indrajit, Ravana’s son, had fought unseen and had struck the Vanara host. After Kumbhakarna’s death the war went on, and Lakshmana met Indrajit in battle. Messengers came to Ravana and told him that his son had fallen by Lakshmana’s hand, in their sight, and would not rise again. Ravana’s face went pale. He lamented the son who had once pressed even Indra, and he asked how a young warrior could have killed him. Then his grief turned to rage. He went to the grove where Sita was held and raised his sword to kill her. A Rakshasa lord caught his arm and asked whether he, learned in the Veda, would stain his name by killing a woman. Ravana put the sword away and went back to his council.
+After Kumbhakarna’s death Indrajit came out again. Hidden by his magic, he slew countless Vanaras with unerring arrows. He went back into the city and returned with a figure of Sita in his chariot, a work of magic that wept and wailed. He took the image by the hair and cut it down with his sword while Hanuman and the Vanara host looked on. The fighting went on. His chariot was broken, his charioteer was slain, and he fell by Lakshmana’s hand. Saints, the nymphs of heaven, and other beings of the sky rejoiced.
+
+Messengers told Ravana that his son had fallen by Lakshmana’s hand, in their sight, and would not rise again. The hero who had pressed even Indra, they said, had won a place of bliss in heaven.
+
+Ravana’s heart went faint and his cheek went pale. He lamented the son who had been the glory of the giant host, and he asked how Lakshmana could have defeated the foe whom Indra feared. A hero who dies for his king wins heaven, he said, yet the earth was desolate, and the son who should have tended his funeral had left those rites to him. Life, he said, had no comfort left.
+
+Then rage followed grief. He remembered Brahma’s mail and bow and said he would kill the slayers of his son. He went to the grove, and the earth shook. Sita wept as he raised his sword. A Rakshasa lord caught his arm and asked whether he, learned in the Veda, would stain his name by killing a woman. Ravana put the sword away and went back to his council.
 
 ## Lakshmana’s wound
 
