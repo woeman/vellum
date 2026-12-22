@@ -2,11 +2,11 @@
 
 *Russian. Retold from the accounts of the Lyeshy in W. R. S. Ralston’s Songs of the Russian People, drawing on nineteenth-century Russian collections.*
 
-Before a man went into the deep woods, he laid a piece of bread, or a pancake sprinkled with salt, on the stump of a tree. That gift was for the leshy, the master of the forest. Russian country people said he kept the woods, the birds, and the beasts. He could change his shape and his height. At one moment he stood taller than the pines. At another he was shorter than the grass. Often he looked like a peasant in a sheepskin, without a belt, the left skirt crossed over the right. He had no eyebrows and no eyelashes. Sometimes he had only one eye.
+Before a hunter went into the deep woods, he set salted bread, or a pancake with salt on it, on the stump of a tree. That gift was for the leshy, the master of the forest. He could change his shape and his height. At one moment he stood taller than the pines. At another he was shorter than the grass. Often he looked like a peasant in a sheepskin, without a belt, the left skirt crossed over the right. He had no eyebrows and no eyelashes. Sometimes he had only one eye.
 
 ## Bread on a stump
 
-In the Perm country people prayed to him once a year and gave him leaf tobacco, which he liked. In some districts the hunter left him the first animal he took, in an oak wood. Herdsmen made their own bargains. In the Olonets government a herdsman gave the leshy a cow each summer, or the whole herd would be destroyed. In the Archangel government, if the herdsmen pleased him, he watched the village cattle while they pastured. In Little Russia he was said to protect the wolves. When he was not conciliated, one of his tricks was to take the milk from the cows.
+In the Perm country people prayed to him once a year and gave him leaf tobacco, which he liked. In some districts the hunter left him the first animal he took, in an oak wood. In the Olonets government a herdsman gave the leshy a cow each summer, or the whole herd would be destroyed. In the Archangel government, if the herdsmen pleased him, he watched the village cattle while they pastured. In Little Russia he was said to protect the wolves. When he was not conciliated, one of his tricks was to take the milk from the cows.
 
 All the birds and beasts of the forest were under his care. His favourite was the bear, and the bear was his only servant. The bear watched over him when he had drunk too much, and guarded him from the water-sprites. When squirrels and field-mice moved in troops from one forest to another, people said the leshies were driving their flocks. In 1843 a great many squirrels appeared in certain districts, and the neighbours said a leshy in Vyatka had gambled his squirrels away to a leshy in Vologda, and the lost animals were on their way to the new master.
 
@@ -20,9 +20,9 @@ In the old days, when the forests were larger, he often made travellers lose the
 
 Wherever the leshy walked, he covered his tracks with sand, leaves, or snow. If a passer-by stepped on that fresh trail, he grew bewildered and did not easily find the path. The usual remedy was to take off the shoes and turn the linings, and to turn the shirt or coat inside out. The leshy also blew dust into people’s eyes, knocked their caps off, and froze a sledge to the ground. A saying warned people not to go into the forest, because the leshy played tricks there. If someone fell ill after coming out of the woods, the household said he had crossed the leshy’s track. To be cured, he wrapped bread and salt in a clean cloth, carried them to the forest, said a prayer over the offering, and left it.
 
-## Bargains and weddings
+## The woman and the merchant
 
-Some leshies lived alone. Some had a wife and children. The forest women, the lisunki, were hairy. In a Little Russian story a woman found a baby leshy lying on the ground and crying. She covered it with her cloak. The mother came and rewarded her with a pot of burning coals. The coals turned into gold pieces.
+Some leshies lived alone. Some had a wife and children. The forest women were hairy. In a Little Russian story a woman found a baby leshy lying on the ground and crying. She covered it with her cloak. The mother came and rewarded her with a pot of burning coals. The coals turned into gold pieces.
 
 If a man wished to call a leshy, he cut young birches and laid them in a circle with the tops inward. He took off his cross, stood inside, and called, “Grandfather.” The leshy came at once. Another way was to go into the forest on St John’s Eve and fell an aspen so that it fell toward the east. The man stood on the stump, faced east, bent, and looked between his feet, and asked the leshy to appear not as a wolf, a raven, or a burning fir, but as a man like himself. The leaves whispered, and the leshy came in human shape. On such a meeting he might offer a bargain, help in return for the man’s soul.
 
