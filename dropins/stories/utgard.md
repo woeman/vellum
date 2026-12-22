@@ -16,7 +16,7 @@ Thor drank from a horn that Útgarða-Loki said every man drained in one pull. T
 
 Next Thor tried to lift a grey cat that belonged to the hall. He heaved until one paw left the floor, but the cat’s weight was too much; he could not raise it. Finally Thor wrestled an old nurse named Elli; she brought him to one knee, and Útgarða-Loki’s men pulled Thor up, saying none had wrestled Elli to the ground, though old she seemed.
 
-Humiliated, Thor and his companions prepared to leave. Útgarða-Loki walked them out beyond the fortress. Then he showed them the tricks that had undone them, and swore by his ring that he had never let them into the hall if he had known Thor’s true strength.
+Humiliated, Thor and his companions prepared to leave. Servants had called him a little man who would never earn supper unless he excelled at their king’s games; he had swallowed the mockery because pride demanded proof. Útgarða-Loki walked them out beyond the fortress. Then he showed them the tricks that had undone them, and swore by his ring that he had never let them into the hall if he had known Thor’s true strength. Only outside those walls would he name what Logi and Hugi truly were.
 
 ## The giant’s confession
 
