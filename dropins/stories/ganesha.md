@@ -4,7 +4,7 @@
 
 A long time after the marriage of Shiva and Parvati, and after their return to Kailasa, Parvati’s friends Jaya and Vijaya spoke with her. Shiva’s ganas, they said, stood at the doors and obeyed Shiva. None of them belonged wholly to Parvati. She needed a servant of her own. Parvati thought the advice good.
 
-The Shiva Purana says that the birth of Ganesha is told in more than one way, and that in another account Shani’s glance burned the child’s head and an elephant’s head was set in its place. The telling that follows is the one the Purana gives for the Shveta-kalpa.
+The birth of Ganesha is told in more than one way, and in one account Shani’s glance cut off the child’s head and an elephant’s head was put on him.
 
 ## The door
 

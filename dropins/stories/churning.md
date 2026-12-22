@@ -22,7 +22,7 @@ The mild Moon rose from the ocean. Then Lakshmi came, dressed in white. Then Som
 
 The great elephant Airavata rose, with two pairs of white tusks, and Indra took him. While the churning still went on, the poison Kalakuta appeared. It blazed like fire with smoke and spread over the earth. Its scent stupefied the three worlds. Brahma asked Shiva to swallow it for the safety of creation. Maheshwara held the poison in his throat. From that time he is called Nilakantha, the blue-throated.
 
-Valmiki’s Ramayana tells the same churning in a different order. There the poison comes first, Vishnu asks Shiva to take it as the eldest god’s share, Vishnu becomes the tortoise when Mandara sinks, and Lakshmi rises near the end and clings to Vishnu.
+In the Ramayana the poison comes first, Shiva drinks it, Vishnu becomes a tortoise when Mandara sinks, and Lakshmi rises near the end and clings to Vishnu.
 
 ## The vessel and Rahu
 

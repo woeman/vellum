@@ -40,4 +40,4 @@ Atrahasis offered sacrifice. The gods smelled the fragrance and gathered like fl
 
 Ellil saw the boat and raged. The gods had sworn that no life should escape. Anu asked who but Enki would have done this. Enki said he had done it so that life would be kept.
 
-Ellil told Enki to confer with Nintu. Among the people, Enki said, there would be a woman who gives birth and does not give birth successfully, and a demon who snatches the baby from the mother’s lap. There would be women set apart, and so childbirth would be kept within bounds. The tale closes by telling how the flood was sent, how one man survived, and by bidding the Igigi hear the song of Atrahasis.
+Ellil told Enki to confer with Nintu. Among the people, Enki said, there would be a woman who gives birth and does not give birth successfully, and a demon who snatches the baby from the mother’s lap. There would be women set apart, and so childbirth would be kept within bounds.

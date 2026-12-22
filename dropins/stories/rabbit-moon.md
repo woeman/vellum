@@ -1,33 +1,59 @@
 # The Rabbit in the Moon
 
-*Maya and Nahua. Retold from the Florentine Codex, Book 7, in Anderson and Dibble’s translation, with Susan Milbrath on the Maya moon and the rabbit, Cara G. Tremain on the moon goddess in the Dresden Codex, and the Regal Rabbit Vase as described by Michael J. Grofe and in a study of the Princeton Vase.*
+*Maya and Nahua. Retold from the Florentine Codex, Book 7, in the Anderson and Dibble translation, with Susan Milbrath on the Maya moon and the rabbit.*
 
-This story is catalogued among the Maya tales, and Maya art often shows the moon with a rabbit. The fullest old telling of how a rabbit came to lie on the moon’s face is a Nahua story from central Mexico, recorded in the Florentine Codex. Across Mesoamerica people saw a rabbit, not a human face, in the full moon.
+When all was still dark, and no sun had shone and no dawn had broken, the gods gathered at Teotihuacan. They took counsel. Who will carry the burden, they asked. Who will take it on himself to be the sun, and to bring the dawn?
 
-## The dark time
+One of them spoke. Tecuciztecatl presented himself. O gods, he said, I shall be the one.
 
-When all was still dark, and no sun had shone and no dawn had broken, the gods met at Teotihuacan. They asked who would carry the burden of becoming the sun and bringing the dawn. Tecuciztecatl presented himself and said he would be the one. The gods asked who else would go. No one else came forward. They called Nanauatzin, who had stood listening, and told him he would be the one. He accepted gladly.
+The gods asked who else would go. They looked at one another. They wondered how they might decide. No one else came forward. Everyone was afraid. They all drew back.
 
-Both fasted and did penance for four days. The fire was laid in a hearth called teotexcalli. Tecuciztecatl’s offerings were costly: fir branches of quetzal feathers, grass balls of gold, maguey spines of green stone, bloodied spines of coral, and very good incense. Nanauatzin’s offerings were plain: green reeds bound in threes, nine bundles together, grass balls of dried pine needles, ordinary maguey spines wet with his own blood, and the scabs of his sores for incense. A hill was made for each of them. After four nights they cast away the things of their penance. At midnight the gods dressed them. Tecuciztecatl received a heron-feather headdress and a sleeveless jacket. Nanauatzin received a headdress of paper, paper hair, a paper stole, and a paper breechclout.
+Nanauatzin was not among those who spoke. He stood listening. The gods called to him. You shall be the one, Nanauatzin, they said. He accepted gladly. It is well, O gods, he said. You have been good to me.
+
+## The penance
+
+Both of them fasted and did penance for four days. The fire was laid. It burned in the hearth. The hearth was called teotexcalli.
+
+Tecuciztecatl’s offerings were costly. His fir branches were quetzal feathers. His grass balls were gold. His maguey spines were green stone. The reddened spines were coral. His incense was very good incense.
+
+Nanauatzin’s offerings were plain. His fir branches were green water reeds, bound in threes, nine bundles together. His grass balls were dried pine needles. His maguey spines were ordinary maguey spines. The blood on them was his own blood. For incense he used the scabs of his sores.
+
+A hill was made for each of them. They stayed there and did penance for four nights. When the four nights ended, they threw down the branches and all the things of their penance. This was done when the penance was lifted, well into the night, when they were to become gods.
+
+At midnight the gods dressed them. To Tecuciztecatl they gave a round, forked headdress of heron feathers and a sleeveless jacket. On Nanauatzin they bound a headdress of paper and tied on his hair, the paper hair. They gave him a paper stole and a paper breechclout.
 
 ## The fire
 
-The gods stood in two lines around the hearth. They told Tecuciztecatl to take courage and cast himself into the fire. He went forward. The heat was unbearable. He stopped, turned, and went back. He tried again and turned back again. Four times he tried, and four times he could not throw himself in.
+The gods stood in two lines around the hearth, where the fire had burned for four days. In the middle they set Tecuciztecatl and Nanauatzin, facing the fire.
 
-Then the gods called to Nanauatzin. He shut his eyes, did not falter, and threw himself into the fire. His body crackled and burned. When Tecuciztecatl saw that, he cast himself in after him. An eagle flew into the flames while they still burned high, and its feathers were scorched black. An ocelot followed when the fire was lower, and it was only spotted and singed. From that, the story says, a brave warrior was called eagle-ocelot, because the eagle entered first and the ocelot after.
+The gods spoke to Tecuciztecatl. Take courage, they said. Fall. Cast yourself into the fire.
+
+He went forward to throw himself into the flames. When the heat reached him it was unbearable. The hearth had blazed up. A great heap of coals burned. The flames flared high. He came on terrified, stopped, turned, and went back. He set out again and tried to give himself to the flames. He could not dare it. When the heat reached him again he turned and leapt back. Four times he tried. Four times he could not cast himself in.
+
+Then the gods called to Nanauatzin. Onward, they said. Take heart.
+
+Nanauatzin shut his eyes. He did not fear. He did not stop. He did not turn back. He threw himself into the fire. His body crackled and burned.
+
+When Tecuciztecatl saw that Nanauatzin was already burning, he cast himself in after him. He burned too.
+
+An eagle flew up and followed them. It threw itself into the flames while they still blazed. Its feathers were scorched and blackened. An ocelot followed when the fire no longer burned high. He fell in and was only spotted and singed, because the fire was no longer hot. From that, a brave warrior was called eagle-ocelot, because the eagle entered first and the ocelot after.
 
 ## The rabbit
 
-The gods sat and waited to see where Nanauatzin would rise as the sun. After a long time the dawn reddened in every direction. The gods knelt and looked all ways. Some watched the north, some the west, some the south. Some watched the east and said the sun would rise there. Those who looked east were right. Among them were Quetzalcoatl, Ecatl, Totec, and the red Tezcatlipoca, with the Mimixcoa and four women.
+The gods sat and waited to see where Nanauatzin would rise, he who had fallen into the fire first, so that he might shine as the sun and the dawn might break. They waited a long time. Then the dawn reddened in every direction.
 
-The sun rose red, swaying, too bright to look at. Then Tecuciztecatl rose from the same place in the east. The two shone exactly alike. The gods asked how both could follow the same path and shine together. They judged the matter. One god ran out and struck Tecuciztecatl in the face with a rabbit. The blow darkened his face and killed his brilliance. That is how the moon looks today. The Florentine Codex says the gods were at play with the moon: they struck his face with the rabbit, wounded it, and dimmed it.
+The gods knelt. They looked all ways. They turned about. They could not agree. Some thought the sun would rise from the north, and they looked there. Some looked west. Some looked south. Some looked east and said the sun would rise there. Those who looked east were right. Among them were Quetzalcoatl, Ecatl, Totec, and the red Tezcatlipoca, with the Mimixcoa beyond counting, and four women, Tlacapan, Teicu, Tlacoyehua and Xocoyotl.
 
-The sun and moon still could not move. The gods said they must die so that the sun would be revived. Ecatl was charged with the killing. Xolotl did not want to die. He wept until his eyes swelled. He fled into a maize field and became two stalks from one root, called xolotl. He was seen. He fled into a maguey field and became a double maguey, mexolotl. He was seen again. He entered the water and became the axolotl, and there he was seized and killed. Even after the gods died, the sun could not move. Ecatl the wind blew hard, and the sun went on his way. When the sun set, the moon moved. They passed each other and each kept his own road. The sun works by day. The moon works by night. The story ends by saying Tecuciztecatl would have been the sun if he had been first into the fire, because he had offered himself first and his penance gifts had been costly.
+The sun rose. He was red. He swayed from side to side. No one could look into his face. His rays went out in every direction. Then Tecuciztecatl rose behind him, from the same place in the east. They came forth in the order in which they had fallen into the fire. They shone exactly alike.
 
-## The Maya moon
+The gods asked how this could be. Would both follow the same path? Would both shine together? They judged the matter. One god ran out. He struck Tecuciztecatl in the face with a rabbit. The blow darkened his face and killed his brilliance. So the moon appears today. The gods were at play with the moon. They struck his face with the rabbit, wounded it, and dimmed it.
 
-In the Dresden Codex the moon goddess appears on page 49a, named with a moon sign. Milbrath writes that Classic Maya people saw the rabbit as an alter ego of the moon, and that Maya people still see a rabbit on the full moon. The rabbit often appears in the arms of a lunar deity. The Postclassic codices rarely show that rabbit, though Dresden page 61 has a rabbit that may belong to an eclipse.
+Maya people also see a rabbit on the face of the full moon, and Classic Maya images show the Moon God holding a rabbit.
 
-On a Late Classic vase from Naranjo, the Regal Rabbit Vase, a rabbit takes the clothes, the owl hat, and the staff of the aged lord God L. God L stands stripped and asks for what was taken. The rabbit answers rudely. God L then goes to the Sun God and complains that the rabbit has taken his things. The Sun God covers for the rabbit, and the rabbit hides with him. The spoken texts on the vase are tied to the mouths of the speakers. The scene is a contest over a lord’s badges, not the Nahua fire at Teotihuacan.
+## Day and night
 
-The Nahua story explains the rabbit as the mark left when a god struck the moon’s face. The Maya paintings show a lunar deity with a rabbit, and the vase story shows that rabbit as a thief who tricks a lord and is sheltered by the sun. Both belong to the same wide habit of seeing a rabbit in the full moon.
+The sun and the moon still could not move. They stayed still. The gods asked how they were to live. The sun cannot move, they said. Shall we live among common folk? Let the sun be revived through us. Let all of us die.
+
+Ecatl was charged with killing the gods. Xolotl did not wish to die. Let me not die, O gods, he said. He wept until his eyes and eyelids swelled. When the one who dealt death came for him, he fled. He ran into a field of green maize and became two young stalks growing from one root, which the workers in the field call xolotl. He was seen there. He fled into a maguey field and became a maguey of two parts, called mexolotl. He was seen again. He entered the water and became the water creature called axolotl. There they seized him and killed him.
+
+Even after the gods had died, the sun could not move. Ecatl, the wind, rose and blew fiercely. He moved the sun, and the sun went on his way. When the sun had followed his course, the moon remained. When the sun entered the place where he sets, the moon moved. They passed each other and each went his own road. The sun comes forth once and does his work all day. The moon takes the night and does his work all night.
