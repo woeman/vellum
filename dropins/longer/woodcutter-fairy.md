@@ -1,27 +1,53 @@
 # The Woodcutter and the Fairy
 
-*Korean. Retold from the oral tale Seonnyeo wa namukkun, as summarised in the Encyclopedia of Korean Folk Culture.*
+*Korean. Retold from the children’s-book telling recorded in the USC Digital Folklore Archives as “The Heavenly Maiden and the Woodcutter.”*
 
-A long time ago, a woodsman lived in a village with his mother, who was a widow. One day he was cutting wood in the forest. A deer came, running from a hunter, and asked the woodsman to help. The hunter was chasing the deer. The deer asked for help because the hunter was after it. The woodsman put the deer inside the pile of logs he had cut, and the deer was saved. The deer had asked for help, and the woodsman had hidden the deer, and the deer was saved.
+A woodcutter lived in the countryside with his old mother. He had grown up and still could not marry. People would not have him, because he was poor and still lived with his mother. He kept that wish to himself and went on cutting wood.
 
-## What the deer told him
+## The deer in the forest
 
-The deer wanted to thank him. The deer spoke of a pond beyond the mountain. Heavenly fairies came there to bathe. The deer told the woodsman where the pond was, and that the fairies came there to bathe. The deer told the woodsman to hide one winged robe while the fairies were in the water. Without that robe the fairy could not go back up to heaven. The woodsman was to take her to his home and look after her, and she would become his wife. The deer also warned him: he must keep the winged robe away from the fairy, and he must not let her see it, until three children had been born to them.
+One day, deep in the forest, a deer ran hard toward him.
 
-The woodsman went to that pond and followed the deer’s instructions. While the fairies were bathing, he hid one winged robe. After the bath, the other fairies went back up to heaven. The youngest fairy could not find her robe. She wept by herself, because she could not return. The woodsman brought her to his home and took her as his wife. He looked after her, as the deer had told him to do.
+The deer begged him to hide it. A hunter was close behind.
 
-## The robe shown too soon
+The woodcutter sent the deer under the pile of chopped wood. Soon the hunter came along the path and asked if a deer had passed. The woodcutter pointed him the wrong way. The hunter went after that false trail. When the path was clear, the woodcutter lifted the wood and called the deer out.
 
-Two or three years went by. The couple had two children. They did not yet have a third child. The deer had said the robe must stay out of sight until three children were born. The fairy begged her husband. She asked if he would please show her the winged robe, since they already had two children. The woodsman yielded.
+The deer was a spirit of the forest. He thanked the woodcutter and said he would grant one wish. The woodcutter told him the truth of his life: he was poor, he wanted to marry, and no lady would have him.
 
-She put the winged robe on. Holding a child by each hand, she flew up into the heavens. Both children went with her. The woodsman was left by himself. His wife was gone, and the two children were gone with her. He had shown her the robe before a third child was born, and she had flown up with both children.
+The deer told him of a big pond in the deep forest. On every fifteenth day, under the full moon, heavenly maidens came down to bathe. If he hid one maiden’s flying outfit, she could not return to the sky. He could take her home, and she would become his wife. The deer made him promise one thing: the outfit must stay hidden until she had borne three children.
 
-The deer came to the woodsman a second time. He was alone. The deer said a bucket would descend from heaven to the pond. The woodsman went there. He got into the bucket and rode it up into the heavens. In the heavens he met his wife and his children again.
+## The pond on the full moon
 
-## The ride back to his mother
+The woodcutter went deep into the forest on the full moon. The maidens were in the water, bathing and at play. He went to the pile of clothes and hid one robe behind a tree.
 
-Then the woodsman grew worried about his mother, and he chose to return to earth. His wife gave him a heavenly horse, so that he could ride down to earth. She told him that, even once he had seen his mother, he must stay on the horse. He must not step onto the ground.
+When the bath was done, the others put their robes on and flew up. One maiden searched and searched. She could not find her outfit, and she began to cry. The woodcutter went to her slowly, offered her ordinary clothes, and asked her to come home with him.
 
-He rode that horse and came back to earth. He met his mother. She cooked red bean porridge, the dish he liked best. While he ate, some of the porridge dropped onto the horse’s back, because the porridge was hot. The porridge startled the horse. The horse jumped. The woodsman fell from the horse. The horse flew away to the heavens.
+She had no other way. She went with him and became his wife.
 
-The woodsman could go back to the heavens no more. He became a rooster. Every morning he crowed toward the sky.
+They had two children and lived happily. Now and then, always when the moon was full, she looked up at the sky and missed her home. The woodcutter saw her crying and felt sorry. He told himself they were happy enough with two children, and that it might be all right to give her the robe. One night, while she was crying again, he put the winged robe in her hands. He said he trusted her not to run away, because he could see she was happy.
+
+She was glad, and she asked if she might try it on. As soon as the robe was on, the wish to fly and the sight of home came back to her. She took one child in each arm and flew up in the winged robe. The woodcutter had lost his wife and both children. He cried every day.
+
+## The bucket from the sky
+
+The deer came back.
+
+The deer reminded him of the warning. The robe was to stay hidden until a third child was born. She had only two arms. She would never have flown and left a child on the ground. He had not waited, and this was the result. The deer offered one more chance. Since the robe was hidden, the maidens no longer came down to bathe. They lowered a bucket from the sky and drew the water up. When that bucket reached the pond, the woodcutter was to climb in, and it would carry him.
+
+On the next full moon a bucket came down. The woodcutter got in and was lifted to the heavens.
+
+His wife and the two children were glad to see him. His wife asked him to stay and live with them. He stayed until the next full moon. Then he began to worry about his mother on earth. His wife saw that he missed her.
+
+She gave him a winged horse so he could visit his mother, and she asked him to come back. He had to stay mounted the whole time. If his feet touched the ground, the horse would fly off, and he could not return.
+
+He promised he would only visit his mother and come straight back.
+
+## The porridge and the horse
+
+The winged horse carried him to his mother. He could not jump down. He told her why, and she understood. That day she had cooked hot pumpkin porridge, a dish he loved.
+
+She said he could stay on the horse. She would bring the porridge out to him. He could eat there and then ride back to the sky.
+
+She brought the bowl, and he ate while he sat on the horse. Some of the hot porridge spilled on the horse. The horse cried out and jumped in pain. The rocking threw the woodcutter to the ground. The horse flew away to the sky.
+
+He had no way back. The maidens did not send the bucket down any more. Until the day he died, he looked up at the sky for his wife and his two children. After his death he became a rooster. That is why a rooster looks up at the sky and cries.
