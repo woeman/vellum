@@ -6,9 +6,9 @@ Young Dobrynya went hunting by the Blue Sea and found no game at the first bay, 
 
 ## The mother’s warning
 
-As he rode out with his young page, his mother laid a command on him. If he went to the Puchai, heat would overcome him, but he must not bathe. The river was fierce. From its first stream fire flashed, from the second sparks showered, and from the third smoke rose in a pillar. They saw him mount, and then he was only a wreath of mist far out on the plain.
+As he rode out with his young page, his mother laid a command on him. If he went to the Puchai, great heat would overcome him, and still he must not bathe. The river was fierce and angry. Fire flashed from its first stream, sparks showered from the second, and the third poured smoke up in a pillar. Those who watched saw him mount. After that they could not see him ride. Far out on the open plain there was only a ring of mist.
 
-When he reached the river the heat was more than he could bear, and he forgot the warning. He took off the Greek hat, his clothes, and his silk footgear, and went into the water. He told himself the stream was gentle, quiet as a rain pool. He dived under the first stream and through the second. Then the sky changed without ordinary weather: clouds with no wind, rain with no cloud, lightning with no storm, sparks with no lightning. What darkened the sky was not cloud. It was the Dragon of the Cavern, flying down on him, with twelve tails.
+When he reached the river the heat was more than he could bear, and he forgot the warning. He took off the Greek hat, his clothes, and his silk footgear, and went into the water. He told himself the stream was gentle, as still as rainwater standing in a pool. He dived under the first stream and through the second. Then the sky changed without ordinary weather. Clouds moved though no wind blew. Rain fell though no cloud showed. Lightning flashed without rain, and sparks showered without lightning. What darkened the sky was not a cloud. It was the Dragon of the Cavern, flying down on him, with twelve tails.
 
 ## The hat full of sand
 
@@ -20,9 +20,9 @@ The dragon begged for her life. She swore she would not fly over Holy Russia, im
 
 The dragon did not keep the oath. She rose over Kiev, caught up Zabava, the niece of Prince Vladimir, and carried her to a cavern in the hills. Vladimir was holding a feast. Dobrynya asked his mother’s leave to go, rode to the court, tied his horse to the golden ring, and was given the place of honour.
 
-Vladimir walked the hall and laid a service on the heroes. They must go to the Tug mountains and face the dragon that had carried off the royal niece. The great hid behind the lesser, and no answer came from the lowest table. Then Semyon of Karamychev said he had seen Dobrynya fight that dragon by the Puchai, and that the dragon had beguiled him by calling him brother. Send Dobrynya, he said. Vladimir laid the command on him. Dobrynya stamped so hard that the tables rocked and the heroes were thrown from their seats. He rode home and hung his head.
+Vladimir walked the hall and laid a service on the heroes. They must go to the Tug mountains and face the dragon that had carried off the royal niece. The greater heroes stepped behind the lesser ones, and from the lowest place no answer came. Then Semyon of Karamychev said he had seen Dobrynya fight that dragon by the Puchai, and that the dragon had beguiled him by calling him brother. Send Dobrynya, he said. Vladimir laid the command on him. Dobrynya stamped so hard that the tables rocked and the heroes were thrown from their seats. He rode home and hung his head.
 
-His mother told him to sleep, because morning is wiser than evening. In the morning she said his father had gone to those same mountains and killed a serpent, and that now the son must go. He was not to take bow, club, spear, or sword. She gave him a whip of seven silks and a magic kerchief. When the little dragons bit the horse’s legs, he was to wipe his eyes with the kerchief. Then he was to strike the horse with the whip, and the horse would shake off the brood. With the same whip he would cut off the dragon’s twelve tails.
+His mother told him to sleep, because the morning would bring clearer counsel than the evening. In the morning she said his father had gone to those same mountains and killed a serpent, and that now the son must go. He was not to take bow, club, spear, or sword. She gave him a whip of seven silks and a magic kerchief. When the little dragons bit the horse’s legs, he was to wipe his eyes with the kerchief. Then he was to strike the horse with the whip, and the horse would shake off the brood. With the same whip he would cut off the dragon’s twelve tails.
 
 ## The cavern and the captives
 
