@@ -12,4 +12,4 @@ He found the old giant Suttung, who kept the marvellous mead, and fared back wit
 
 At last he told how he hung on the windy tree nine full nights, wounded with a spear and offered to Odin, himself to himself; on that tree none knows what root runs beneath. None brought him bread or lifted a horn. Looking down, he took up the runes, shrieking as he seized them, and fell back from the branches.
 
-Only then did he speak of an older debt. In his youth he had sat with Bestla’s father’s son—his uncle in giant kin—in a hall far from Ásgarðr. Night after night the uncle made him repeat nine great songs until the metres would not slip, and taught how breath and ale and truth must shape each other when a ruler speaks. When the last verse held firm, the uncle drew mead from the vessel called Othrörir and set the horn in his hand. Odin drained it; warmth spread through his chest, and the songs stayed in him ever after, a gift joined at last to the runes he had won on the tree.
+He had also received nine strong songs from the son of Bolthorn, Bestla’s father, and drunk his share of the good mead that was poured from Othrörir.
