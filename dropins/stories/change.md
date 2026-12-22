@@ -20,6 +20,6 @@ Yi climbed where no one else had climbed. At the western end of the earth he ask
 
 ## The theft and the moon
 
-Chang’e stole the medicine before he could drink it. She ate it herself, and she became an immortal, and she fled into the moon and became the moon’s essence. Yi was left forlorn. He had no way to replace what she had taken, because he did not know where the medicine came from. He made no more effort, and the medicine was gone.
+Chang’e meant to take the medicine and go. Before she went, she asked You Huang for a peg divination. You Huang read the pegs and said the signs were auspicious. The maiden would fly west alone, he said, and if she met a dark and dim sky she was not to be afraid and not to be startled, because afterwards there would be great prosperity.
 
-Before she went, Chang’e asked You Huang for a peg divination. You Huang read the pegs and said the signs were auspicious. The maiden would fly west alone, he said, and if she met a dark and dim sky she was not to be afraid and not to be startled, because afterwards there would be great prosperity. Chang’e entrusted her body to the moon, and she became the toad.
+After that reading she stole the medicine before Yi could drink it. She ate it herself and became an immortal. Then she gave her body to the moon and became the toad that lives there. Yi was left forlorn. He had no way to replace what she had taken, because he did not know where the medicine came from, and the medicine was gone.
