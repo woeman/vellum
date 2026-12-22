@@ -2,30 +2,30 @@
 
 *Korean. Retold from the oral tale and the Joseon novel Kongjwi Patjwi-jeon, as summarised in the Encyclopedia of Korean Folk Culture.*
 
-Kongjwi’s mother died, and her father married again. The stepmother moved into the house and brought a daughter of her own, named Patjwi. From that day the hard work of the house fell on Kongjwi. The stepmother treated her harshly and made her carry out difficult chores, and she was kind to Patjwi. Kongjwi cooked, carried water, and went to the field when she was sent. Patjwi was spared the heaviest chores. The two girls lived under one roof, and Kongjwi did the work that filled the day.
+Kongjwi’s mother died, and a stepmother came into the house. With the stepmother came her own daughter, whose name was Patjwi. The stepmother was harsh to Kongjwi. She set Kongjwi hard work to do. Kongjwi’s mother was gone, and the stepmother and Patjwi lived in the house with her. The difficult chores fell to Kongjwi. The stepmother treated Kongjwi badly, and the chores she gave Kongjwi were hard.
 
-## The wooden hoe
+## The hoe of wood
 
-One day the stepmother gave Patjwi a metal hoe and gave Kongjwi a wooden one. She ordered the two girls to weed the field. Patjwi’s hoe cut the weeds. She finished early and went home. Kongjwi’s wooden hoe broke in the earth. The field was not weeded, and she could not go home with the work undone. She sat down among the broken rows and cried.
+One day the stepmother put a wooden hoe into Kongjwi’s hands. Patjwi received a metal hoe. The stepmother sent both girls out to clear the weeds from the field. Patjwi had a metal hoe, and she was finished early, and she went back to the house. Kongjwi had a wooden hoe. That hoe broke while she worked. Kongjwi cried. She could not finish the weeding with the broken wooden hoe.
 
-A black ox came down from the sky. It brought Kongjwi a metal hoe, and it weeded the field for her. The work the stepmother had set, which a wooden hoe could not finish, was done before Kongjwi left the field.
+A black ox came down out of the sky. The ox brought Kongjwi a hoe of metal. The ox cleared the weeds from the field for her. The wooden hoe had broken, Kongjwi had cried, and the black ox had come down with a metal hoe and done the weeding for her.
 
-## The cracked jar
+## The jar with a crack
 
-On another day the stepmother left with Patjwi for a banquet at the stepmother’s parents’ home. They dressed and went, and Kongjwi was left in the house. Kongjwi was told she might come as well, but only after she had finished a set of chores. She had to fill a water jar that had a crack. She had to pound the rice. She had to spin hemp and weave it. The jar would not hold water, and the other tasks would take the whole day. She wept over the work she had been given.
+On another day the stepmother went away with Patjwi. They were going to a feast at the home of the stepmother’s parents. Before she left, the stepmother told Kongjwi that Kongjwi might go as well. First Kongjwi had to finish several tasks. She had to fill a water jar, and the jar was cracked. She had to pound the rice. She had to spin hemp, and she had to weave the hemp. The stepmother and Patjwi left for the feast, and Kongjwi stayed behind with those tasks.
 
-A toad appeared and filled the hole in the jar, so the water stayed in. Birds flew in and pounded the rice. The black ox spun the hemp. A fairy came down and wove the hemp. The fairy brought Kongjwi a dress and shoes, so that she could go to the banquet.
+Kongjwi sat down and wept over the tasks. The jar was cracked, the rice was not pounded, and the hemp was not yet spun or woven. A toad came. The toad stopped the hole in the cracked jar, so the jar could be filled. Birds flew in and pounded the rice. The black ox did the spinning of the hemp. A fairy came down and wove that hemp. The fairy also brought Kongjwi a dress, and shoes for the feast.
 
-## The lost shoe
+## The shoe on the road
 
-Kongjwi went to the banquet in the dress and shoes the fairy had given her. On the way she lost one of the shoes. The magistrate found the shoe on the road. He looked for the girl who had lost it. When the shoe came back to Kongjwi, he married her. Kongjwi left her father’s house and went to live with the magistrate as his wife. Patjwi stayed with the stepmother.
+As Kongjwi went toward the feast, she lost one shoe. A magistrate found that shoe. He gave the shoe back to Kongjwi. While the shoe was found and given back, Kongjwi and the magistrate were married. Kongjwi had lost the shoe on the way, and the magistrate had found it and returned it to her.
 
-The marriage did not end Patjwi’s jealousy. She came to the magistrate’s house and spoke kindly to Kongjwi. She asked her to walk with her to a pond. At the water’s edge Patjwi pushed Kongjwi in and killed her. Then Patjwi took Kongjwi’s place and passed as the magistrate’s wife.
+Patjwi was jealous of this. She drew Kongjwi out to a pond. At the pond Patjwi pushed Kongjwi into the water. Kongjwi died. Patjwi then took Kongjwi’s place and passed herself off as Kongjwi. Patjwi had killed Kongjwi, and then she pretended to be Kongjwi.
 
-Kongjwi came back as a flower in the house. The flower troubled Patjwi. She pulled it up, threw it into the kitchen hearth, and burned it.
+Kongjwi returned in the form of a flower. The flower troubled Patjwi. She carried the flower to the kitchen hearth, threw it in, and burned it. The flower was gone from the house after Patjwi burned it in the hearth.
 
-## The marble in the hearth
+## The marble in the ashes
 
-An old woman from the neighbourhood came to borrow fire from that hearth. Among the ashes she found a marble, and she took it home with her. The marble changed back into Kongjwi. Kongjwi told what had happened and made known to the magistrate who Patjwi really was. The wife in his house was not the girl he had married.
+An old woman who lived nearby came to that hearth to borrow fire. In the hearth she found a marble. She took that marble away with her. The marble became Kongjwi. Kongjwi made known to the magistrate that the woman in his house was Patjwi.
 
-The magistrate dug up Kongjwi’s body from the pond and restored her to life. He executed Patjwi and sent the corpse to her mother. When the stepmother saw her dead daughter, she died of shock.
+The magistrate dug Kongjwi’s body up from where she had died and restored Kongjwi to life. He put Patjwi to death. He sent the dead body to Patjwi’s mother. The stepmother saw her daughter dead, and the shock killed her.
