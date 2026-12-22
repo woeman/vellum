@@ -2,11 +2,11 @@
 
 *Indian. Retold from Rigveda 1.32, in the translation of Ralph T. H. Griffith, with Rigveda 1.80 as a companion hymn. A living tradition, told with respect.*
 
-Indra took up the thunder and went against the dragon that kept the waters shut away. He is called Maghavan, the generous lord. The deed that follows is the first great act sung of him. He killed the dragon, opened the waters, and broke the channels so the mountain torrents could run.
+Indra took up the thunder and went against the dragon that kept the waters shut away. He is called Maghavan, the generous lord. The deed that follows is the first great act sung of him. He killed the dragon, opened the waters, and broke the channels so the mountain torrents could run. The rivers had been waiting behind the dragon, and the fight was for that water.
 
 ## The dragon on the mountain
 
-Vritra lay on the mountain. He is also called Ahi, the serpent, and the firstborn of the dragons. He needed neither hands nor feet to block the world. He held the waters the way a robber holds cattle. The floods stood still, like cows shut in a cave, and the rivers could not run. Water was life, and Vritra had shut that life in.
+Vritra lay on the mountain and would not move. He is also called Ahi, the serpent, and the firstborn of the dragons. He needed neither hands nor feet to block the world. He held the waters the way a robber holds cattle. The floods stood still, like cows shut in a cave, and the rivers could not run. Water was life, and Vritra had shut that life in.
 
 Tvashtar, the shaper, had made Indra’s heavenly bolt. Indra did not go unready. Fierce as a bull, he chose the soma and drank from three beakers, and the drink gave him strength for the blow. Then he took the thunder as his weapon and struck the firstborn of the dragons. Those who praised him asked him to drink again, because the strength of the soma belonged with the deed.
 
@@ -26,4 +26,4 @@ While Ahi guarded them, the waters had been held like cows taken by a robber. Wh
 
 ## Fear after the blow
 
-After he had killed the dragon, fear took Indra’s heart. He wondered who would come to avenge the dragon. He crossed ninety-nine flowing rivers, like a hawk frightened across the sky. Even the killer of Vritra knew fear. Then he stood as king of all that moves and all that does not move, of the tame and the horned, ruling living people. The mountain was open, the cave was broken, and the Seven Rivers were running down.
+After he had killed the dragon, fear took Indra’s heart. He wondered who would come to avenge the dragon. He crossed ninety-nine flowing rivers, like a hawk frightened across the sky. Even the killer of Vritra knew fear. Then he stood as king of all that moves and all that does not move, of the tame and the horned, ruling living people. The mountain was open, the cave was broken, and the Seven Rivers were running down to the sea.
