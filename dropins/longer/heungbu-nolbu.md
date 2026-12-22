@@ -7,7 +7,7 @@ Nolbu was the elder brother, and Heungbu was the younger. When their parents’ 
 ## Work and an empty road
 
 The household lived by hiring itself out. Heungbu wove straw sandals. A local notable once offered him money to take a flogging in his place, and Heungbu went, though his wife begged him not to. A royal pardon freed the prisoners, and he came home with nothing. The hut stayed poor. Then spring came, and a pair of swallows nested under the eaves.
-    10|
+
 ## The swallow with broken legs
 
 A snake got into the nest and ate the chicks. One young swallow fell, caught its feet in the bamboo mat, and broke both legs. Heungbu wrapped the legs in the skin of a croaker and bound them with thread his wife found. In about ten days the bird could fly. It took its leave and went south to Gangnam.
@@ -17,7 +17,7 @@ There the swallow told the Swallow Emperor how it had been saved. The emperor sa
 ## Four gourds
 
 Heungbu planted the seed under the eaves. By autumn four gourds hung there, each as big as a boat. He and his wife sawed them open. From the first came boys in blue with medicines, and his wife said rice would serve them better. The second was full of household goods: chests, bedding, pots, and bowls. From the third came carpenters, who built a house with granaries and stables, and grain and silk and servants to fill it. The fourth was small, and his wife asked him not to open it. Out of it stepped a beautiful woman who said the emperor of Gangnam had sent her to be his concubine. Heungbu was pleased, and his wife was not.
-    20|
+
 ## Nolbu’s swallow
 
 Nolbu came, accused his brother of theft in the night, and heard the true story. He demanded a painted wardrobe and carried it home on his back, saying its name so he would not forget. He forgot it when he jumped a stream. Through the winter he waited for swallows. He mistook a crow for one, and he built nests all around his house. At last one swallow nested, and one egg hatched. No snake came. Nolbu took the chick, broke both its legs, cried out in false pity, and bound them up.
@@ -27,7 +27,7 @@ The bird flew south, limping, in the ninth month. The Swallow Emperor heard what
 ## What came out of the gourds
 
 The first gourds did not hold treasure. Musicians came out and wanted payment. Monks came collecting alms. A mourner said Nolbu’s master was dead. Shamans from the eight provinces held a rite in his yard and charged him a huge fee. Noblemen produced papers saying his family had been their slaves, and he had to buy his freedom. Entertainers took his land deeds. Rough men beat him. Blind men chanted at him for money.
-    30|
+
 From one gourd a voice announced Zhang Fei, sent by heaven to punish Nolbu. Zhang Fei said a life like Nolbu’s was not worth taking. He made Nolbu rub his legs and climb up to tread on his back until Nolbu fell on his face. Then he went away, saying he forgave him, on the condition that Nolbu change his ways. The sawyer slipped off. One gourd held only pulp, and the soup made from it tasted of nothing good. The last gourd, yellow, hung on the roof. In a storm it burst, and filth poured out until it covered the house. Nolbu beat his breast. If he had known, he said, he would have kept a gourd bowl for begging.
 
 ## The brother’s door
