@@ -3,8 +3,16 @@
  "slots": {
   "story-text": [
    {
+    "name": "aeneas",
+    "path": "dropins/stories/aeneas.md"
+   },
+   {
     "name": "argonauts",
     "path": "dropins/stories/argonauts.md"
+   },
+   {
+    "name": "baldr",
+    "path": "dropins/stories/baldr.md"
    },
    {
     "name": "heracles",
@@ -17,6 +25,14 @@
    {
     "name": "janus",
     "path": "dropins/stories/janus.md"
+   },
+   {
+    "name": "numa",
+    "path": "dropins/stories/numa.md"
+   },
+   {
+    "name": "odin-runes",
+    "path": "dropins/stories/odin-runes.md"
    },
    {
     "name": "orpheus",
@@ -35,6 +51,10 @@
     "path": "dropins/stories/pyramus.md"
    },
    {
+    "name": "ragnarok",
+    "path": "dropins/stories/ragnarok.md"
+   },
+   {
     "name": "romulus",
     "path": "dropins/stories/romulus.md"
    },
@@ -45,6 +65,18 @@
    {
     "name": "troy",
     "path": "dropins/stories/troy.md"
+   },
+   {
+    "name": "utgard",
+    "path": "dropins/stories/utgard.md"
+   },
+   {
+    "name": "yggdrasil",
+    "path": "dropins/stories/yggdrasil.md"
+   },
+   {
+    "name": "ymir",
+    "path": "dropins/stories/ymir.md"
    }
   ],
   "story-longer": [],
