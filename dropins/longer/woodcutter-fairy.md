@@ -24,7 +24,7 @@ She had nowhere else to go. She went, and they married.
 
 Two children were born, and the house was glad. On full-moon nights she still turned her face to the sky and longed for the place she had left. He saw her tears and was sorry. They had two children already, he thought, and the marriage seemed settled. Perhaps the robe could come out. One night, while she wept again, he put the winged robe in her hands. He said he trusted her to stay, because he could see she was content.
 
-She was pleased, and she asked to wear it once. The moment the robe was on, the old wish to fly returned, and home stood clear in her mind. She gathered a child under each arm and rose into the sky. The woodcutter stood alone. Wife and children were gone. He wept through the days that followed.
+The robe lay in her hands. She asked leave to put it on. Once the cloth touched her shoulders, the old pull of the air returned, and the place she had left stood clear. She lifted a child on either side and rose into the sky. He wept through the days that followed.
 
 ## A bucket lowered from the sky
 
